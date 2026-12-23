@@ -63,7 +63,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then brought the conversation back to the evidence and asked each person to explain the impact of their proposal..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then brought the conversation back to the evidence and asked each person to explain the impact of their proposal.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -74,7 +74,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the discussion was becoming personal.",
+        "en": "I understand the proposal. My concern is that the discussion was becoming personal.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -84,7 +84,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the team agreed on criteria before comparing the options?",
+        "en": "Would that be a useful way forward for إدارة نقاش يحتدّ بين الزملاء?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -100,9 +100,9 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the team agreed on criteria before comparing the options.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in إدارة نقاش يحتدّ بين الزملاء is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -148,7 +148,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then acknowledged the intention behind it before outlining the risks..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then acknowledged the intention behind it before outlining the risks.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -159,7 +159,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the proposed change might create delays for clients.",
+        "en": "I understand the proposal. My concern is that the proposed change might create delays for clients.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -169,7 +169,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that we agreed to test a smaller change and review the results?",
+        "en": "Would that be a useful way forward for الاعتراض باحترام على قرار?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -185,26 +185,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether we agreed to test a smaller change and review the results.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in الاعتراض باحترام على قرار is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "reservation",
         "ar": "تحفّظ",
-        "example": "The team considered reservation before making its final decision."
+        "example": "I checked how reservation was used in the report before making a decision."
       },
       {
         "en": "implication",
         "ar": "أثر مترتب",
-        "example": "The team considered implication before making its final decision."
+        "example": "I checked how implication was used in the report before making a decision."
       },
       {
         "en": "alternative",
         "ar": "بديل",
-        "example": "The team considered alternative before making its final decision."
+        "example": "I checked how alternative was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -233,7 +233,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then clarified my intention and asked how the exchange had sounded from their perspective..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then clarified my intention and asked how the exchange had sounded from their perspective.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -244,7 +244,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but my silence had been interpreted as agreement.",
+        "en": "I understand the proposal. My concern is that my silence had been interpreted as agreement.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -254,7 +254,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that we established a clearer way to check understanding in future meetings?",
+        "en": "Would that be a useful way forward for توضيح سوء فهم ثقافي?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -270,26 +270,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether we established a clearer way to check understanding in future meetings.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in توضيح سوء فهم ثقافي is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "interpret",
         "ar": "يفسّر",
-        "example": "The team considered interpret before making its final decision."
+        "example": "I checked how interpret was used in the report before making a decision."
       },
       {
         "en": "clarify",
         "ar": "يوضّح",
-        "example": "The team considered clarify before making its final decision."
+        "example": "I checked how clarify was used in the report before making a decision."
       },
       {
         "en": "assumption",
         "ar": "افتراض",
-        "example": "The team considered assumption before making its final decision."
+        "example": "I checked how assumption was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -318,7 +318,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then explained what I could realistically offer and suggested another arrangement..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then explained what I could realistically offer and suggested another arrangement.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -329,7 +329,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but I was finding it difficult to keep making last-minute arrangements.",
+        "en": "I understand the proposal. My concern is that I was finding it difficult to keep making last-minute arrangements.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -339,7 +339,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the friendship remained positive because expectations were explicit?",
+        "en": "Would that be a useful way forward for التفاوض على حدود شخصية?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -355,26 +355,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the friendship remained positive because expectations were explicit.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التفاوض على حدود شخصية is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "boundary",
         "ar": "حدّ شخصي",
-        "example": "The team considered boundary before making its final decision."
+        "example": "I checked how boundary was used in the report before making a decision."
       },
       {
         "en": "commitment",
         "ar": "التزام",
-        "example": "The team considered commitment before making its final decision."
+        "example": "I checked how commitment was used in the report before making a decision."
       },
       {
         "en": "reasonable",
         "ar": "معقول",
-        "example": "The team considered reasonable before making its final decision."
+        "example": "I checked how reasonable was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -403,7 +403,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then described specific examples without making accusations..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then described specific examples without making accusations.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -414,7 +414,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the issue had started to affect our trust.",
+        "en": "I understand the proposal. My concern is that the issue had started to affect our trust.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -424,7 +424,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that we agreed on a practical change and a time to check in again?",
+        "en": "Would that be a useful way forward for إدارة حوار صعب مع صديق?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -440,26 +440,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether we agreed on a practical change and a time to check in again.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in إدارة حوار صعب مع صديق is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "tension",
         "ar": "توتر",
-        "example": "The team considered tension before making its final decision."
+        "example": "I checked how tension was used in the report before making a decision."
       },
       {
         "en": "address",
         "ar": "يتناول",
-        "example": "The team considered address before making its final decision."
+        "example": "I checked how address was used in the report before making a decision."
       },
       {
         "en": "reassure",
         "ar": "يطمئن",
-        "example": "The team considered reassure before making its final decision."
+        "example": "I checked how reassure was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -488,7 +488,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then compared the available routes and checked the cancellation conditions..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared the available routes and checked the cancellation conditions.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -499,7 +499,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the replacement connection would leave almost no time to transfer.",
+        "en": "I understand the proposal. My concern is that the replacement connection would leave almost no time to transfer.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -509,7 +509,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that I secured a more reliable itinerary and informed everyone affected?",
+        "en": "Would that be a useful way forward for معالجة تغيير مفاجئ في خط سير الرحلة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -525,26 +525,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether I secured a more reliable itinerary and informed everyone affected.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in معالجة تغيير مفاجئ في خط سير الرحلة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "itinerary",
         "ar": "خط سير الرحلة",
-        "example": "The team considered itinerary before making its final decision."
+        "example": "I checked how itinerary was used in the report before making a decision."
       },
       {
         "en": "connection",
         "ar": "رحلة مواصلة",
-        "example": "The team considered connection before making its final decision."
+        "example": "I checked how connection was used in the report before making a decision."
       },
       {
         "en": "reimbursement",
         "ar": "استرداد مالي",
-        "example": "The team considered reimbursement before making its final decision."
+        "example": "I checked how reimbursement was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -573,7 +573,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then presented the booking details and explained the difference calmly..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then presented the booking details and explained the difference calmly.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -584,7 +584,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the facilities advertised online were not available.",
+        "en": "I understand the proposal. My concern is that the facilities advertised online were not available.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -594,7 +594,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the manager offered a suitable room or a partial refund?",
+        "en": "Would that be a useful way forward for التعامل مع شكوى في فندق?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -610,26 +610,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the manager offered a suitable room or a partial refund.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التعامل مع شكوى في فندق is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "discrepancy",
         "ar": "اختلاف",
-        "example": "The team considered discrepancy before making its final decision."
+        "example": "I checked how discrepancy was used in the report before making a decision."
       },
       {
         "en": "compensation",
         "ar": "تعويض",
-        "example": "The team considered compensation before making its final decision."
+        "example": "I checked how compensation was used in the report before making a decision."
       },
       {
         "en": "resolve",
         "ar": "يعالج",
-        "example": "The team considered resolve before making its final decision."
+        "example": "I checked how resolve was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -658,7 +658,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then described the conversations that helped me see the place differently..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then described the conversations that helped me see the place differently.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -669,7 +669,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the experience challenged several assumptions I had made.",
+        "en": "I understand the proposal. My concern is that the experience challenged several assumptions I had made.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -679,7 +679,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the trip became a lesson in listening before forming opinions?",
+        "en": "Would that be a useful way forward for شرح تجربة سفر مؤثرة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -695,26 +695,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the trip became a lesson in listening before forming opinions.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in شرح تجربة سفر مؤثرة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "perspective",
         "ar": "منظور",
-        "example": "The team considered perspective before making its final decision."
+        "example": "I checked how perspective was used in the report before making a decision."
       },
       {
         "en": "assumption",
         "ar": "افتراض",
-        "example": "The team considered assumption before making its final decision."
+        "example": "I checked how assumption was used in the report before making a decision."
       },
       {
         "en": "memorable",
         "ar": "لا يُنسى",
-        "example": "The team considered memorable before making its final decision."
+        "example": "I checked how memorable was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -743,7 +743,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then observed how others behaved and asked a trusted host when unsure..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then observed how others behaved and asked a trusted host when unsure.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -754,7 +754,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but I did not want to mistake a local custom for rudeness.",
+        "en": "I understand the proposal. My concern is that I did not want to mistake a local custom for rudeness.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -764,7 +764,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that I participated more naturally without pretending to know everything?",
+        "en": "Would that be a useful way forward for التعامل مع اختلاف في عادات الضيافة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -780,26 +780,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether I participated more naturally without pretending to know everything.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التعامل مع اختلاف في عادات الضيافة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "etiquette",
         "ar": "آداب التعامل",
-        "example": "The team considered etiquette before making its final decision."
+        "example": "I checked how etiquette was used in the report before making a decision."
       },
       {
         "en": "custom",
         "ar": "عادة",
-        "example": "The team considered custom before making its final decision."
+        "example": "I checked how custom was used in the report before making a decision."
       },
       {
         "en": "sensitive",
         "ar": "حسّاس",
-        "example": "The team considered sensitive before making its final decision."
+        "example": "I checked how sensitive was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -828,7 +828,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then suggested agreeing on shared priorities and leaving free time..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then suggested agreeing on shared priorities and leaving free time.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -839,7 +839,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but our preferences were too different for one fixed plan.",
+        "en": "I understand the proposal. My concern is that our preferences were too different for one fixed plan.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -849,7 +849,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that everyone could choose some activities without exceeding the budget?",
+        "en": "Would that be a useful way forward for تقديم اقتراح لرحلة جماعية?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -865,26 +865,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether everyone could choose some activities without exceeding the budget.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in تقديم اقتراح لرحلة جماعية is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "compromise",
         "ar": "حل وسط",
-        "example": "The team considered compromise before making its final decision."
+        "example": "I checked how compromise was used in the report before making a decision."
       },
       {
         "en": "itinerary",
         "ar": "برنامج الرحلة",
-        "example": "The team considered itinerary before making its final decision."
+        "example": "I checked how itinerary was used in the report before making a decision."
       },
       {
         "en": "preference",
         "ar": "تفضيل",
-        "example": "The team considered preference before making its final decision."
+        "example": "I checked how preference was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -913,7 +913,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then used recent examples and estimated the time the team could save..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then used recent examples and estimated the time the team could save.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -924,7 +924,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the current process was causing repeated delays.",
+        "en": "I understand the proposal. My concern is that the current process was causing repeated delays.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -934,7 +934,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that management approved a limited trial with measurable targets?",
+        "en": "Would that be a useful way forward for عرض فكرة على الإدارة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -950,26 +950,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether management approved a limited trial with measurable targets.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in عرض فكرة على الإدارة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "proposal",
         "ar": "مقترح",
-        "example": "The team considered proposal before making its final decision."
+        "example": "I checked how proposal was used in the report before making a decision."
       },
       {
         "en": "feasible",
         "ar": "قابل للتنفيذ",
-        "example": "The team considered feasible before making its final decision."
+        "example": "I checked how feasible was used in the report before making a decision."
       },
       {
         "en": "allocate",
         "ar": "يخصص",
-        "example": "The team considered allocate before making its final decision."
+        "example": "I checked how allocate was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -998,7 +998,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then explained the trade-offs and offered two realistic delivery options..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then explained the trade-offs and offered two realistic delivery options.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1009,7 +1009,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the requested deadline did not allow for proper testing.",
+        "en": "I understand the proposal. My concern is that the requested deadline did not allow for proper testing.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1019,7 +1019,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the client selected a phased delivery with clear milestones?",
+        "en": "Would that be a useful way forward for إدارة توقعات عميل صعب?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1035,26 +1035,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the client selected a phased delivery with clear milestones.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in إدارة توقعات عميل صعب is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "trade-off",
         "ar": "مفاضلة",
-        "example": "The team considered trade-off before making its final decision."
+        "example": "I checked how trade-off was used in the report before making a decision."
       },
       {
         "en": "milestone",
         "ar": "مرحلة رئيسية",
-        "example": "The team considered milestone before making its final decision."
+        "example": "I checked how milestone was used in the report before making a decision."
       },
       {
         "en": "scope",
         "ar": "نطاق العمل",
-        "example": "The team considered scope before making its final decision."
+        "example": "I checked how scope was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1083,7 +1083,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then sent a concise summary assigning tasks and confirming deadlines..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then sent a concise summary assigning tasks and confirming deadlines.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1094,7 +1094,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but several action points had been discussed without owners.",
+        "en": "I understand the proposal. My concern is that several action points had been discussed without owners.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1104,7 +1104,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the team had a shared record to refer to?",
+        "en": "Would that be a useful way forward for كتابة متابعة مهنية بعد اجتماع?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1120,26 +1120,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the team had a shared record to refer to.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in كتابة متابعة مهنية بعد اجتماع is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "follow-up",
         "ar": "متابعة",
-        "example": "The team considered follow-up before making its final decision."
+        "example": "I checked how follow-up was used in the report before making a decision."
       },
       {
         "en": "accountable",
         "ar": "مسؤول",
-        "example": "The team considered accountable before making its final decision."
+        "example": "I checked how accountable was used in the report before making a decision."
       },
       {
         "en": "deadline",
         "ar": "موعد نهائي",
-        "example": "The team considered deadline before making its final decision."
+        "example": "I checked how deadline was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1168,7 +1168,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then asked for specific examples and separated useful points from my first reaction..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then asked for specific examples and separated useful points from my first reaction.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1179,7 +1179,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but some of the feedback was difficult to hear.",
+        "en": "I understand the proposal. My concern is that some of the feedback was difficult to hear.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1189,7 +1189,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that I revised the work and agreed on clearer standards?",
+        "en": "Would that be a useful way forward for التعامل مع ملاحظة نقدية من المدير?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1205,26 +1205,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether I revised the work and agreed on clearer standards.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التعامل مع ملاحظة نقدية من المدير is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "feedback",
         "ar": "ملاحظات",
-        "example": "The team considered feedback before making its final decision."
+        "example": "I checked how feedback was used in the report before making a decision."
       },
       {
         "en": "specific",
         "ar": "محدد",
-        "example": "The team considered specific before making its final decision."
+        "example": "I checked how specific was used in the report before making a decision."
       },
       {
         "en": "revise",
         "ar": "ينقّح",
-        "example": "The team considered revise before making its final decision."
+        "example": "I checked how revise was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1253,7 +1253,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then mapped the tasks, estimated the effort, and invited the team to redistribute them..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then mapped the tasks, estimated the effort, and invited the team to redistribute them.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1264,7 +1264,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the workload had become uneven and resentment was building.",
+        "en": "I understand the proposal. My concern is that the workload had become uneven and resentment was building.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1274,7 +1274,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that responsibilities became clearer and the workload more balanced?",
+        "en": "Would that be a useful way forward for حل خلاف حول توزيع المسؤوليات?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1290,26 +1290,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether responsibilities became clearer and the workload more balanced.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in حل خلاف حول توزيع المسؤوليات is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "workload",
         "ar": "عبء العمل",
-        "example": "The team considered workload before making its final decision."
+        "example": "I checked how workload was used in the report before making a decision."
       },
       {
         "en": "redistribute",
         "ar": "يعيد التوزيع",
-        "example": "The team considered redistribute before making its final decision."
+        "example": "I checked how redistribute was used in the report before making a decision."
       },
       {
         "en": "resentment",
         "ar": "استياء",
-        "example": "The team considered resentment before making its final decision."
+        "example": "I checked how resentment was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1338,7 +1338,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then compared learning outcomes, practical projects, and instructor support..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared learning outcomes, practical projects, and instructor support.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1349,7 +1349,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the most expensive course was not necessarily the most relevant.",
+        "en": "I understand the proposal. My concern is that the most expensive course was not necessarily the most relevant.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1359,7 +1359,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that I chose the programme that matched my specific development goals?",
+        "en": "Would that be a useful way forward for اختيار دورة تطوير مهني?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1375,26 +1375,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether I chose the programme that matched my specific development goals.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in اختيار دورة تطوير مهني is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "curriculum",
         "ar": "منهج",
-        "example": "The team considered curriculum before making its final decision."
+        "example": "I checked how curriculum was used in the report before making a decision."
       },
       {
         "en": "accreditation",
         "ar": "اعتماد",
-        "example": "The team considered accreditation before making its final decision."
+        "example": "I checked how accreditation was used in the report before making a decision."
       },
       {
         "en": "outcome",
         "ar": "نتيجة تعلم",
-        "example": "The team considered outcome before making its final decision."
+        "example": "I checked how outcome was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1423,7 +1423,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then reviewed the evidence and asked participants what had prevented progress..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then reviewed the evidence and asked participants what had prevented progress.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1434,7 +1434,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but we had measured activity rather than actual learning.",
+        "en": "I understand the proposal. My concern is that we had measured activity rather than actual learning.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1444,7 +1444,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the next version focused on smaller goals and regular feedback?",
+        "en": "Would that be a useful way forward for التعلم من إخفاق في مشروع?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1460,26 +1460,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the next version focused on smaller goals and regular feedback.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التعلم من إخفاق في مشروع is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "setback",
         "ar": "انتكاسة",
-        "example": "The team considered setback before making its final decision."
+        "example": "I checked how setback was used in the report before making a decision."
       },
       {
         "en": "evaluate",
         "ar": "يقيّم",
-        "example": "The team considered evaluate before making its final decision."
+        "example": "I checked how evaluate was used in the report before making a decision."
       },
       {
         "en": "insight",
         "ar": "رؤية عميقة",
-        "example": "The team considered insight before making its final decision."
+        "example": "I checked how insight was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1508,7 +1508,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then introduced a familiar example before showing the underlying model..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then introduced a familiar example before showing the underlying model.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1519,7 +1519,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the technical explanation was overwhelming the audience.",
+        "en": "I understand the proposal. My concern is that the technical explanation was overwhelming the audience.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1529,7 +1529,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that participants could explain the idea and apply it to a new case?",
+        "en": "Would that be a useful way forward for تقديم عرض تعليمي مقنع?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1545,26 +1545,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether participants could explain the idea and apply it to a new case.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in تقديم عرض تعليمي مقنع is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "illustrate",
         "ar": "يوضّح بمثال",
-        "example": "The team considered illustrate before making its final decision."
+        "example": "I checked how illustrate was used in the report before making a decision."
       },
       {
         "en": "concept",
         "ar": "مفهوم",
-        "example": "The team considered concept before making its final decision."
+        "example": "I checked how concept was used in the report before making a decision."
       },
       {
         "en": "engage",
         "ar": "يشرك",
-        "example": "The team considered engage before making its final decision."
+        "example": "I checked how engage was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1593,7 +1593,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then divided the goal into manageable sessions and tracked what I could use in practice..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then divided the goal into manageable sessions and tracked what I could use in practice.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1604,7 +1604,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but my study plan depended too much on motivation.",
+        "en": "I understand the proposal. My concern is that my study plan depended too much on motivation.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1614,7 +1614,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the routine became sustainable even during busy weeks?",
+        "en": "Would that be a useful way forward for تنظيم التعلم الذاتي على المدى الطويل?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1630,26 +1630,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the routine became sustainable even during busy weeks.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in تنظيم التعلم الذاتي على المدى الطويل is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "sustainable",
         "ar": "قابل للاستمرار",
-        "example": "The team considered sustainable before making its final decision."
+        "example": "I checked how sustainable was used in the report before making a decision."
       },
       {
         "en": "milestone",
         "ar": "محطة",
-        "example": "The team considered milestone before making its final decision."
+        "example": "I checked how milestone was used in the report before making a decision."
       },
       {
         "en": "retention",
         "ar": "احتفاظ بالمعلومة",
-        "example": "The team considered retention before making its final decision."
+        "example": "I checked how retention was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1678,7 +1678,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then traced it to the original source and checked the date and context..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then traced it to the original source and checked the date and context.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1689,7 +1689,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the claim was being repeated without verifiable evidence.",
+        "en": "I understand the proposal. My concern is that the claim was being repeated without verifiable evidence.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1699,7 +1699,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that we corrected the post and agreed to verify claims before sharing?",
+        "en": "Would that be a useful way forward for مناقشة مصدر معلومات مشكوك فيه?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1715,26 +1715,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether we corrected the post and agreed to verify claims before sharing.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in مناقشة مصدر معلومات مشكوك فيه is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "credible",
         "ar": "موثوق",
-        "example": "The team considered credible before making its final decision."
+        "example": "I checked how credible was used in the report before making a decision."
       },
       {
         "en": "verify",
         "ar": "يتحقق",
-        "example": "The team considered verify before making its final decision."
+        "example": "I checked how verify was used in the report before making a decision."
       },
       {
         "en": "misleading",
         "ar": "مضلل",
-        "example": "The team considered misleading before making its final decision."
+        "example": "I checked how misleading was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1763,7 +1763,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then distinguished general evidence from recommendations that require individual guidance..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then distinguished general evidence from recommendations that require individual guidance.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1774,7 +1774,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the advice ignored differences in people's circumstances.",
+        "en": "I understand the proposal. My concern is that the advice ignored differences in people's circumstances.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1784,7 +1784,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the discussion became more balanced and practical?",
+        "en": "Would that be a useful way forward for مناقشة أثر عادة صحية?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1800,26 +1800,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the discussion became more balanced and practical.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in مناقشة أثر عادة صحية is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "well-being",
         "ar": "رفاه",
-        "example": "The team considered well-being before making its final decision."
+        "example": "I checked how well-being was used in the report before making a decision."
       },
       {
         "en": "evidence-based",
         "ar": "قائم على الأدلة",
-        "example": "The team considered evidence-based before making its final decision."
+        "example": "I checked how evidence-based was used in the report before making a decision."
       },
       {
         "en": "moderation",
         "ar": "اعتدال",
-        "example": "The team considered moderation before making its final decision."
+        "example": "I checked how moderation was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1848,7 +1848,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then listened, acknowledged the pressure, and asked what kind of support would help..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then listened, acknowledged the pressure, and asked what kind of support would help.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1859,7 +1859,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but offering quick solutions might make the person feel unheard.",
+        "en": "I understand the proposal. My concern is that offering quick solutions might make the person feel unheard.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1869,7 +1869,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that we agreed on one manageable step without making unrealistic promises?",
+        "en": "Would that be a useful way forward for التعبير عن التعاطف مع شخص مرهق?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1885,26 +1885,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether we agreed on one manageable step without making unrealistic promises.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التعبير عن التعاطف مع شخص مرهق is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "empathy",
         "ar": "تعاطف",
-        "example": "The team considered empathy before making its final decision."
+        "example": "I checked how empathy was used in the report before making a decision."
       },
       {
         "en": "overwhelmed",
         "ar": "مثقل بالضغوط",
-        "example": "The team considered overwhelmed before making its final decision."
+        "example": "I checked how overwhelmed was used in the report before making a decision."
       },
       {
         "en": "supportive",
         "ar": "مساند",
-        "example": "The team considered supportive before making its final decision."
+        "example": "I checked how supportive was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -1933,7 +1933,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then prepared questions about qualifications, coverage, and follow-up care..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then prepared questions about qualifications, coverage, and follow-up care.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -1944,7 +1944,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the information used unfamiliar terms and unclear costs.",
+        "en": "I understand the proposal. My concern is that the information used unfamiliar terms and unclear costs.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -1954,7 +1954,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the family could make a better-informed decision?",
+        "en": "Would that be a useful way forward for مقارنة خيارات الرعاية الصحية?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -1970,26 +1970,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the family could make a better-informed decision.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in مقارنة خيارات الرعاية الصحية is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "coverage",
         "ar": "تغطية",
-        "example": "The team considered coverage before making its final decision."
+        "example": "I checked how coverage was used in the report before making a decision."
       },
       {
         "en": "consultation",
         "ar": "استشارة",
-        "example": "The team considered consultation before making its final decision."
+        "example": "I checked how consultation was used in the report before making a decision."
       },
       {
         "en": "qualified",
         "ar": "مؤهل",
-        "example": "The team considered qualified before making its final decision."
+        "example": "I checked how qualified was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2018,7 +2018,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then discussed priorities with my supervisor and protected time for recovery..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then discussed priorities with my supervisor and protected time for recovery.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2029,7 +2029,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but working longer hours was making the mistakes more frequent.",
+        "en": "I understand the proposal. My concern is that working longer hours was making the mistakes more frequent.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2039,7 +2039,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the revised schedule improved both concentration and output?",
+        "en": "Would that be a useful way forward for التعامل مع ضغط العمل والإرهاق?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2055,26 +2055,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the revised schedule improved both concentration and output.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التعامل مع ضغط العمل والإرهاق is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "burnout",
         "ar": "احتراق وظيفي",
-        "example": "The team considered burnout before making its final decision."
+        "example": "I checked how burnout was used in the report before making a decision."
       },
       {
         "en": "recovery",
         "ar": "استعادة النشاط",
-        "example": "The team considered recovery before making its final decision."
+        "example": "I checked how recovery was used in the report before making a decision."
       },
       {
         "en": "manageable",
         "ar": "يمكن التعامل معه",
-        "example": "The team considered manageable before making its final decision."
+        "example": "I checked how manageable was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2103,7 +2103,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then checked reputable guidance and avoided treating online comments as medical advice..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then checked reputable guidance and avoided treating online comments as medical advice.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2114,7 +2114,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the recommendation was based on personal stories rather than reliable research.",
+        "en": "I understand the proposal. My concern is that the recommendation was based on personal stories rather than reliable research.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2124,7 +2124,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that I made a cautious decision and sought qualified help for personal concerns?",
+        "en": "Would that be a useful way forward for مناقشة حدود النصائح الصحية على الإنترنت?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2140,26 +2140,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether I made a cautious decision and sought qualified help for personal concerns.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in مناقشة حدود النصائح الصحية على الإنترنت is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "anecdotal",
         "ar": "قائم على تجارب فردية",
-        "example": "The team considered anecdotal before making its final decision."
+        "example": "I checked how anecdotal was used in the report before making a decision."
       },
       {
         "en": "reliable",
         "ar": "موثوق",
-        "example": "The team considered reliable before making its final decision."
+        "example": "I checked how reliable was used in the report before making a decision."
       },
       {
         "en": "professional",
         "ar": "مختص",
-        "example": "The team considered professional before making its final decision."
+        "example": "I checked how professional was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2188,7 +2188,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then requested an itemised explanation and referred to the original terms..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then requested an itemised explanation and referred to the original terms.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2199,7 +2199,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the final amount differed from the advertised price.",
+        "en": "I understand the proposal. My concern is that the final amount differed from the advertised price.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2209,7 +2209,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the provider removed an incorrectly applied charge?",
+        "en": "Would that be a useful way forward for الاعتراض على رسوم غير واضحة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2225,26 +2225,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the provider removed an incorrectly applied charge.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in الاعتراض على رسوم غير واضحة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "itemised",
         "ar": "مفصّل البنود",
-        "example": "The team considered itemised before making its final decision."
+        "example": "I checked how itemised was used in the report before making a decision."
       },
       {
         "en": "charge",
         "ar": "رسوم",
-        "example": "The team considered charge before making its final decision."
+        "example": "I checked how charge was used in the report before making a decision."
       },
       {
         "en": "transparent",
         "ar": "شفاف",
-        "example": "The team considered transparent before making its final decision."
+        "example": "I checked how transparent was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2273,7 +2273,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then asked for the clause to be clarified in writing before signing..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then asked for the clause to be clarified in writing before signing.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2284,7 +2284,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the renewal clause could commit me for another full year.",
+        "en": "I understand the proposal. My concern is that the renewal clause could commit me for another full year.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2294,7 +2294,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the agreement was amended to reflect the terms we had discussed?",
+        "en": "Would that be a useful way forward for التفاوض على عقد خدمة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2310,26 +2310,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the agreement was amended to reflect the terms we had discussed.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التفاوض على عقد خدمة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "clause",
         "ar": "بند تعاقدي",
-        "example": "The team considered clause before making its final decision."
+        "example": "I checked how clause was used in the report before making a decision."
       },
       {
         "en": "renewal",
         "ar": "تجديد",
-        "example": "The team considered renewal before making its final decision."
+        "example": "I checked how renewal was used in the report before making a decision."
       },
       {
         "en": "obligation",
         "ar": "التزام",
-        "example": "The team considered obligation before making its final decision."
+        "example": "I checked how obligation was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2358,7 +2358,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then set out the timeline, attached evidence, and stated the outcome I was seeking..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then set out the timeline, attached evidence, and stated the outcome I was seeking.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2369,7 +2369,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the earlier responses had not addressed the underlying issue.",
+        "en": "I understand the proposal. My concern is that the earlier responses had not addressed the underlying issue.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2379,7 +2379,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the complaint was escalated and given a reference number?",
+        "en": "Would that be a useful way forward for تقديم شكوى رسمية إلى جهة خدمة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2395,16 +2395,16 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the complaint was escalated and given a reference number.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in تقديم شكوى رسمية إلى جهة خدمة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "escalate",
         "ar": "يصعّد",
-        "example": "The team considered escalate before making its final decision."
+        "example": "I checked how escalate was used in the report before making a decision."
       },
       {
         "en": "evidence",
@@ -2414,7 +2414,7 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "reference number",
         "ar": "رقم مرجعي",
-        "example": "The team considered reference number before making its final decision."
+        "example": "I checked how reference number was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2443,7 +2443,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then compared fees, risks, and conditions rather than focusing on one figure..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared fees, risks, and conditions rather than focusing on one figure.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2454,7 +2454,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the headline rate did not reflect the full cost.",
+        "en": "I understand the proposal. My concern is that the headline rate did not reflect the full cost.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2464,7 +2464,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that I avoided a rushed commitment and requested independent clarification?",
+        "en": "Would that be a useful way forward for مقارنة عروض مالية بحذر?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2480,26 +2480,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether I avoided a rushed commitment and requested independent clarification.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in مقارنة عروض مالية بحذر is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "fee",
         "ar": "رسوم",
-        "example": "The team considered fee before making its final decision."
+        "example": "I checked how fee was used in the report before making a decision."
       },
       {
         "en": "risk",
         "ar": "مخاطرة",
-        "example": "The team considered risk before making its final decision."
+        "example": "I checked how risk was used in the report before making a decision."
       },
       {
         "en": "disclosure",
         "ar": "إفصاح",
-        "example": "The team considered disclosure before making its final decision."
+        "example": "I checked how disclosure was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2528,7 +2528,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then shared the account details and requested a review of the calculation..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then shared the account details and requested a review of the calculation.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2539,7 +2539,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the meter reading appeared inconsistent with previous months.",
+        "en": "I understand the proposal. My concern is that the meter reading appeared inconsistent with previous months.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2549,7 +2549,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the provider corrected the bill and explained the adjustment?",
+        "en": "Would that be a useful way forward for شرح مشكلة في فاتورة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2565,26 +2565,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the provider corrected the bill and explained the adjustment.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in شرح مشكلة في فاتورة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "billing",
         "ar": "فوترة",
-        "example": "The team considered billing before making its final decision."
+        "example": "I checked how billing was used in the report before making a decision."
       },
       {
         "en": "inconsistent",
         "ar": "غير متسق",
-        "example": "The team considered inconsistent before making its final decision."
+        "example": "I checked how inconsistent was used in the report before making a decision."
       },
       {
         "en": "adjustment",
         "ar": "تسوية",
-        "example": "The team considered adjustment before making its final decision."
+        "example": "I checked how adjustment was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2613,7 +2613,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then used a reverse image search and compared reports from independent outlets..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then used a reverse image search and compared reports from independent outlets.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2624,7 +2624,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the image might have been taken in a different place or year.",
+        "en": "I understand the proposal. My concern is that the image might have been taken in a different place or year.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2634,7 +2634,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that I shared a correction with links to the original context?",
+        "en": "Would that be a useful way forward for تقييم موثوقية محتوى رقمي?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2650,26 +2650,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether I shared a correction with links to the original context.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in تقييم موثوقية محتوى رقمي is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "source",
         "ar": "مصدر",
-        "example": "The team considered source before making its final decision."
+        "example": "I checked how source was used in the report before making a decision."
       },
       {
         "en": "context",
         "ar": "سياق",
-        "example": "The team considered context before making its final decision."
+        "example": "I checked how context was used in the report before making a decision."
       },
       {
         "en": "manipulated",
         "ar": "معدّل أو متلاعب به",
-        "example": "The team considered manipulated before making its final decision."
+        "example": "I checked how manipulated was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2698,7 +2698,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then reviewed the privacy settings and limited access to essential features..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then reviewed the privacy settings and limited access to essential features.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2709,7 +2709,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the requested permissions seemed disproportionate.",
+        "en": "I understand the proposal. My concern is that the requested permissions seemed disproportionate.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2719,7 +2719,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that I could use the service without exposing unnecessary personal data?",
+        "en": "Would that be a useful way forward for شرح مخاطر الخصوصية الرقمية?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2735,26 +2735,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether I could use the service without exposing unnecessary personal data.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in شرح مخاطر الخصوصية الرقمية is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "permission",
         "ar": "إذن",
-        "example": "The team considered permission before making its final decision."
+        "example": "I checked how permission was used in the report before making a decision."
       },
       {
         "en": "data breach",
         "ar": "اختراق بيانات",
-        "example": "The team considered data breach before making its final decision."
+        "example": "I checked how data breach was used in the report before making a decision."
       },
       {
         "en": "disproportionate",
         "ar": "غير متناسب",
-        "example": "The team considered disproportionate before making its final decision."
+        "example": "I checked how disproportionate was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2783,7 +2783,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then proposed a controlled trial with human review and clear data rules..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then proposed a controlled trial with human review and clear data rules.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2794,7 +2794,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but automation could save time but might expose confidential information.",
+        "en": "I understand the proposal. My concern is that automation could save time but might expose confidential information.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2804,7 +2804,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the team adopted the tool for low-risk tasks first?",
+        "en": "Would that be a useful way forward for مناقشة استخدام الذكاء الاصطناعي في العمل?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2820,26 +2820,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the team adopted the tool for low-risk tasks first.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in مناقشة استخدام الذكاء الاصطناعي في العمل is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "automation",
         "ar": "أتمتة",
-        "example": "The team considered automation before making its final decision."
+        "example": "I checked how automation was used in the report before making a decision."
       },
       {
         "en": "confidential",
         "ar": "سري",
-        "example": "The team considered confidential before making its final decision."
+        "example": "I checked how confidential was used in the report before making a decision."
       },
       {
         "en": "oversight",
         "ar": "إشراف",
-        "example": "The team considered oversight before making its final decision."
+        "example": "I checked how oversight was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2868,7 +2868,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then summarised the points of disagreement and asked for evidence..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then summarised the points of disagreement and asked for evidence.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2879,7 +2879,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the conversation was no longer addressing the original question.",
+        "en": "I understand the proposal. My concern is that the conversation was no longer addressing the original question.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2889,7 +2889,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that some participants returned to a more useful discussion?",
+        "en": "Would that be a useful way forward for إدارة نقاش متضارب على الإنترنت?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2905,26 +2905,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether some participants returned to a more useful discussion.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in إدارة نقاش متضارب على الإنترنت is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "disagreement",
         "ar": "اختلاف",
-        "example": "The team considered disagreement before making its final decision."
+        "example": "I checked how disagreement was used in the report before making a decision."
       },
       {
         "en": "moderate",
         "ar": "يدير النقاش",
-        "example": "The team considered moderate before making its final decision."
+        "example": "I checked how moderate was used in the report before making a decision."
       },
       {
         "en": "abusive",
         "ar": "مسيء",
-        "example": "The team considered abusive before making its final decision."
+        "example": "I checked how abusive was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -2953,7 +2953,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then documented the steps, error message, and attempts to reproduce it..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then documented the steps, error message, and attempts to reproduce it.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -2964,7 +2964,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the problem occurred only under a particular set of conditions.",
+        "en": "I understand the proposal. My concern is that the problem occurred only under a particular set of conditions.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -2974,7 +2974,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that support identified the cause and provided a workaround?",
+        "en": "Would that be a useful way forward for شرح عطل تقني لفريق الدعم?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -2990,26 +2990,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether support identified the cause and provided a workaround.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in شرح عطل تقني لفريق الدعم is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "reproduce",
         "ar": "يعيد إظهار",
-        "example": "The team considered reproduce before making its final decision."
+        "example": "I checked how reproduce was used in the report before making a decision."
       },
       {
         "en": "workaround",
         "ar": "حل مؤقت",
-        "example": "The team considered workaround before making its final decision."
+        "example": "I checked how workaround was used in the report before making a decision."
       },
       {
         "en": "intermittent",
         "ar": "متقطع",
-        "example": "The team considered intermittent before making its final decision."
+        "example": "I checked how intermittent was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3038,7 +3038,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then gave both sides time to explain and identified what they actually agreed on..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then gave both sides time to explain and identified what they actually agreed on.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3049,7 +3049,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but each person felt that their concerns had been dismissed.",
+        "en": "I understand the proposal. My concern is that each person felt that their concerns had been dismissed.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3059,7 +3059,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that they reached an arrangement that respected the most important needs?",
+        "en": "Would that be a useful way forward for التوسط في خلاف عائلي?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3075,26 +3075,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether they reached an arrangement that respected the most important needs.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التوسط في خلاف عائلي is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "mediate",
         "ar": "يتوسط",
-        "example": "The team considered mediate before making its final decision."
+        "example": "I checked how mediate was used in the report before making a decision."
       },
       {
         "en": "mutual",
         "ar": "متبادل",
-        "example": "The team considered mutual before making its final decision."
+        "example": "I checked how mutual was used in the report before making a decision."
       },
       {
         "en": "perspective",
         "ar": "وجهة نظر",
-        "example": "The team considered perspective before making its final decision."
+        "example": "I checked how perspective was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3123,7 +3123,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then took responsibility, corrected the information, and explained how I would prevent a repeat..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then took responsibility, corrected the information, and explained how I would prevent a repeat.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3134,7 +3134,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the mistake had created extra work for several people.",
+        "en": "I understand the proposal. My concern is that the mistake had created extra work for several people.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3144,7 +3144,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the team regained confidence because the response was direct and practical?",
+        "en": "Would that be a useful way forward for الاعتذار عن خطأ مهني أثر في الآخرين?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3160,26 +3160,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the team regained confidence because the response was direct and practical.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in الاعتذار عن خطأ مهني أثر في الآخرين is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "accountability",
         "ar": "تحمل المسؤولية",
-        "example": "The team considered accountability before making its final decision."
+        "example": "I checked how accountability was used in the report before making a decision."
       },
       {
         "en": "rectify",
         "ar": "يصحح",
-        "example": "The team considered rectify before making its final decision."
+        "example": "I checked how rectify was used in the report before making a decision."
       },
       {
         "en": "recurrence",
         "ar": "تكرار",
-        "example": "The team considered recurrence before making its final decision."
+        "example": "I checked how recurrence was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3208,7 +3208,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then acknowledged the valid points and explained where my interpretation differed..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then acknowledged the valid points and explained where my interpretation differed.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3219,7 +3219,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but agreeing just to avoid disagreement would hide an important concern.",
+        "en": "I understand the proposal. My concern is that agreeing just to avoid disagreement would hide an important concern.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3229,7 +3229,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the exchange remained respectful and opened up another perspective?",
+        "en": "Would that be a useful way forward for تقديم رأي مخالف في نقاش عام?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3245,26 +3245,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the exchange remained respectful and opened up another perspective.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in تقديم رأي مخالف في نقاش عام is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "acknowledge",
         "ar": "يقرّ",
-        "example": "The team considered acknowledge before making its final decision."
+        "example": "I checked how acknowledge was used in the report before making a decision."
       },
       {
         "en": "nuance",
         "ar": "دقة أو تفصيل",
-        "example": "The team considered nuance before making its final decision."
+        "example": "I checked how nuance was used in the report before making a decision."
       },
       {
         "en": "respectful",
         "ar": "محترم",
-        "example": "The team considered respectful before making its final decision."
+        "example": "I checked how respectful was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3293,7 +3293,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then created a shared plan and matched tasks to people's strengths..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then created a shared plan and matched tasks to people's strengths.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3304,7 +3304,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but unclear responsibilities were causing duplicated effort.",
+        "en": "I understand the proposal. My concern is that unclear responsibilities were causing duplicated effort.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3314,7 +3314,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the event ran smoothly and participants felt included?",
+        "en": "Would that be a useful way forward for تنظيم فعالية مجتمعية بمشاركة متنوعة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3330,26 +3330,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the event ran smoothly and participants felt included.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in تنظيم فعالية مجتمعية بمشاركة متنوعة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "inclusive",
         "ar": "شامل",
-        "example": "The team considered inclusive before making its final decision."
+        "example": "I checked how inclusive was used in the report before making a decision."
       },
       {
         "en": "coordinate",
         "ar": "ينسق",
-        "example": "The team considered coordinate before making its final decision."
+        "example": "I checked how coordinate was used in the report before making a decision."
       },
       {
         "en": "volunteer",
         "ar": "متطوع",
-        "example": "The team considered volunteer before making its final decision."
+        "example": "I checked how volunteer was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3378,7 +3378,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then chose a private moment and explained what was known without exaggeration..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then chose a private moment and explained what was known without exaggeration.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3389,7 +3389,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the timing and wording could affect how the news was received.",
+        "en": "I understand the proposal. My concern is that the timing and wording could affect how the news was received.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3399,7 +3399,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the conversation allowed questions and a calmer discussion of next steps?",
+        "en": "Would that be a useful way forward for التعامل مع خبر حساس داخل الأسرة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3415,26 +3415,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the conversation allowed questions and a calmer discussion of next steps.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التعامل مع خبر حساس داخل الأسرة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "sensitive",
         "ar": "حساس",
-        "example": "The team considered sensitive before making its final decision."
+        "example": "I checked how sensitive was used in the report before making a decision."
       },
       {
         "en": "reassure",
         "ar": "يطمئن",
-        "example": "The team considered reassure before making its final decision."
+        "example": "I checked how reassure was used in the report before making a decision."
       },
       {
         "en": "uncertainty",
         "ar": "عدم يقين",
-        "example": "The team considered uncertainty before making its final decision."
+        "example": "I checked how uncertainty was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3463,7 +3463,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then connected local observations with broader evidence and practical responses..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then connected local observations with broader evidence and practical responses.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3474,7 +3474,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but individual actions matter, but infrastructure also shapes outcomes.",
+        "en": "I understand the proposal. My concern is that individual actions matter, but infrastructure also shapes outcomes.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3484,7 +3484,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the group identified changes that residents and local services could make?",
+        "en": "Would that be a useful way forward for مناقشة أثر تغير المناخ محليًا?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3500,26 +3500,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the group identified changes that residents and local services could make.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in مناقشة أثر تغير المناخ محليًا is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "infrastructure",
         "ar": "بنية تحتية",
-        "example": "The team considered infrastructure before making its final decision."
+        "example": "I checked how infrastructure was used in the report before making a decision."
       },
       {
         "en": "emissions",
         "ar": "انبعاثات",
-        "example": "The team considered emissions before making its final decision."
+        "example": "I checked how emissions was used in the report before making a decision."
       },
       {
         "en": "adaptation",
         "ar": "تكيّف",
-        "example": "The team considered adaptation before making its final decision."
+        "example": "I checked how adaptation was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3548,7 +3548,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then proposed clear collection points and measured the amount of waste avoided..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then proposed clear collection points and measured the amount of waste avoided.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3559,7 +3559,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the current system made reusable options inconvenient.",
+        "en": "I understand the proposal. My concern is that the current system made reusable options inconvenient.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3569,7 +3569,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the pilot reduced waste and showed where further changes were needed?",
+        "en": "Would that be a useful way forward for اقتراح مبادرة لتقليل النفايات?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3585,26 +3585,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the pilot reduced waste and showed where further changes were needed.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in اقتراح مبادرة لتقليل النفايات is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "single-use",
         "ar": "أحادي الاستخدام",
-        "example": "The team considered single-use before making its final decision."
+        "example": "I checked how single-use was used in the report before making a decision."
       },
       {
         "en": "reusable",
         "ar": "قابل لإعادة الاستخدام",
-        "example": "The team considered reusable before making its final decision."
+        "example": "I checked how reusable was used in the report before making a decision."
       },
       {
         "en": "pilot",
         "ar": "تجربة أولية",
-        "example": "The team considered pilot before making its final decision."
+        "example": "I checked how pilot was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3633,7 +3633,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then considered transport, cost, digital access, and different support needs..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then considered transport, cost, digital access, and different support needs.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3644,7 +3644,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the same service was not equally accessible to everyone.",
+        "en": "I understand the proposal. My concern is that the same service was not equally accessible to everyone.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3654,7 +3654,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the proposal included more than one way to access the service?",
+        "en": "Would that be a useful way forward for مناقشة عدالة الوصول إلى الخدمات?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3670,26 +3670,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the proposal included more than one way to access the service.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in مناقشة عدالة الوصول إلى الخدمات is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "accessibility",
         "ar": "إمكانية الوصول",
-        "example": "The team considered accessibility before making its final decision."
+        "example": "I checked how accessibility was used in the report before making a decision."
       },
       {
         "en": "barrier",
         "ar": "عائق",
-        "example": "The team considered barrier before making its final decision."
+        "example": "I checked how barrier was used in the report before making a decision."
       },
       {
         "en": "equitable",
         "ar": "منصف",
-        "example": "The team considered equitable before making its final decision."
+        "example": "I checked how equitable was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3718,7 +3718,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then compared follow-up data with the original goals and participant feedback..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared follow-up data with the original goals and participant feedback.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3729,7 +3729,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the number of attendees did not show whether behaviour had changed.",
+        "en": "I understand the proposal. My concern is that the number of attendees did not show whether behaviour had changed.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3739,7 +3739,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the next campaign focused on long-term participation?",
+        "en": "Would that be a useful way forward for تقييم مبادرة تطوعية?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3755,26 +3755,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the next campaign focused on long-term participation.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in تقييم مبادرة تطوعية is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "impact",
         "ar": "أثر",
-        "example": "The team considered impact before making its final decision."
+        "example": "I checked how impact was used in the report before making a decision."
       },
       {
         "en": "sustainable",
         "ar": "مستدام",
-        "example": "The team considered sustainable before making its final decision."
+        "example": "I checked how sustainable was used in the report before making a decision."
       },
       {
         "en": "indicator",
         "ar": "مؤشر",
-        "example": "The team considered indicator before making its final decision."
+        "example": "I checked how indicator was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3803,7 +3803,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then gathered residents' views and compared several possible measures..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then gathered residents' views and compared several possible measures.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3814,7 +3814,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but a solution that helped one group might inconvenience another.",
+        "en": "I understand the proposal. My concern is that a solution that helped one group might inconvenience another.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3824,7 +3824,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the final recommendation balanced practical needs and wider effects?",
+        "en": "Would that be a useful way forward for عرض حل لمشكلة في الحي?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3840,26 +3840,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the final recommendation balanced practical needs and wider effects.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in عرض حل لمشكلة في الحي is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "stakeholder",
         "ar": "طرف معني",
-        "example": "The team considered stakeholder before making its final decision."
+        "example": "I checked how stakeholder was used in the report before making a decision."
       },
       {
         "en": "trade-off",
         "ar": "مفاضلة",
-        "example": "The team considered trade-off before making its final decision."
+        "example": "I checked how trade-off was used in the report before making a decision."
       },
       {
         "en": "consultation",
         "ar": "تشاور",
-        "example": "The team considered consultation before making its final decision."
+        "example": "I checked how consultation was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3888,7 +3888,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then separated what I had witnessed from what I had later been told..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then separated what I had witnessed from what I had later been told.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3899,7 +3899,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the sequence of events was easy to misunderstand.",
+        "en": "I understand the proposal. My concern is that the sequence of events was easy to misunderstand.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3909,7 +3909,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that listeners could follow the timeline and understand the uncertainty?",
+        "en": "Would that be a useful way forward for سرد قصة معقدة بوضوح?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -3925,26 +3925,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether listeners could follow the timeline and understand the uncertainty.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in سرد قصة معقدة بوضوح is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "sequence",
         "ar": "تسلسل",
-        "example": "The team considered sequence before making its final decision."
+        "example": "I checked how sequence was used in the report before making a decision."
       },
       {
         "en": "witness",
         "ar": "يشهد",
-        "example": "The team considered witness before making its final decision."
+        "example": "I checked how witness was used in the report before making a decision."
       },
       {
         "en": "account",
         "ar": "رواية",
-        "example": "The team considered account before making its final decision."
+        "example": "I checked how account was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -3973,7 +3973,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then presented the evidence, acknowledged its limits, and explained the remaining uncertainty..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then presented the evidence, acknowledged its limits, and explained the remaining uncertainty.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -3984,7 +3984,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but the strongest argument depended on assumptions that needed testing.",
+        "en": "I understand the proposal. My concern is that the strongest argument depended on assumptions that needed testing.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -3994,7 +3994,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the team could evaluate the recommendation without overstating its certainty?",
+        "en": "Would that be a useful way forward for الدفاع عن رأي باستخدام الأدلة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -4010,26 +4010,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the team could evaluate the recommendation without overstating its certainty.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in الدفاع عن رأي باستخدام الأدلة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "qualify",
         "ar": "يقيّد أو يتحفظ",
-        "example": "The team considered qualify before making its final decision."
+        "example": "I checked how qualify was used in the report before making a decision."
       },
       {
         "en": "limitation",
         "ar": "قيد",
-        "example": "The team considered limitation before making its final decision."
+        "example": "I checked how limitation was used in the report before making a decision."
       },
       {
         "en": "inference",
         "ar": "استنتاج",
-        "example": "The team considered inference before making its final decision."
+        "example": "I checked how inference was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -4058,7 +4058,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then stated what I knew, identified the gap, and offered to follow up..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then stated what I knew, identified the gap, and offered to follow up.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -4069,7 +4069,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but guessing would damage the credibility of the presentation.",
+        "en": "I understand the proposal. My concern is that guessing would damage the credibility of the presentation.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -4079,7 +4079,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the audience received a reliable answer after the session?",
+        "en": "Would that be a useful way forward for التعامل مع سؤال غير متوقع في عرض?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -4095,26 +4095,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the audience received a reliable answer after the session.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in التعامل مع سؤال غير متوقع في عرض is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "speculate",
         "ar": "يتكهن",
-        "example": "The team considered speculate before making its final decision."
+        "example": "I checked how speculate was used in the report before making a decision."
       },
       {
         "en": "credibility",
         "ar": "مصداقية",
-        "example": "The team considered credibility before making its final decision."
+        "example": "I checked how credibility was used in the report before making a decision."
       },
       {
         "en": "follow up",
         "ar": "يتابع",
-        "example": "The team considered follow up before making its final decision."
+        "example": "I checked how follow up was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -4143,7 +4143,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then compared the strongest arguments and stated the conditions that could change my view..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared the strongest arguments and stated the conditions that could change my view.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -4154,7 +4154,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but neither position accounted for all the available evidence.",
+        "en": "I understand the proposal. My concern is that neither position accounted for all the available evidence.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -4164,7 +4164,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that the conclusion recognised trade-offs instead of forcing a simple answer?",
+        "en": "Would that be a useful way forward for الموازنة بين حجج متعارضة?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -4180,26 +4180,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether the conclusion recognised trade-offs instead of forcing a simple answer.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in الموازنة بين حجج متعارضة is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "counterargument",
         "ar": "حجة مضادة",
-        "example": "The team considered counterargument before making its final decision."
+        "example": "I checked how counterargument was used in the report before making a decision."
       },
       {
         "en": "weigh",
         "ar": "يوازن",
-        "example": "The team considered weigh before making its final decision."
+        "example": "I checked how weigh was used in the report before making a decision."
       },
       {
         "en": "qualified",
         "ar": "متحفظ أو مشروط",
-        "example": "The team considered qualified before making its final decision."
+        "example": "I checked how qualified was used in the report before making a decision."
       }
     ],
     "quiz": [
@@ -4228,7 +4228,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I paused, considered the options, and then ranked the options against agreed criteria and explained the consequences of each..",
+        "en": "Rather than reacting immediately, I paused, considered the options, and then ranked the options against agreed criteria and explained the consequences of each.",
         "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
@@ -4239,7 +4239,7 @@ window.REAL_LIFE_LESSONS = [
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I can see why this matters, but a confident recommendation still needed to acknowledge uncertainty.",
+        "en": "I understand the proposal. My concern is that a confident recommendation still needed to acknowledge uncertainty.",
         "ar": "الزميل: أفهم أهمية الأمر، لكن هناك نقطة تحتاج إلى معالجة."
       },
       {
@@ -4249,7 +4249,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would that help us ensure that decision-makers had a clear recommendation and a fallback plan?",
+        "en": "Would that be a useful way forward for صياغة توصية نهائية لمشكلة عمل?",
         "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
@@ -4265,26 +4265,26 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "A practical next step would be to review whether decision-makers had a clear recommendation and a fallback plan.",
-        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
-        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
+        "en": "One practical way forward in صياغة توصية نهائية لمشكلة عمل is to keep the focus on what can be changed.",
+        "ar": "من الطرق العملية للمضي قدمًا التركيز على الجوانب التي يمكن تغييرها.",
+        "use": "لإنهاء النقاش بخطوة عملية قابلة للتنفيذ."
       }
     ],
     "vocab": [
       {
         "en": "recommendation",
         "ar": "توصية",
-        "example": "The team considered recommendation before making its final decision."
+        "example": "I checked how recommendation was used in the report before making a decision."
       },
       {
         "en": "contingency",
         "ar": "خطة بديلة",
-        "example": "The team considered contingency before making its final decision."
+        "example": "I checked how contingency was used in the report before making a decision."
       },
       {
         "en": "criterion",
         "ar": "معيار",
-        "example": "The team considered criterion before making its final decision."
+        "example": "I checked how criterion was used in the report before making a decision."
       }
     ],
     "quiz": [
