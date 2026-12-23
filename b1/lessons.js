@@ -364,7 +364,7 @@ window.REAL_LIFE_LESSONS=[
       {
         "en": "come across",
         "ar": "يبدو أو يصل إلى الآخرين",
-        "example": "His message came across as rude."
+        "example": "A short message can come across as rude."
       },
       {
         "en": "intention",
@@ -959,7 +959,7 @@ window.REAL_LIFE_LESSONS=[
       {
         "en": "responsibility",
         "ar": "مسؤولية",
-        "example": "Customer support is one of my responsibilities."
+        "example": "This responsibility requires clear communication."
       },
       {
         "en": "relevant experience",
