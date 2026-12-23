@@ -2751,9 +2751,9 @@ window.REAL_LIFE_LESSONS = [
         "example": "Only verifiable claims should be retained."
       },
       {
-        "en": "to corroborate",
-        "ar": "يعزز بمصدر مستقل",
-        "example": "We need another source to corroborate this."
+        "en": "to cross-check",
+        "ar": "يراجع بمصدر مستقل",
+        "example": "We should cross-check the figures with an independent source."
       }
     ],
     "quiz": [
