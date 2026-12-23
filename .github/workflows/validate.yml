@@ -1,0 +1,19 @@
+name: Validate English in Real Life
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check JavaScript syntax
+        run: |
+          node --check app.js
+          node --check lessons.js
+          node --check scripts/validate.js
+      - name: Validate lesson structure
+        run: node scripts/validate.js
