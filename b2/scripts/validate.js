@@ -29,7 +29,8 @@ for (const lesson of lessons) {
  }
 }
 assert.equal(new Set(lessons.flatMap(x=>x.story.map(s=>s.en))).size,150);
-assert.equal(new Set(lessons.flatMap(x=>x.dialogue.map(d=>d.en))).size,150);
+assert.equal(new Set(lessons.flatMap(x=>x.dialogue.map(d=>d.en))).size,150, "Every B2 dialogue turn must be distinct.");
+assert.equal(new Set(lessons.flatMap(x=>x.expressions.map(e=>e.en))).size,150, "Every B2 expression must be contextual and distinct.");
 assert.equal(new Set(lessons.map(x=>x.quiz[0].q)).size,50);
 assert.ok(new Set(lessons.map(x=>x.quiz[0].answer)).size>=2);
 console.log("PASS B2: 10 topics, 50 bilingual lessons, 150 story lines, 150 dialogue turns, vocabulary, expressions, practice tasks and comprehension checks.");
