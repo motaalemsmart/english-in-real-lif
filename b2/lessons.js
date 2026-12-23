@@ -84,8 +84,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the team agreed on criteria before comparing the options?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -95,14 +95,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the discussion was becoming personal.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the team agreed on criteria before comparing the options.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -169,8 +169,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that we agreed to test a smaller change and review the results?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -180,14 +180,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the proposed change might create delays for clients.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether we agreed to test a smaller change and review the results.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -254,8 +254,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that we established a clearer way to check understanding in future meetings?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -265,14 +265,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that my silence had been interpreted as agreement.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether we established a clearer way to check understanding in future meetings.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -339,8 +339,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the friendship remained positive because expectations were explicit?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -350,14 +350,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that I was finding it difficult to keep making last-minute arrangements.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the friendship remained positive because expectations were explicit.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -424,8 +424,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that we agreed on a practical change and a time to check in again?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -435,14 +435,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the issue had started to affect our trust.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether we agreed on a practical change and a time to check in again.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -509,8 +509,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that I secured a more reliable itinerary and informed everyone affected?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -520,14 +520,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the replacement connection would leave almost no time to transfer.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether I secured a more reliable itinerary and informed everyone affected.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -594,8 +594,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the manager offered a suitable room or a partial refund?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -605,14 +605,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the facilities advertised online were not available.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the manager offered a suitable room or a partial refund.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -679,8 +679,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the trip became a lesson in listening before forming opinions?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -690,14 +690,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the experience challenged several assumptions I had made.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the trip became a lesson in listening before forming opinions.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -764,8 +764,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that I participated more naturally without pretending to know everything?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -775,14 +775,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that I did not want to mistake a local custom for rudeness.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether I participated more naturally without pretending to know everything.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -849,8 +849,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that everyone could choose some activities without exceeding the budget?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -860,14 +860,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that our preferences were too different for one fixed plan.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether everyone could choose some activities without exceeding the budget.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -934,8 +934,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that management approved a limited trial with measurable targets?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -945,14 +945,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the current process was causing repeated delays.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether management approved a limited trial with measurable targets.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1019,8 +1019,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the client selected a phased delivery with clear milestones?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1030,14 +1030,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the requested deadline did not allow for proper testing.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the client selected a phased delivery with clear milestones.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1104,8 +1104,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the team had a shared record to refer to?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1115,14 +1115,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that several action points had been discussed without owners.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the team had a shared record to refer to.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1189,8 +1189,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that I revised the work and agreed on clearer standards?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1200,14 +1200,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that some of the feedback was difficult to hear.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether I revised the work and agreed on clearer standards.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1274,8 +1274,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that responsibilities became clearer and the workload more balanced?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1285,14 +1285,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the workload had become uneven and resentment was building.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether responsibilities became clearer and the workload more balanced.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1359,8 +1359,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that I chose the programme that matched my specific development goals?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1370,14 +1370,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the most expensive course was not necessarily the most relevant.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether I chose the programme that matched my specific development goals.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1444,8 +1444,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the next version focused on smaller goals and regular feedback?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1455,14 +1455,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that we had measured activity rather than actual learning.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the next version focused on smaller goals and regular feedback.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1529,8 +1529,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that participants could explain the idea and apply it to a new case?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1540,14 +1540,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the technical explanation was overwhelming the audience.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether participants could explain the idea and apply it to a new case.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1614,8 +1614,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the routine became sustainable even during busy weeks?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1625,14 +1625,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that my study plan depended too much on motivation.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the routine became sustainable even during busy weeks.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1699,8 +1699,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that we corrected the post and agreed to verify claims before sharing?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1710,14 +1710,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the claim was being repeated without verifiable evidence.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether we corrected the post and agreed to verify claims before sharing.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1784,8 +1784,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the discussion became more balanced and practical?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1795,14 +1795,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the advice ignored differences in people's circumstances.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the discussion became more balanced and practical.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1869,8 +1869,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that we agreed on one manageable step without making unrealistic promises?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1880,14 +1880,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that offering quick solutions might make the person feel unheard.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether we agreed on one manageable step without making unrealistic promises.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -1954,8 +1954,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the family could make a better-informed decision?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -1965,14 +1965,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the information used unfamiliar terms and unclear costs.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the family could make a better-informed decision.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2039,8 +2039,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the revised schedule improved both concentration and output?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2050,14 +2050,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that working longer hours was making the mistakes more frequent.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the revised schedule improved both concentration and output.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2124,8 +2124,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that I made a cautious decision and sought qualified help for personal concerns?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2135,14 +2135,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the recommendation was based on personal stories rather than reliable research.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether I made a cautious decision and sought qualified help for personal concerns.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2209,8 +2209,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the provider removed an incorrectly applied charge?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2220,14 +2220,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the final amount differed from the advertised price.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the provider removed an incorrectly applied charge.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2294,8 +2294,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the agreement was amended to reflect the terms we had discussed?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2305,14 +2305,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the renewal clause could commit me for another full year.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the agreement was amended to reflect the terms we had discussed.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2379,8 +2379,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the complaint was escalated and given a reference number?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2390,14 +2390,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the earlier responses had not addressed the underlying issue.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the complaint was escalated and given a reference number.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2464,8 +2464,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that I avoided a rushed commitment and requested independent clarification?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2475,14 +2475,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the headline rate did not reflect the full cost.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether I avoided a rushed commitment and requested independent clarification.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2549,8 +2549,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the provider corrected the bill and explained the adjustment?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2560,14 +2560,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the meter reading appeared inconsistent with previous months.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the provider corrected the bill and explained the adjustment.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2634,8 +2634,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that I shared a correction with links to the original context?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2645,14 +2645,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the image might have been taken in a different place or year.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether I shared a correction with links to the original context.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2719,8 +2719,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that I could use the service without exposing unnecessary personal data?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2730,14 +2730,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the requested permissions seemed disproportionate.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether I could use the service without exposing unnecessary personal data.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2804,8 +2804,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the team adopted the tool for low-risk tasks first?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2815,14 +2815,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that automation could save time but might expose confidential information.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the team adopted the tool for low-risk tasks first.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2889,8 +2889,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that some participants returned to a more useful discussion?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2900,14 +2900,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the conversation was no longer addressing the original question.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether some participants returned to a more useful discussion.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -2974,8 +2974,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that support identified the cause and provided a workaround?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -2985,14 +2985,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the problem occurred only under a particular set of conditions.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether support identified the cause and provided a workaround.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3059,8 +3059,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that they reached an arrangement that respected the most important needs?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3070,14 +3070,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that each person felt that their concerns had been dismissed.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether they reached an arrangement that respected the most important needs.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3144,8 +3144,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the team regained confidence because the response was direct and practical?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3155,14 +3155,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the mistake had created extra work for several people.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the team regained confidence because the response was direct and practical.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3229,8 +3229,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the exchange remained respectful and opened up another perspective?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3240,14 +3240,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that agreeing just to avoid disagreement would hide an important concern.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the exchange remained respectful and opened up another perspective.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3314,8 +3314,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the event ran smoothly and participants felt included?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3325,14 +3325,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that unclear responsibilities were causing duplicated effort.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the event ran smoothly and participants felt included.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3399,8 +3399,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the conversation allowed questions and a calmer discussion of next steps?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3410,14 +3410,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the timing and wording could affect how the news was received.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the conversation allowed questions and a calmer discussion of next steps.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3484,8 +3484,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the group identified changes that residents and local services could make?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3495,14 +3495,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that individual actions matter, but infrastructure also shapes outcomes.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the group identified changes that residents and local services could make.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3569,8 +3569,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the pilot reduced waste and showed where further changes were needed?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3580,14 +3580,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the current system made reusable options inconvenient.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the pilot reduced waste and showed where further changes were needed.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3654,8 +3654,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the proposal included more than one way to access the service?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3665,14 +3665,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the same service was not equally accessible to everyone.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the proposal included more than one way to access the service.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3739,8 +3739,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the next campaign focused on long-term participation?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3750,14 +3750,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the number of attendees did not show whether behaviour had changed.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the next campaign focused on long-term participation.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3824,8 +3824,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the final recommendation balanced practical needs and wider effects?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3835,14 +3835,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that a solution that helped one group might inconvenience another.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the final recommendation balanced practical needs and wider effects.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3909,8 +3909,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that listeners could follow the timeline and understand the uncertainty?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -3920,14 +3920,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the sequence of events was easy to misunderstand.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether listeners could follow the timeline and understand the uncertainty.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -3994,8 +3994,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the team could evaluate the recommendation without overstating its certainty?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -4005,14 +4005,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that the strongest argument depended on assumptions that needed testing.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the team could evaluate the recommendation without overstating its certainty.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -4079,8 +4079,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the audience received a reliable answer after the session?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -4090,14 +4090,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that guessing would damage the credibility of the presentation.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the audience received a reliable answer after the session.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -4164,8 +4164,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that the conclusion recognised trade-offs instead of forcing a simple answer?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -4175,14 +4175,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that neither position accounted for all the available evidence.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether the conclusion recognised trade-offs instead of forcing a simple answer.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
@@ -4249,8 +4249,8 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "Would it make sense to take that approach?",
-        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
+        "en": "Would that help us ensure that decision-makers had a clear recommendation and a fallback plan?",
+        "ar": "الزميل: هل سيساعدنا ذلك على التأكد من الوصول إلى النتيجة المطلوبة؟"
       }
     ],
     "expressions": [
@@ -4260,14 +4260,14 @@ window.REAL_LIFE_LESSONS = [
         "use": "تعبير متقدم لتوضيح موقفك بطريقة دقيقة ومحترمة."
       },
       {
-        "en": "Having said that,…",
-        "ar": "ومع ذلك… / بعد قول ذلك…",
-        "use": "للانتقال إلى نقطة موازنة أو تحفظ."
+        "en": "One important consideration is that a confident recommendation still needed to acknowledge uncertainty.",
+        "ar": "من الاعتبارات المهمة أن هذا الجانب يستحق النظر بعناية.",
+        "use": "لإبراز عامل مهم قبل الوصول إلى قرار."
       },
       {
-        "en": "From a practical standpoint,…",
-        "ar": "من الناحية العملية…",
-        "use": "لتقديم تقييم واقعي يركز على التنفيذ."
+        "en": "A practical next step would be to review whether decision-makers had a clear recommendation and a fallback plan.",
+        "ar": "قد تكون الخطوة العملية التالية هي مراجعة مدى تحقق النتيجة المطلوبة.",
+        "use": "للانتقال من التحليل إلى خطوة قابلة للتنفيذ."
       }
     ],
     "vocab": [
