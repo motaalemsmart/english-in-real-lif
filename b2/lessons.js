@@ -59,16 +59,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "خلال اجتماع فريق متعدد الخلفيات، يتحول اختلاف حول الأولويات إلى نقاش متوتر.",
     "story": [
       {
-        "en": "During خلال اجتماع فريق متعدد الخلفيات يتحول اختلاف حول الأولويات إلى نقاش متوتر, I realised that the discussion was becoming personal.",
-        "ar": "أثناء هذا الموقف، أدركت أن النقاش بدأ يتحول إلى أمر شخصي."
+        "en": "When this situation arose, I realised that the discussion was becoming personal.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I brought the conversation back to the evidence and asked each person to explain the impact of their proposal.",
-        "ar": "وبدلًا من التسرع في رد الفعل، أعدت النقاش إلى الأدلة وطلبت من كل شخص توضيح أثر اقتراحه."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then brought the conversation back to the evidence and asked each person to explain the impact of their proposal..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the team agreed on criteria before comparing the options.",
-        "ar": "ونتيجة لذلك، اتفق الفريق على معايير قبل مقارنة الخيارات."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -79,13 +79,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I brought the conversation back to the evidence and asked each person to explain the impact of their proposal.",
+        "en": "That is a fair point. Could we separate the issue from the person?",
         "ar": "أنت: هذه ملاحظة وجيهة. هل يمكننا الفصل بين المشكلة والشخص؟"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the team agreed on criteria before comparing the options?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -144,16 +144,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يعلن مديرك قرارًا لا ترى أنه يعالج المشكلة الأساسية، وتحتاج إلى الاعتراض دون إفساد العلاقة.",
     "story": [
       {
-        "en": "During يعلن مديرك قرارًا لا ترى أنه يعالج المشكلة الأساسية وتحتاج إلى الاعتراض دون إفساد العلاقة, I realised that the proposed change might create delays for clients.",
-        "ar": "أثناء هذا الموقف، أدركت أن التغيير المقترح قد يسبب تأخيرًا للعملاء."
+        "en": "When this situation arose, I realised that the proposed change might create delays for clients.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I acknowledged the intention behind it before outlining the risks.",
-        "ar": "وبدلًا من التسرع في رد الفعل، أقررت بالهدف منه قبل توضيح المخاطر."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then acknowledged the intention behind it before outlining the risks..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, we agreed to test a smaller change and review the results.",
-        "ar": "ونتيجة لذلك، اتفقنا على تجربة تغيير أصغر ومراجعة نتائجه."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -164,13 +164,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I acknowledged the intention behind it before outlining the risks.",
+        "en": "That is a fair point. I see the reasoning, although I have a concern about…",
         "ar": "أنت: هذه ملاحظة وجيهة. أفهم المنطق، رغم أن لدي تحفظًا بشأن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that we agreed to test a smaller change and review the results?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -229,16 +229,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يفسر زميل صمتك على أنه موافقة، بينما كنت تنتظر فرصة مناسبة للتفكير.",
     "story": [
       {
-        "en": "During يفسر زميل صمتك على أنه موافقة بينما كنت تنتظر فرصة مناسبة للتفكير, I realised that my silence had been interpreted as agreement.",
-        "ar": "أثناء هذا الموقف، أدركت أن صمتي فُسّر على أنه موافقة."
+        "en": "When this situation arose, I realised that my silence had been interpreted as agreement.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I clarified my intention and asked how the exchange had sounded from their perspective.",
-        "ar": "وبدلًا من التسرع في رد الفعل، وضحت قصدي وسألت كيف بدا الحوار من وجهة نظره."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then clarified my intention and asked how the exchange had sounded from their perspective..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, we established a clearer way to check understanding in future meetings.",
-        "ar": "ونتيجة لذلك، وضعنا طريقة أوضح للتأكد من الفهم في الاجتماعات المقبلة."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -249,13 +249,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I clarified my intention and asked how the exchange had sounded from their perspective.",
+        "en": "That is a fair point. That may not have come across as I intended.",
         "ar": "أنت: هذه ملاحظة وجيهة. ربما لم يصل كلامي بالمعنى الذي قصدته."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that we established a clearer way to check understanding in future meetings?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -314,16 +314,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يطلب منك صديق خدمة متكررة في وقت أصبحت فيه مسؤولياتك كثيرة.",
     "story": [
       {
-        "en": "During يطلب منك صديق خدمة متكررة في وقت أصبحت فيه مسؤولياتك كثيرة, I realised that I was finding it difficult to keep making last-minute arrangements.",
-        "ar": "أثناء هذا الموقف، أدركت أن من الصعب عليّ الاستمرار في تلبية الطلبات المفاجئة."
+        "en": "When this situation arose, I realised that I was finding it difficult to keep making last-minute arrangements.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I explained what I could realistically offer and suggested another arrangement.",
-        "ar": "وبدلًا من التسرع في رد الفعل، شرحت ما يمكنني تقديمه واقترحت ترتيبًا آخر."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then explained what I could realistically offer and suggested another arrangement..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the friendship remained positive because expectations were explicit.",
-        "ar": "ونتيجة لذلك، ظلت الصداقة جيدة لأن التوقعات أصبحت واضحة."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -334,13 +334,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I explained what I could realistically offer and suggested another arrangement.",
+        "en": "That is a fair point. I would be happy to help, provided that…",
         "ar": "أنت: هذه ملاحظة وجيهة. يسعدني أن أساعد، بشرط أن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the friendship remained positive because expectations were explicit?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -399,16 +399,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تحتاج إلى مناقشة تصرف متكرر أزعجك بدلًا من تجنبه.",
     "story": [
       {
-        "en": "During تحتاج إلى مناقشة تصرف متكرر أزعجك بدلًا من تجنبه, I realised that the issue had started to affect our trust.",
-        "ar": "أثناء هذا الموقف، أدركت أن المشكلة بدأت تؤثر في الثقة بيننا."
+        "en": "When this situation arose, I realised that the issue had started to affect our trust.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I described specific examples without making accusations.",
-        "ar": "وبدلًا من التسرع في رد الفعل، ذكرت أمثلة محددة دون توجيه اتهامات."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then described specific examples without making accusations..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, we agreed on a practical change and a time to check in again.",
-        "ar": "ونتيجة لذلك، اتفقنا على تغيير عملي وموعد لمتابعة الأمر."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -419,13 +419,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I described specific examples without making accusations.",
+        "en": "That is a fair point. I value our friendship, so I would rather talk this through.",
         "ar": "أنت: هذه ملاحظة وجيهة. أقدّر صداقتنا، لذلك أفضل أن نتحدث عن الأمر بصراحة."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that we agreed on a practical change and a time to check in again?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -484,16 +484,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تتلقى إشعارًا بإلغاء جزء من رحلتك الدولية وتحتاج إلى إعادة ترتيب بقية الحجوزات.",
     "story": [
       {
-        "en": "During تتلقى إشعارًا بإلغاء جزء من رحلتك الدولية وتحتاج إلى إعادة ترتيب بقية الحجوزات, I realised that the replacement connection would leave almost no time to transfer.",
-        "ar": "أثناء هذا الموقف، أدركت أن the replacement connection would leave almost no time to transfer."
+        "en": "When this situation arose, I realised that the replacement connection would leave almost no time to transfer.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I compared the available routes and checked the cancellation conditions.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I compared the available routes and checked the cancellation conditions."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared the available routes and checked the cancellation conditions..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, I secured a more reliable itinerary and informed everyone affected.",
-        "ar": "ونتيجة لذلك، I secured a more reliable itinerary and informed everyone affected."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -504,13 +504,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I compared the available routes and checked the cancellation conditions.",
+        "en": "That is a fair point. Before I confirm, could you clarify what the alternative includes?",
         "ar": "أنت: هذه ملاحظة وجيهة. قبل التأكيد، هل يمكنك توضيح ما يتضمنه البديل؟"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that I secured a more reliable itinerary and informed everyone affected?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -569,16 +569,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تجد أن الغرفة لا تطابق الوصف الذي اعتمدت عليه عند الحجز.",
     "story": [
       {
-        "en": "During تجد أن الغرفة لا تطابق الوصف الذي اعتمدت عليه عند الحجز, I realised that the facilities advertised online were not available.",
-        "ar": "أثناء هذا الموقف، أدركت أن the facilities advertised online were not available."
+        "en": "When this situation arose, I realised that the facilities advertised online were not available.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I presented the booking details and explained the difference calmly.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I presented the booking details and explained the difference calmly."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then presented the booking details and explained the difference calmly..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the manager offered a suitable room or a partial refund.",
-        "ar": "ونتيجة لذلك، the manager offered a suitable room or a partial refund."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -589,13 +589,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I presented the booking details and explained the difference calmly.",
+        "en": "That is a fair point. I would appreciate it if you could look into this.",
         "ar": "أنت: هذه ملاحظة وجيهة. سأكون ممتنًا إذا أمكنك التحقق من الأمر."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the manager offered a suitable room or a partial refund?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -654,16 +654,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يريد منك زميل أن تحكي عن رحلة غيّرت نظرتك إلى مكان أو مجتمع.",
     "story": [
       {
-        "en": "During يريد منك زميل أن تحكي عن رحلة غيّرت نظرتك إلى مكان أو مجتمع, I realised that the experience challenged several assumptions I had made.",
-        "ar": "أثناء هذا الموقف، أدركت أن the experience challenged several assumptions I had made."
+        "en": "When this situation arose, I realised that the experience challenged several assumptions I had made.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I described the conversations that helped me see the place differently.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I described the conversations that helped me see the place differently."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then described the conversations that helped me see the place differently..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the trip became a lesson in listening before forming opinions.",
-        "ar": "ونتيجة لذلك، the trip became a lesson in listening before forming opinions."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -674,13 +674,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I described the conversations that helped me see the place differently.",
+        "en": "That is a fair point. What stayed with me most was…",
         "ar": "أنت: هذه ملاحظة وجيهة. أكثر ما بقي في ذاكرتي هو…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the trip became a lesson in listening before forming opinions?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -739,16 +739,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تُدعى إلى مناسبة محلية ولا تعرف بعض قواعد المجاملة المتبعة.",
     "story": [
       {
-        "en": "During تُدعى إلى مناسبة محلية ولا تعرف بعض قواعد المجاملة المتبعة, I realised that I did not want to mistake a local custom for rudeness.",
-        "ar": "أثناء هذا الموقف، أدركت أن I did not want to mistake a local custom for rudeness."
+        "en": "When this situation arose, I realised that I did not want to mistake a local custom for rudeness.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I observed how others behaved and asked a trusted host when unsure.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I observed how others behaved and asked a trusted host when unsure."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then observed how others behaved and asked a trusted host when unsure..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, I participated more naturally without pretending to know everything.",
-        "ar": "ونتيجة لذلك، I participated more naturally without pretending to know everything."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -759,13 +759,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I observed how others behaved and asked a trusted host when unsure.",
+        "en": "That is a fair point. I hope you do not mind me asking about…",
         "ar": "أنت: هذه ملاحظة وجيهة. أتمنى ألا تمانع سؤالي عن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that I participated more naturally without pretending to know everything?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -824,16 +824,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يختلف أفراد مجموعة عن الميزانية والأنشطة ومدة الإقامة.",
     "story": [
       {
-        "en": "During يختلف أفراد مجموعة عن الميزانية والأنشطة ومدة الإقامة, I realised that our preferences were too different for one fixed plan.",
-        "ar": "أثناء هذا الموقف، أدركت أن our preferences were too different for one fixed plan."
+        "en": "When this situation arose, I realised that our preferences were too different for one fixed plan.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I suggested agreeing on shared priorities and leaving free time.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I suggested agreeing on shared priorities and leaving free time."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then suggested agreeing on shared priorities and leaving free time..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, everyone could choose some activities without exceeding the budget.",
-        "ar": "ونتيجة لذلك، everyone could choose some activities without exceeding the budget."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -844,13 +844,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I suggested agreeing on shared priorities and leaving free time.",
+        "en": "That is a fair point. A compromise might be to…",
         "ar": "أنت: هذه ملاحظة وجيهة. قد يكون الحل الوسط هو أن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that everyone could choose some activities without exceeding the budget?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -909,16 +909,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تريد إقناع الإدارة بتجربة نظام جديد لتوزيع المهام.",
     "story": [
       {
-        "en": "During تريد إقناع الإدارة بتجربة نظام جديد لتوزيع المهام, I realised that the current process was causing repeated delays.",
-        "ar": "أثناء هذا الموقف، أدركت أن the current process was causing repeated delays."
+        "en": "When this situation arose, I realised that the current process was causing repeated delays.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I used recent examples and estimated the time the team could save.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I used recent examples and estimated the time the team could save."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then used recent examples and estimated the time the team could save..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, management approved a limited trial with measurable targets.",
-        "ar": "ونتيجة لذلك، management approved a limited trial with measurable targets."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -929,13 +929,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I used recent examples and estimated the time the team could save.",
+        "en": "That is a fair point. The figures suggest that…",
         "ar": "أنت: هذه ملاحظة وجيهة. تشير الأرقام إلى أن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that management approved a limited trial with measurable targets?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -994,16 +994,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يطلب عميل تسليم مشروع بجودة عالية في موعد غير واقعي.",
     "story": [
       {
-        "en": "During يطلب عميل تسليم مشروع بجودة عالية في موعد غير واقعي, I realised that the requested deadline did not allow for proper testing.",
-        "ar": "أثناء هذا الموقف، أدركت أن the requested deadline did not allow for proper testing."
+        "en": "When this situation arose, I realised that the requested deadline did not allow for proper testing.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I explained the trade-offs and offered two realistic delivery options.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I explained the trade-offs and offered two realistic delivery options."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then explained the trade-offs and offered two realistic delivery options..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the client selected a phased delivery with clear milestones.",
-        "ar": "ونتيجة لذلك، the client selected a phased delivery with clear milestones."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1014,13 +1014,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I explained the trade-offs and offered two realistic delivery options.",
+        "en": "That is a fair point. To maintain the quality you expect, we would need to…",
         "ar": "أنت: هذه ملاحظة وجيهة. للحفاظ على الجودة التي تتوقعها، سنحتاج إلى…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the client selected a phased delivery with clear milestones?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1079,16 +1079,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "انتهى اجتماع مهم دون وضوح كافٍ بشأن المسؤوليات والخطوات التالية.",
     "story": [
       {
-        "en": "During انتهى اجتماع مهم دون وضوح كافٍ بشأن المسؤوليات والخطوات التالية, I realised that several action points had been discussed without owners.",
-        "ar": "أثناء هذا الموقف، أدركت أن several action points had been discussed without owners."
+        "en": "When this situation arose, I realised that several action points had been discussed without owners.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I sent a concise summary assigning tasks and confirming deadlines.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I sent a concise summary assigning tasks and confirming deadlines."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then sent a concise summary assigning tasks and confirming deadlines..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the team had a shared record to refer to.",
-        "ar": "ونتيجة لذلك، the team had a shared record to refer to."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1099,13 +1099,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I sent a concise summary assigning tasks and confirming deadlines.",
+        "en": "That is a fair point. For clarity, I have summarised the agreed actions below.",
         "ar": "أنت: هذه ملاحظة وجيهة. للتوضيح، لخّصت الإجراءات المتفق عليها أدناه."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the team had a shared record to refer to?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1164,16 +1164,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تتلقى ملاحظات مباشرة على عمل أنجزته وتشعر أنها قاسية.",
     "story": [
       {
-        "en": "During تتلقى ملاحظات مباشرة على عمل أنجزته وتشعر أنها قاسية, I realised that some of the feedback was difficult to hear.",
-        "ar": "أثناء هذا الموقف، أدركت أن some of the feedback was difficult to hear."
+        "en": "When this situation arose, I realised that some of the feedback was difficult to hear.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I asked for specific examples and separated useful points from my first reaction.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I asked for specific examples and separated useful points from my first reaction."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then asked for specific examples and separated useful points from my first reaction..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, I revised the work and agreed on clearer standards.",
-        "ar": "ونتيجة لذلك، I revised the work and agreed on clearer standards."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1184,13 +1184,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I asked for specific examples and separated useful points from my first reaction.",
+        "en": "That is a fair point. Could you give me an example of what you would improve?",
         "ar": "أنت: هذه ملاحظة وجيهة. هل يمكنك إعطائي مثالًا على ما تود تحسينه؟"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that I revised the work and agreed on clearer standards?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1249,16 +1249,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يعتقد عضوان في الفريق أن العبء الأكبر يقع على كل منهما.",
     "story": [
       {
-        "en": "During يعتقد عضوان في الفريق أن العبء الأكبر يقع على كل منهما, I realised that the workload had become uneven and resentment was building.",
-        "ar": "أثناء هذا الموقف، أدركت أن the workload had become uneven and resentment was building."
+        "en": "When this situation arose, I realised that the workload had become uneven and resentment was building.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I mapped the tasks, estimated the effort, and invited the team to redistribute them.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I mapped the tasks, estimated the effort, and invited the team to redistribute them."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then mapped the tasks, estimated the effort, and invited the team to redistribute them..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, responsibilities became clearer and the workload more balanced.",
-        "ar": "ونتيجة لذلك، responsibilities became clearer and the workload more balanced."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1269,13 +1269,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I mapped the tasks, estimated the effort, and invited the team to redistribute them.",
+        "en": "That is a fair point. Let us look at the workload rather than make assumptions.",
         "ar": "أنت: هذه ملاحظة وجيهة. دعونا ننظر إلى حجم العمل بدلًا من إطلاق الافتراضات."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that responsibilities became clearer and the workload more balanced?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1334,16 +1334,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تقارن بين برامج تدريبية مختلفة قبل استثمار وقتك ومالك.",
     "story": [
       {
-        "en": "During تقارن بين برامج تدريبية مختلفة قبل استثمار وقتك ومالك, I realised that the most expensive course was not necessarily the most relevant.",
-        "ar": "أثناء هذا الموقف، أدركت أن the most expensive course was not necessarily the most relevant."
+        "en": "When this situation arose, I realised that the most expensive course was not necessarily the most relevant.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I compared learning outcomes, practical projects, and instructor support.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I compared learning outcomes, practical projects, and instructor support."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared learning outcomes, practical projects, and instructor support..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, I chose the programme that matched my specific development goals.",
-        "ar": "ونتيجة لذلك، I chose the programme that matched my specific development goals."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1354,13 +1354,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I compared learning outcomes, practical projects, and instructor support.",
+        "en": "That is a fair point. What matters most is whether the course enables you to…",
         "ar": "أنت: هذه ملاحظة وجيهة. الأهم هو ما إذا كانت الدورة ستمكنك من…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that I chose the programme that matched my specific development goals?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1419,16 +1419,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "لم تحقق مبادرة تعليمية النتائج التي توقعتها رغم الجهد المبذول.",
     "story": [
       {
-        "en": "During لم تحقق مبادرة تعليمية النتائج التي توقعتها رغم الجهد المبذول, I realised that we had measured activity rather than actual learning.",
-        "ar": "أثناء هذا الموقف، أدركت أن we had measured activity rather than actual learning."
+        "en": "When this situation arose, I realised that we had measured activity rather than actual learning.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I reviewed the evidence and asked participants what had prevented progress.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I reviewed the evidence and asked participants what had prevented progress."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then reviewed the evidence and asked participants what had prevented progress..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the next version focused on smaller goals and regular feedback.",
-        "ar": "ونتيجة لذلك، the next version focused on smaller goals and regular feedback."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1439,13 +1439,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I reviewed the evidence and asked participants what had prevented progress.",
+        "en": "That is a fair point. In hindsight, we should have…",
         "ar": "أنت: هذه ملاحظة وجيهة. عند إعادة التفكير، كان ينبغي أن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the next version focused on smaller goals and regular feedback?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1504,16 +1504,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تشرح لزملائك فكرة معقدة وتريد أن تجعلها واضحة وقابلة للتطبيق.",
     "story": [
       {
-        "en": "During تشرح لزملائك فكرة معقدة وتريد أن تجعلها واضحة وقابلة للتطبيق, I realised that the technical explanation was overwhelming the audience.",
-        "ar": "أثناء هذا الموقف، أدركت أن the technical explanation was overwhelming the audience."
+        "en": "When this situation arose, I realised that the technical explanation was overwhelming the audience.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I introduced a familiar example before showing the underlying model.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I introduced a familiar example before showing the underlying model."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then introduced a familiar example before showing the underlying model..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, participants could explain the idea and apply it to a new case.",
-        "ar": "ونتيجة لذلك، participants could explain the idea and apply it to a new case."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1524,13 +1524,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I introduced a familiar example before showing the underlying model.",
+        "en": "That is a fair point. The key point to take away is…",
         "ar": "أنت: هذه ملاحظة وجيهة. الفكرة الأساسية التي ينبغي تذكرها هي…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that participants could explain the idea and apply it to a new case?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1589,16 +1589,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تتعلم مهارة جديدة لكن الحماس الأولي يتراجع بسبب ضغط الوقت.",
     "story": [
       {
-        "en": "During تتعلم مهارة جديدة لكن الحماس الأولي يتراجع بسبب ضغط الوقت, I realised that my study plan depended too much on motivation.",
-        "ar": "أثناء هذا الموقف، أدركت أن my study plan depended too much on motivation."
+        "en": "When this situation arose, I realised that my study plan depended too much on motivation.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I divided the goal into manageable sessions and tracked what I could use in practice.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I divided the goal into manageable sessions and tracked what I could use in practice."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then divided the goal into manageable sessions and tracked what I could use in practice..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the routine became sustainable even during busy weeks.",
-        "ar": "ونتيجة لذلك، the routine became sustainable even during busy weeks."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1609,13 +1609,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I divided the goal into manageable sessions and tracked what I could use in practice.",
+        "en": "That is a fair point. Consistency is more useful than an unrealistic burst of effort.",
         "ar": "أنت: هذه ملاحظة وجيهة. الاستمرارية أنفع من اندفاع غير واقعي في البداية."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the routine became sustainable even during busy weeks?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1674,16 +1674,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "ينشر زميل معلومة لافتة دون ذكر مصدر موثوق.",
     "story": [
       {
-        "en": "During ينشر زميل معلومة لافتة دون ذكر مصدر موثوق, I realised that the claim was being repeated without verifiable evidence.",
-        "ar": "أثناء هذا الموقف، أدركت أن the claim was being repeated without verifiable evidence."
+        "en": "When this situation arose, I realised that the claim was being repeated without verifiable evidence.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I traced it to the original source and checked the date and context.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I traced it to the original source and checked the date and context."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then traced it to the original source and checked the date and context..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, we corrected the post and agreed to verify claims before sharing.",
-        "ar": "ونتيجة لذلك، we corrected the post and agreed to verify claims before sharing."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1694,13 +1694,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I traced it to the original source and checked the date and context.",
+        "en": "That is a fair point. I have not found reliable evidence to support that claim.",
         "ar": "أنت: هذه ملاحظة وجيهة. لم أجد دليلًا موثوقًا يدعم هذا الادعاء."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that we corrected the post and agreed to verify claims before sharing?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1759,16 +1759,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تشارك في نقاش عن العادات اليومية وتأثيرها في جودة الحياة.",
     "story": [
       {
-        "en": "During تشارك في نقاش عن العادات اليومية وتأثيرها في جودة الحياة, I realised that the advice ignored differences in people's circumstances.",
-        "ar": "أثناء هذا الموقف، أدركت أن the advice ignored differences in people's circumstances."
+        "en": "When this situation arose, I realised that the advice ignored differences in people's circumstances.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I distinguished general evidence from recommendations that require individual guidance.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I distinguished general evidence from recommendations that require individual guidance."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then distinguished general evidence from recommendations that require individual guidance..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the discussion became more balanced and practical.",
-        "ar": "ونتيجة لذلك، the discussion became more balanced and practical."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1779,13 +1779,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I distinguished general evidence from recommendations that require individual guidance.",
+        "en": "That is a fair point. It is worth bearing in mind that…",
         "ar": "أنت: هذه ملاحظة وجيهة. يجدر أن نضع في اعتبارنا أن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the discussion became more balanced and practical?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1844,16 +1844,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يخبرك زميل أنه يواجه ضغطًا مستمرًا ولا يعرف كيف يوازن مسؤولياته.",
     "story": [
       {
-        "en": "During يخبرك زميل أنه يواجه ضغطًا مستمرًا ولا يعرف كيف يوازن مسؤولياته, I realised that offering quick solutions might make the person feel unheard.",
-        "ar": "أثناء هذا الموقف، أدركت أن offering quick solutions might make the person feel unheard."
+        "en": "When this situation arose, I realised that offering quick solutions might make the person feel unheard.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I listened, acknowledged the pressure, and asked what kind of support would help.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I listened, acknowledged the pressure, and asked what kind of support would help."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then listened, acknowledged the pressure, and asked what kind of support would help..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, we agreed on one manageable step without making unrealistic promises.",
-        "ar": "ونتيجة لذلك، we agreed on one manageable step without making unrealistic promises."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1864,13 +1864,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I listened, acknowledged the pressure, and asked what kind of support would help.",
+        "en": "That is a fair point. That sounds like a lot to deal with.",
         "ar": "أنت: هذه ملاحظة وجيهة. يبدو أن التعامل مع كل ذلك ليس سهلًا."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that we agreed on one manageable step without making unrealistic promises?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -1929,16 +1929,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تساعد أحد أفراد الأسرة في فهم خيارات خدمة صحية مختلفة.",
     "story": [
       {
-        "en": "During تساعد أحد أفراد الأسرة في فهم خيارات خدمة صحية مختلفة, I realised that the information used unfamiliar terms and unclear costs.",
-        "ar": "أثناء هذا الموقف، أدركت أن the information used unfamiliar terms and unclear costs."
+        "en": "When this situation arose, I realised that the information used unfamiliar terms and unclear costs.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I prepared questions about qualifications, coverage, and follow-up care.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I prepared questions about qualifications, coverage, and follow-up care."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then prepared questions about qualifications, coverage, and follow-up care..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the family could make a better-informed decision.",
-        "ar": "ونتيجة لذلك، the family could make a better-informed decision."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -1949,13 +1949,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I prepared questions about qualifications, coverage, and follow-up care.",
+        "en": "That is a fair point. Could you explain what is included in the quoted cost?",
         "ar": "أنت: هذه ملاحظة وجيهة. هل يمكنك توضيح ما يشمله السعر المذكور؟"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the family could make a better-informed decision?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2014,16 +2014,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تلاحظ أن الإرهاق بدأ يؤثر في تركيزك وجودة عملك.",
     "story": [
       {
-        "en": "During تلاحظ أن الإرهاق بدأ يؤثر في تركيزك وجودة عملك, I realised that working longer hours was making the mistakes more frequent.",
-        "ar": "أثناء هذا الموقف، أدركت أن working longer hours was making the mistakes more frequent."
+        "en": "When this situation arose, I realised that working longer hours was making the mistakes more frequent.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I discussed priorities with my supervisor and protected time for recovery.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I discussed priorities with my supervisor and protected time for recovery."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then discussed priorities with my supervisor and protected time for recovery..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the revised schedule improved both concentration and output.",
-        "ar": "ونتيجة لذلك، the revised schedule improved both concentration and output."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2034,13 +2034,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I discussed priorities with my supervisor and protected time for recovery.",
+        "en": "That is a fair point. I am concerned that the current pace is not sustainable.",
         "ar": "أنت: هذه ملاحظة وجيهة. أخشى أن الوتيرة الحالية غير قابلة للاستمرار."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the revised schedule improved both concentration and output?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2099,16 +2099,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "ينصحك شخص باتباع علاج منتشر على مواقع التواصل.",
     "story": [
       {
-        "en": "During ينصحك شخص باتباع علاج منتشر على مواقع التواصل, I realised that the recommendation was based on personal stories rather than reliable research.",
-        "ar": "أثناء هذا الموقف، أدركت أن the recommendation was based on personal stories rather than reliable research."
+        "en": "When this situation arose, I realised that the recommendation was based on personal stories rather than reliable research.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I checked reputable guidance and avoided treating online comments as medical advice.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I checked reputable guidance and avoided treating online comments as medical advice."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then checked reputable guidance and avoided treating online comments as medical advice..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, I made a cautious decision and sought qualified help for personal concerns.",
-        "ar": "ونتيجة لذلك، I made a cautious decision and sought qualified help for personal concerns."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2119,13 +2119,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I checked reputable guidance and avoided treating online comments as medical advice.",
+        "en": "That is a fair point. A personal experience does not necessarily establish that something works.",
         "ar": "أنت: هذه ملاحظة وجيهة. التجربة الشخصية لا تثبت بالضرورة فعالية شيء ما."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that I made a cautious decision and sought qualified help for personal concerns?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2184,16 +2184,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تكتشف رسومًا إضافية لم تكن ظاهرة بوضوح عند شراء خدمة.",
     "story": [
       {
-        "en": "During تكتشف رسومًا إضافية لم تكن ظاهرة بوضوح عند شراء خدمة, I realised that the final amount differed from the advertised price.",
-        "ar": "أثناء هذا الموقف، أدركت أن the final amount differed from the advertised price."
+        "en": "When this situation arose, I realised that the final amount differed from the advertised price.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I requested an itemised explanation and referred to the original terms.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I requested an itemised explanation and referred to the original terms."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then requested an itemised explanation and referred to the original terms..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the provider removed an incorrectly applied charge.",
-        "ar": "ونتيجة لذلك، the provider removed an incorrectly applied charge."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2204,13 +2204,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I requested an itemised explanation and referred to the original terms.",
+        "en": "That is a fair point. Could you provide an itemised breakdown of the total?",
         "ar": "أنت: هذه ملاحظة وجيهة. هل يمكنك تقديم تفصيل لبنود المبلغ الإجمالي؟"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the provider removed an incorrectly applied charge?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2269,16 +2269,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تراجع عقدًا طويل الأجل وتريد التأكد من شروط الإلغاء والتجديد.",
     "story": [
       {
-        "en": "During تراجع عقدًا طويل الأجل وتريد التأكد من شروط الإلغاء والتجديد, I realised that the renewal clause could commit me for another full year.",
-        "ar": "أثناء هذا الموقف، أدركت أن the renewal clause could commit me for another full year."
+        "en": "When this situation arose, I realised that the renewal clause could commit me for another full year.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I asked for the clause to be clarified in writing before signing.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I asked for the clause to be clarified in writing before signing."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then asked for the clause to be clarified in writing before signing..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the agreement was amended to reflect the terms we had discussed.",
-        "ar": "ونتيجة لذلك، the agreement was amended to reflect the terms we had discussed."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2289,13 +2289,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I asked for the clause to be clarified in writing before signing.",
+        "en": "That is a fair point. I would like to clarify the conditions under which…",
         "ar": "أنت: هذه ملاحظة وجيهة. أود توضيح الشروط التي بموجبها…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the agreement was amended to reflect the terms we had discussed?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2354,16 +2354,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "لم تُحل مشكلة متكررة رغم محاولات التواصل السابقة.",
     "story": [
       {
-        "en": "During لم تُحل مشكلة متكررة رغم محاولات التواصل السابقة, I realised that the earlier responses had not addressed the underlying issue.",
-        "ar": "أثناء هذا الموقف، أدركت أن the earlier responses had not addressed the underlying issue."
+        "en": "When this situation arose, I realised that the earlier responses had not addressed the underlying issue.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I set out the timeline, attached evidence, and stated the outcome I was seeking.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I set out the timeline, attached evidence, and stated the outcome I was seeking."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then set out the timeline, attached evidence, and stated the outcome I was seeking..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the complaint was escalated and given a reference number.",
-        "ar": "ونتيجة لذلك، the complaint was escalated and given a reference number."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2374,13 +2374,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I set out the timeline, attached evidence, and stated the outcome I was seeking.",
+        "en": "That is a fair point. I am writing to raise a formal complaint regarding…",
         "ar": "أنت: هذه ملاحظة وجيهة. أكتب لتقديم شكوى رسمية بشأن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the complaint was escalated and given a reference number?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2439,16 +2439,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تعرض عليك جهة تجارية عرضًا يبدو جذابًا لكنه يتضمن شروطًا معقدة.",
     "story": [
       {
-        "en": "During تعرض عليك جهة تجارية عرضًا يبدو جذابًا لكنه يتضمن شروطًا معقدة, I realised that the headline rate did not reflect the full cost.",
-        "ar": "أثناء هذا الموقف، أدركت أن the headline rate did not reflect the full cost."
+        "en": "When this situation arose, I realised that the headline rate did not reflect the full cost.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I compared fees, risks, and conditions rather than focusing on one figure.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I compared fees, risks, and conditions rather than focusing on one figure."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared fees, risks, and conditions rather than focusing on one figure..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, I avoided a rushed commitment and requested independent clarification.",
-        "ar": "ونتيجة لذلك، I avoided a rushed commitment and requested independent clarification."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2459,13 +2459,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I compared fees, risks, and conditions rather than focusing on one figure.",
+        "en": "That is a fair point. The overall cost depends on more than the advertised rate.",
         "ar": "أنت: هذه ملاحظة وجيهة. تعتمد التكلفة الإجمالية على أكثر من السعر المعلن."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that I avoided a rushed commitment and requested independent clarification?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2524,16 +2524,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تحتاج إلى الاعتراض على مبلغ في فاتورة شهرية مع الاحتفاظ بعلاقة جيدة مع مقدم الخدمة.",
     "story": [
       {
-        "en": "During تحتاج إلى الاعتراض على مبلغ في فاتورة شهرية مع الاحتفاظ بعلاقة جيدة مع مقدم الخدمة, I realised that the meter reading appeared inconsistent with previous months.",
-        "ar": "أثناء هذا الموقف، أدركت أن the meter reading appeared inconsistent with previous months."
+        "en": "When this situation arose, I realised that the meter reading appeared inconsistent with previous months.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I shared the account details and requested a review of the calculation.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I shared the account details and requested a review of the calculation."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then shared the account details and requested a review of the calculation..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the provider corrected the bill and explained the adjustment.",
-        "ar": "ونتيجة لذلك، the provider corrected the bill and explained the adjustment."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2544,13 +2544,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I shared the account details and requested a review of the calculation.",
+        "en": "That is a fair point. Would you be able to review this charge?",
         "ar": "أنت: هذه ملاحظة وجيهة. هل يمكنكم مراجعة هذه الرسوم؟"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the provider corrected the bill and explained the adjustment?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2609,16 +2609,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تنتشر صورة مع تعليق يربطها بحدث حديث، لكن السياق غير واضح.",
     "story": [
       {
-        "en": "During تنتشر صورة مع تعليق يربطها بحدث حديث لكن السياق غير واضح, I realised that the image might have been taken in a different place or year.",
-        "ar": "أثناء هذا الموقف، أدركت أن the image might have been taken in a different place or year."
+        "en": "When this situation arose, I realised that the image might have been taken in a different place or year.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I used a reverse image search and compared reports from independent outlets.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I used a reverse image search and compared reports from independent outlets."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then used a reverse image search and compared reports from independent outlets..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, I shared a correction with links to the original context.",
-        "ar": "ونتيجة لذلك، I shared a correction with links to the original context."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2629,13 +2629,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I used a reverse image search and compared reports from independent outlets.",
+        "en": "That is a fair point. The context of the image needs to be checked.",
         "ar": "أنت: هذه ملاحظة وجيهة. ينبغي التحقق من سياق الصورة."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that I shared a correction with links to the original context?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2694,16 +2694,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يطلب تطبيق جديد صلاحيات لا تبدو ضرورية لوظيفته.",
     "story": [
       {
-        "en": "During يطلب تطبيق جديد صلاحيات لا تبدو ضرورية لوظيفته, I realised that the requested permissions seemed disproportionate.",
-        "ar": "أثناء هذا الموقف، أدركت أن the requested permissions seemed disproportionate."
+        "en": "When this situation arose, I realised that the requested permissions seemed disproportionate.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I reviewed the privacy settings and limited access to essential features.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I reviewed the privacy settings and limited access to essential features."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then reviewed the privacy settings and limited access to essential features..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, I could use the service without exposing unnecessary personal data.",
-        "ar": "ونتيجة لذلك، I could use the service without exposing unnecessary personal data."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2714,13 +2714,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I reviewed the privacy settings and limited access to essential features.",
+        "en": "That is a fair point. There is no clear reason for the app to access…",
         "ar": "أنت: هذه ملاحظة وجيهة. لا يوجد سبب واضح يبرر وصول التطبيق إلى…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that I could use the service without exposing unnecessary personal data?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2779,16 +2779,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يقترح فريقك استخدام أداة توليدية للتعامل مع بيانات العملاء.",
     "story": [
       {
-        "en": "During يقترح فريقك استخدام أداة توليدية للتعامل مع بيانات العملاء, I realised that automation could save time but might expose confidential information.",
-        "ar": "أثناء هذا الموقف، أدركت أن automation could save time but might expose confidential information."
+        "en": "When this situation arose, I realised that automation could save time but might expose confidential information.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I proposed a controlled trial with human review and clear data rules.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I proposed a controlled trial with human review and clear data rules."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then proposed a controlled trial with human review and clear data rules..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the team adopted the tool for low-risk tasks first.",
-        "ar": "ونتيجة لذلك، the team adopted the tool for low-risk tasks first."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2799,13 +2799,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I proposed a controlled trial with human review and clear data rules.",
+        "en": "That is a fair point. The benefits need to be weighed against the risks.",
         "ar": "أنت: هذه ملاحظة وجيهة. ينبغي موازنة الفوائد بالمخاطر."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the team adopted the tool for low-risk tasks first?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2864,16 +2864,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يتحول نقاش عام إلى تبادل اتهامات وتعليقات شخصية.",
     "story": [
       {
-        "en": "During يتحول نقاش عام إلى تبادل اتهامات وتعليقات شخصية, I realised that the conversation was no longer addressing the original question.",
-        "ar": "أثناء هذا الموقف، أدركت أن the conversation was no longer addressing the original question."
+        "en": "When this situation arose, I realised that the conversation was no longer addressing the original question.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I summarised the points of disagreement and asked for evidence.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I summarised the points of disagreement and asked for evidence."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then summarised the points of disagreement and asked for evidence..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, some participants returned to a more useful discussion.",
-        "ar": "ونتيجة لذلك، some participants returned to a more useful discussion."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2884,13 +2884,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I summarised the points of disagreement and asked for evidence.",
+        "en": "That is a fair point. Let us focus on the claim rather than the person making it.",
         "ar": "أنت: هذه ملاحظة وجيهة. دعونا نركز على الادعاء لا على الشخص الذي يطرحه."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that some participants returned to a more useful discussion?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -2949,16 +2949,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تواجه خللًا متكررًا في خدمة رقمية وتحتاج إلى مساعدة فعالة.",
     "story": [
       {
-        "en": "During تواجه خللًا متكررًا في خدمة رقمية وتحتاج إلى مساعدة فعالة, I realised that the problem occurred only under a particular set of conditions.",
-        "ar": "أثناء هذا الموقف، أدركت أن the problem occurred only under a particular set of conditions."
+        "en": "When this situation arose, I realised that the problem occurred only under a particular set of conditions.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I documented the steps, error message, and attempts to reproduce it.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I documented the steps, error message, and attempts to reproduce it."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then documented the steps, error message, and attempts to reproduce it..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, support identified the cause and provided a workaround.",
-        "ar": "ونتيجة لذلك، support identified the cause and provided a workaround."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -2969,13 +2969,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I documented the steps, error message, and attempts to reproduce it.",
+        "en": "That is a fair point. The issue seems to occur whenever…",
         "ar": "أنت: هذه ملاحظة وجيهة. يبدو أن المشكلة تحدث كلما…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that support identified the cause and provided a workaround?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3034,16 +3034,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يطلب منك طرفان من العائلة المساعدة في حل خلاف حول مناسبة مشتركة.",
     "story": [
       {
-        "en": "During يطلب منك طرفان من العائلة المساعدة في حل خلاف حول مناسبة مشتركة, I realised that each person felt that their concerns had been dismissed.",
-        "ar": "أثناء هذا الموقف، أدركت أن each person felt that their concerns had been dismissed."
+        "en": "When this situation arose, I realised that each person felt that their concerns had been dismissed.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I gave both sides time to explain and identified what they actually agreed on.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I gave both sides time to explain and identified what they actually agreed on."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then gave both sides time to explain and identified what they actually agreed on..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, they reached an arrangement that respected the most important needs.",
-        "ar": "ونتيجة لذلك، they reached an arrangement that respected the most important needs."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3054,13 +3054,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I gave both sides time to explain and identified what they actually agreed on.",
+        "en": "That is a fair point. Would it help if we looked for what you both agree on?",
         "ar": "أنت: هذه ملاحظة وجيهة. هل يفيد أن نبحث عما تتفقان عليه؟"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that they reached an arrangement that respected the most important needs?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3119,16 +3119,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تكتشف أنك أرسلت معلومات غير دقيقة تسببت في إرباك زملائك.",
     "story": [
       {
-        "en": "During تكتشف أنك أرسلت معلومات غير دقيقة تسببت في إرباك زملائك, I realised that the mistake had created extra work for several people.",
-        "ar": "أثناء هذا الموقف، أدركت أن the mistake had created extra work for several people."
+        "en": "When this situation arose, I realised that the mistake had created extra work for several people.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I took responsibility, corrected the information, and explained how I would prevent a repeat.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I took responsibility, corrected the information, and explained how I would prevent a repeat."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then took responsibility, corrected the information, and explained how I would prevent a repeat..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the team regained confidence because the response was direct and practical.",
-        "ar": "ونتيجة لذلك، the team regained confidence because the response was direct and practical."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3139,13 +3139,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I took responsibility, corrected the information, and explained how I would prevent a repeat.",
+        "en": "That is a fair point. I take responsibility for the error and will…",
         "ar": "أنت: هذه ملاحظة وجيهة. أتحمل مسؤولية الخطأ وسأقوم بـ…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the team regained confidence because the response was direct and practical?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3204,16 +3204,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تشارك في نقاش مجتمعي وتختلف مع رأي يحظى بتأييد واسع.",
     "story": [
       {
-        "en": "During تشارك في نقاش مجتمعي وتختلف مع رأي يحظى بتأييد واسع, I realised that agreeing just to avoid disagreement would hide an important concern.",
-        "ar": "أثناء هذا الموقف، أدركت أن agreeing just to avoid disagreement would hide an important concern."
+        "en": "When this situation arose, I realised that agreeing just to avoid disagreement would hide an important concern.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I acknowledged the valid points and explained where my interpretation differed.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I acknowledged the valid points and explained where my interpretation differed."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then acknowledged the valid points and explained where my interpretation differed..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the exchange remained respectful and opened up another perspective.",
-        "ar": "ونتيجة لذلك، the exchange remained respectful and opened up another perspective."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3224,13 +3224,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I acknowledged the valid points and explained where my interpretation differed.",
+        "en": "That is a fair point. I agree with part of that view; however,…",
         "ar": "أنت: هذه ملاحظة وجيهة. أتفق مع جزء من هذا الرأي، لكن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the exchange remained respectful and opened up another perspective?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3289,16 +3289,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تعمل مع متطوعين تختلف خبراتهم وتوقعاتهم بشأن فعالية محلية.",
     "story": [
       {
-        "en": "During تعمل مع متطوعين تختلف خبراتهم وتوقعاتهم بشأن فعالية محلية, I realised that unclear responsibilities were causing duplicated effort.",
-        "ar": "أثناء هذا الموقف، أدركت أن unclear responsibilities were causing duplicated effort."
+        "en": "When this situation arose, I realised that unclear responsibilities were causing duplicated effort.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I created a shared plan and matched tasks to people's strengths.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I created a shared plan and matched tasks to people's strengths."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then created a shared plan and matched tasks to people's strengths..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the event ran smoothly and participants felt included.",
-        "ar": "ونتيجة لذلك، the event ran smoothly and participants felt included."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3309,13 +3309,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I created a shared plan and matched tasks to people's strengths.",
+        "en": "That is a fair point. To make sure everyone is represented, we could…",
         "ar": "أنت: هذه ملاحظة وجيهة. لضمان تمثيل الجميع، يمكننا أن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the event ran smoothly and participants felt included?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3374,16 +3374,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تحتاج إلى نقل خبر قد يسبب قلقًا لأحد أفراد العائلة.",
     "story": [
       {
-        "en": "During تحتاج إلى نقل خبر قد يسبب قلقًا لأحد أفراد العائلة, I realised that the timing and wording could affect how the news was received.",
-        "ar": "أثناء هذا الموقف، أدركت أن the timing and wording could affect how the news was received."
+        "en": "When this situation arose, I realised that the timing and wording could affect how the news was received.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I chose a private moment and explained what was known without exaggeration.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I chose a private moment and explained what was known without exaggeration."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then chose a private moment and explained what was known without exaggeration..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the conversation allowed questions and a calmer discussion of next steps.",
-        "ar": "ونتيجة لذلك، the conversation allowed questions and a calmer discussion of next steps."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3394,13 +3394,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I chose a private moment and explained what was known without exaggeration.",
+        "en": "That is a fair point. I want to explain this carefully, because…",
         "ar": "أنت: هذه ملاحظة وجيهة. أريد أن أوضح هذا بحرص، لأن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the conversation allowed questions and a calmer discussion of next steps?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3459,16 +3459,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تشارك في لقاء عن تغيرات الطقس وتأثيرها في منطقتك.",
     "story": [
       {
-        "en": "During تشارك في لقاء عن تغيرات الطقس وتأثيرها في منطقتك, I realised that individual actions matter, but infrastructure also shapes outcomes.",
-        "ar": "أثناء هذا الموقف، أدركت أن individual actions matter, but infrastructure also shapes outcomes."
+        "en": "When this situation arose, I realised that individual actions matter, but infrastructure also shapes outcomes.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I connected local observations with broader evidence and practical responses.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I connected local observations with broader evidence and practical responses."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then connected local observations with broader evidence and practical responses..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the group identified changes that residents and local services could make.",
-        "ar": "ونتيجة لذلك، the group identified changes that residents and local services could make."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3479,13 +3479,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I connected local observations with broader evidence and practical responses.",
+        "en": "That is a fair point. The issue is more complex than it may first appear.",
         "ar": "أنت: هذه ملاحظة وجيهة. المسألة أكثر تعقيدًا مما قد تبدو عليه أولًا."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the group identified changes that residents and local services could make?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3544,16 +3544,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تريد إقناع إدارة مبنى بتقليل المواد أحادية الاستخدام.",
     "story": [
       {
-        "en": "During تريد إقناع إدارة مبنى بتقليل المواد أحادية الاستخدام, I realised that the current system made reusable options inconvenient.",
-        "ar": "أثناء هذا الموقف، أدركت أن the current system made reusable options inconvenient."
+        "en": "When this situation arose, I realised that the current system made reusable options inconvenient.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I proposed clear collection points and measured the amount of waste avoided.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I proposed clear collection points and measured the amount of waste avoided."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then proposed clear collection points and measured the amount of waste avoided..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the pilot reduced waste and showed where further changes were needed.",
-        "ar": "ونتيجة لذلك، the pilot reduced waste and showed where further changes were needed."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3564,13 +3564,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I proposed clear collection points and measured the amount of waste avoided.",
+        "en": "That is a fair point. A practical first step would be to…",
         "ar": "أنت: هذه ملاحظة وجيهة. قد تكون الخطوة العملية الأولى هي…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the pilot reduced waste and showed where further changes were needed?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3629,16 +3629,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تشارك في حوار عن صعوبة وصول بعض السكان إلى خدمات أساسية.",
     "story": [
       {
-        "en": "During تشارك في حوار عن صعوبة وصول بعض السكان إلى خدمات أساسية, I realised that the same service was not equally accessible to everyone.",
-        "ar": "أثناء هذا الموقف، أدركت أن the same service was not equally accessible to everyone."
+        "en": "When this situation arose, I realised that the same service was not equally accessible to everyone.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I considered transport, cost, digital access, and different support needs.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I considered transport, cost, digital access, and different support needs."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then considered transport, cost, digital access, and different support needs..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the proposal included more than one way to access the service.",
-        "ar": "ونتيجة لذلك، the proposal included more than one way to access the service."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3649,13 +3649,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I considered transport, cost, digital access, and different support needs.",
+        "en": "That is a fair point. Accessibility should be considered from the outset.",
         "ar": "أنت: هذه ملاحظة وجيهة. ينبغي مراعاة سهولة الوصول منذ البداية."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the proposal included more than one way to access the service?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3714,16 +3714,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تراجع نتائج حملة مجتمعية وتريد معرفة ما إذا كان أثرها مستدامًا.",
     "story": [
       {
-        "en": "During تراجع نتائج حملة مجتمعية وتريد معرفة ما إذا كان أثرها مستدامًا, I realised that the number of attendees did not show whether behaviour had changed.",
-        "ar": "أثناء هذا الموقف، أدركت أن the number of attendees did not show whether behaviour had changed."
+        "en": "When this situation arose, I realised that the number of attendees did not show whether behaviour had changed.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I compared follow-up data with the original goals and participant feedback.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I compared follow-up data with the original goals and participant feedback."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared follow-up data with the original goals and participant feedback..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the next campaign focused on long-term participation.",
-        "ar": "ونتيجة لذلك، the next campaign focused on long-term participation."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3734,13 +3734,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I compared follow-up data with the original goals and participant feedback.",
+        "en": "That is a fair point. We need to distinguish immediate results from lasting impact.",
         "ar": "أنت: هذه ملاحظة وجيهة. علينا التمييز بين النتائج الفورية والأثر المستمر."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the next campaign focused on long-term participation?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3799,16 +3799,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تقدم اقتراحًا لمعالجة مشكلة ضوضاء أو ازدحام تؤثر في السكان.",
     "story": [
       {
-        "en": "During تقدم اقتراحًا لمعالجة مشكلة ضوضاء أو ازدحام تؤثر في السكان, I realised that a solution that helped one group might inconvenience another.",
-        "ar": "أثناء هذا الموقف، أدركت أن a solution that helped one group might inconvenience another."
+        "en": "When this situation arose, I realised that a solution that helped one group might inconvenience another.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I gathered residents' views and compared several possible measures.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I gathered residents' views and compared several possible measures."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then gathered residents' views and compared several possible measures..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the final recommendation balanced practical needs and wider effects.",
-        "ar": "ونتيجة لذلك، the final recommendation balanced practical needs and wider effects."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3819,13 +3819,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I gathered residents' views and compared several possible measures.",
+        "en": "That is a fair point. Any solution should take the wider community into account.",
         "ar": "أنت: هذه ملاحظة وجيهة. ينبغي أن يراعي أي حل احتياجات المجتمع الأوسع."
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the final recommendation balanced practical needs and wider effects?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3884,16 +3884,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تروي موقفًا حدث في العمل وتحتاج إلى ترتيب الأحداث وشرح دوافع الأشخاص.",
     "story": [
       {
-        "en": "During تروي موقفًا حدث في العمل وتحتاج إلى ترتيب الأحداث وشرح دوافع الأشخاص, I realised that the sequence of events was easy to misunderstand.",
-        "ar": "أثناء هذا الموقف، أدركت أن the sequence of events was easy to misunderstand."
+        "en": "When this situation arose, I realised that the sequence of events was easy to misunderstand.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I separated what I had witnessed from what I had later been told.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I separated what I had witnessed from what I had later been told."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then separated what I had witnessed from what I had later been told..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, listeners could follow the timeline and understand the uncertainty.",
-        "ar": "ونتيجة لذلك، listeners could follow the timeline and understand the uncertainty."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3904,13 +3904,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I separated what I had witnessed from what I had later been told.",
+        "en": "That is a fair point. As far as I could tell at the time,…",
         "ar": "أنت: هذه ملاحظة وجيهة. على حد ما استطعت فهمه وقتها…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that listeners could follow the timeline and understand the uncertainty?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -3969,16 +3969,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يطلب منك فريقك تبرير توصية اتخذتها بعد مقارنة خيارات متعددة.",
     "story": [
       {
-        "en": "During يطلب منك فريقك تبرير توصية اتخذتها بعد مقارنة خيارات متعددة, I realised that the strongest argument depended on assumptions that needed testing.",
-        "ar": "أثناء هذا الموقف، أدركت أن the strongest argument depended on assumptions that needed testing."
+        "en": "When this situation arose, I realised that the strongest argument depended on assumptions that needed testing.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I presented the evidence, acknowledged its limits, and explained the remaining uncertainty.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I presented the evidence, acknowledged its limits, and explained the remaining uncertainty."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then presented the evidence, acknowledged its limits, and explained the remaining uncertainty..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the team could evaluate the recommendation without overstating its certainty.",
-        "ar": "ونتيجة لذلك، the team could evaluate the recommendation without overstating its certainty."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -3989,13 +3989,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I presented the evidence, acknowledged its limits, and explained the remaining uncertainty.",
+        "en": "That is a fair point. The evidence points towards…, although it does not prove…",
         "ar": "أنت: هذه ملاحظة وجيهة. تشير الأدلة إلى…، رغم أنها لا تثبت…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the team could evaluate the recommendation without overstating its certainty?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -4054,16 +4054,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يطرح أحد الحضور سؤالًا تفصيليًا لا تملك إجابته الكاملة.",
     "story": [
       {
-        "en": "During يطرح أحد الحضور سؤالًا تفصيليًا لا تملك إجابته الكاملة, I realised that guessing would damage the credibility of the presentation.",
-        "ar": "أثناء هذا الموقف، أدركت أن guessing would damage the credibility of the presentation."
+        "en": "When this situation arose, I realised that guessing would damage the credibility of the presentation.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I stated what I knew, identified the gap, and offered to follow up.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I stated what I knew, identified the gap, and offered to follow up."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then stated what I knew, identified the gap, and offered to follow up..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the audience received a reliable answer after the session.",
-        "ar": "ونتيجة لذلك، the audience received a reliable answer after the session."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -4074,13 +4074,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I stated what I knew, identified the gap, and offered to follow up.",
+        "en": "That is a fair point. I would not want to speculate; what I can say is…",
         "ar": "أنت: هذه ملاحظة وجيهة. لا أريد التخمين؛ ما يمكنني قوله هو…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the audience received a reliable answer after the session?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -4139,16 +4139,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تكتب رأيًا حول قضية لها فوائد ومخاطر حقيقية.",
     "story": [
       {
-        "en": "During تكتب رأيًا حول قضية لها فوائد ومخاطر حقيقية, I realised that neither position accounted for all the available evidence.",
-        "ar": "أثناء هذا الموقف، أدركت أن neither position accounted for all the available evidence."
+        "en": "When this situation arose, I realised that neither position accounted for all the available evidence.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I compared the strongest arguments and stated the conditions that could change my view.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I compared the strongest arguments and stated the conditions that could change my view."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then compared the strongest arguments and stated the conditions that could change my view..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, the conclusion recognised trade-offs instead of forcing a simple answer.",
-        "ar": "ونتيجة لذلك، the conclusion recognised trade-offs instead of forcing a simple answer."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -4159,13 +4159,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I compared the strongest arguments and stated the conditions that could change my view.",
+        "en": "That is a fair point. On balance, I would argue that…",
         "ar": "أنت: هذه ملاحظة وجيهة. بعد الموازنة، أرى أن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that the conclusion recognised trade-offs instead of forcing a simple answer?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
@@ -4224,16 +4224,16 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تقدم توصية بعد مراجعة آراء متعددة وبيانات غير مكتملة.",
     "story": [
       {
-        "en": "During تقدم توصية بعد مراجعة آراء متعددة وبيانات غير مكتملة, I realised that a confident recommendation still needed to acknowledge uncertainty.",
-        "ar": "أثناء هذا الموقف، أدركت أن a confident recommendation still needed to acknowledge uncertainty."
+        "en": "When this situation arose, I realised that a confident recommendation still needed to acknowledge uncertainty.",
+        "ar": "في هذا الموقف، أدركت أن التعامل مع الأمر يحتاج إلى فهم المشكلة قبل اتخاذ القرار."
       },
       {
-        "en": "Rather than reacting immediately, I I ranked the options against agreed criteria and explained the consequences of each.",
-        "ar": "وبدلًا من التسرع في رد الفعل، I ranked the options against agreed criteria and explained the consequences of each."
+        "en": "Rather than reacting immediately, I paused, considered the options, and then ranked the options against agreed criteria and explained the consequences of each..",
+        "ar": "وبدلًا من التسرع في رد الفعل، اخترت التعامل مع الموقف بهدوء ووضوح."
       },
       {
         "en": "As a result, decision-makers had a clear recommendation and a fallback plan.",
-        "ar": "ونتيجة لذلك، decision-makers had a clear recommendation and a fallback plan."
+        "ar": "ونتيجة لذلك، أصبح من الممكن الوصول إلى خطوة عملية تساعد على المضي قدمًا."
       }
     ],
     "dialogue": [
@@ -4244,13 +4244,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a fair point. I ranked the options against agreed criteria and explained the consequences of each.",
+        "en": "That is a fair point. My recommendation is…, on the understanding that…",
         "ar": "أنت: هذه ملاحظة وجيهة. توصيتي هي… على أساس أن…"
       },
       {
         "who": "Colleague",
-        "en": "So, can we agree that decision-makers had a clear recommendation and a fallback plan?",
-        "ar": "الزميل: إذن، هل يمكننا الاتفاق على هذه الخطوة العملية؟"
+        "en": "Would it make sense to take that approach?",
+        "ar": "الزميل: هل سيكون من المناسب اتباع هذا النهج؟"
       }
     ],
     "expressions": [
