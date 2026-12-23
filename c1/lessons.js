@@ -78,12 +78,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the assumptions behind the disagreement, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the assumptions behind the disagreement is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -163,12 +163,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the distinction between intent and impact, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the distinction between intent and impact is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -248,12 +248,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the limits of a generalisation, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the limits of a generalisation is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -333,12 +333,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around a reservation about the proposal, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that a reservation about the proposal is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -418,12 +418,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the need to reset the discussion, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the need to reset the discussion is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -503,12 +503,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the nuance of indirect disagreement, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the nuance of indirect disagreement is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -588,12 +588,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the importance of setting boundaries, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the importance of setting boundaries is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -673,12 +673,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the role of cultural expectations, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the role of cultural expectations is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -758,12 +758,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the difference between an excuse and accountability, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the difference between an excuse and accountability is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -843,12 +843,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the interests beneath each position, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the interests beneath each position is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -928,12 +928,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the need for a clear decision process, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the need for a clear decision process is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1013,12 +1013,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the trade-off between scope and capacity, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the trade-off between scope and capacity is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1098,12 +1098,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the balance between candour and tact, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the balance between candour and tact is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1183,12 +1183,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the importance of transparent communication, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the importance of transparent communication is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1268,12 +1268,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the long-term value of the initiative, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the long-term value of the initiative is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1353,12 +1353,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the difference between correlation and causation, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the difference between correlation and causation is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1438,12 +1438,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the credibility of the source, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the credibility of the source is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1523,12 +1523,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the structure of the argument, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the structure of the argument is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1608,12 +1608,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the weakness in the reasoning, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the weakness in the reasoning is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1693,12 +1693,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the uncertainty surrounding the findings, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the uncertainty surrounding the findings is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1778,12 +1778,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the distinction between preliminary and established findings, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the distinction between preliminary and established findings is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1863,12 +1863,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the limits of general applicability, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the limits of general applicability is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1948,12 +1948,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the degree of uncertainty, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the degree of uncertainty is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2033,12 +2033,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the interaction between evidence and personal circumstances, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the interaction between evidence and personal circumstances is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2118,12 +2118,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the distinction between likelihood and impact, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the distinction between likelihood and impact is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2203,12 +2203,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the ambiguity in the clause, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the ambiguity in the clause is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2288,12 +2288,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the documented sequence of events, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the documented sequence of events is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2373,12 +2373,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the total cost of ownership, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the total cost of ownership is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2458,12 +2458,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the basis for the refund request, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the basis for the refund request is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2543,12 +2543,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the balance between liquidity and return, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the balance between liquidity and return is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2628,12 +2628,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the framing of the headline, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the framing of the headline is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2713,12 +2713,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the need for independent verification, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the need for independent verification is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2798,12 +2798,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the principle of data minimisation, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the principle of data minimisation is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2883,12 +2883,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the distribution of benefits and disruption, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the distribution of benefits and disruption is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2968,12 +2968,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the responsibility to correct misinformation, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the responsibility to correct misinformation is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3053,12 +3053,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the competing interests within the community, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the competing interests within the community is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3138,12 +3138,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the complexity of belonging, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the complexity of belonging is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3223,12 +3223,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the difference between activity and impact, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the difference between activity and impact is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3308,12 +3308,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the need for a safe and respectful exchange, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the need for a safe and respectful exchange is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3393,12 +3393,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the unequal effects of a uniform policy, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the unequal effects of a uniform policy is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3478,12 +3478,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the full life-cycle impact, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the full life-cycle impact is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3563,12 +3563,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the distribution of costs and benefits, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the distribution of costs and benefits is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3648,12 +3648,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the evidence behind the environmental claim, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the evidence behind the environmental claim is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3733,12 +3733,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the need for adaptive planning, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the need for adaptive planning is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3818,12 +3818,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the limits and benefits of each option, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the limits and benefits of each option is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3903,12 +3903,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the turning point in the experience, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the turning point in the experience is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3988,12 +3988,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the audience's principal concern, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the audience's principal concern is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -4073,12 +4073,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the decision that needs to be made, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the decision that needs to be made is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -4158,12 +4158,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the boundary of what the evidence can support, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the boundary of what the evidence can support is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -4243,12 +4243,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
+        "en": "I would frame the question around the most consequential unknown, rather than treating the first interpretation as definitive.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the practical implications.",
+        "en": "Agreed. The crucial point is to ensure that the most consequential unknown is reflected in the final decision.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
