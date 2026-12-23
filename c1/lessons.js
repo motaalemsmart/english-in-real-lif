@@ -1301,9 +1301,9 @@ window.REAL_LIFE_LESSONS = [
         "example": "The strategic benefit extends beyond this quarter."
       },
       {
-        "en": "to substantiate",
-        "ar": "يدعم بالدليل",
-        "example": "Substantiate the projected savings."
+        "en": "to validate",
+        "ar": "يدعم بالصحة",
+        "example": "We need to validate the figures before publication."
       },
       {
         "en": "milestone",
@@ -1638,7 +1638,7 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "fallacy",
         "ar": "مغالطة",
-        "example": "That conclusion relies on a false dilemma."
+        "example": "The argument contains a logical fallacy."
       },
       {
         "en": "counterargument",
@@ -1816,9 +1816,9 @@ window.REAL_LIFE_LESSONS = [
         "example": "Replication is essential in scientific research."
       },
       {
-        "en": "to substantiate",
-        "ar": "يثبت أو يدعم",
-        "example": "Further trials are needed to substantiate the claim."
+        "en": "to corroborate",
+        "ar": "يؤيد بمصدر آخر",
+        "example": "A second source may corroborate the account."
       }
     ],
     "quiz": [
@@ -2743,7 +2743,7 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "hallucination",
         "ar": "معلومة مختلقة من النظام",
-        "example": "The system produced a fabricated citation."
+        "example": "The model's hallucination included a fabricated source."
       },
       {
         "en": "verifiable",
@@ -3086,9 +3086,9 @@ window.REAL_LIFE_LESSONS = [
         "example": "Stakeholder engagement should begin early."
       },
       {
-        "en": "trade-off",
-        "ar": "مفاضلة",
-        "example": "The trade-off needs to be made explicit."
+        "en": "compromise",
+        "ar": "حل وسط",
+        "example": "The compromise balanced speed and quality."
       },
       {
         "en": "inclusive",
@@ -3686,9 +3686,9 @@ window.REAL_LIFE_LESSONS = [
         "example": "Independent verification strengthens credibility."
       },
       {
-        "en": "measurable",
-        "ar": "قابل للقياس",
-        "example": "The target must be measurable."
+        "en": "quantifiable",
+        "ar": "قابل للقياس الكمي",
+        "example": "The benefits should be quantifiable."
       }
     ],
     "quiz": [
@@ -3936,9 +3936,9 @@ window.REAL_LIFE_LESSONS = [
         "example": "That conversation was a turning point."
       },
       {
-        "en": "to reassess",
-        "ar": "يعيد التقييم",
-        "example": "The experience led me to reassess my priorities."
+        "en": "to reconsider",
+        "ar": "يعيد النظر",
+        "example": "We may need to reconsider the decision."
       },
       {
         "en": "retrospective",
@@ -4186,9 +4186,9 @@ window.REAL_LIFE_LESSONS = [
     ],
     "vocab": [
       {
-        "en": "to substantiate",
-        "ar": "يدعم بالدليل",
-        "example": "I cannot substantiate that figure yet."
+        "en": "to verify",
+        "ar": "يتحقق من",
+        "example": "Please verify the figures independently."
       },
       {
         "en": "scope",
@@ -4281,9 +4281,9 @@ window.REAL_LIFE_LESSONS = [
         "example": "Set a threshold for reassessment."
       },
       {
-        "en": "contingency",
-        "ar": "خطة بديلة",
-        "example": "Keep a contingency ready."
+        "en": "fallback",
+        "ar": "خيار احتياطي",
+        "example": "We kept a fallback in case the first plan failed."
       }
     ],
     "quiz": [
