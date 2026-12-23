@@ -59,15 +59,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the assumptions behind the disagreement.",
-        "ar": "كشف هذا الموقف بوضوح الافتراضات التي يقوم عليها الخلاف."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I asked each colleague to state what they were taking for granted, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, we identified the real point of disagreement and reframed the decision; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، حددنا موضع الخلاف الحقيقي وأعدنا صياغة القرار"
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -144,15 +144,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the distinction between intent and impact.",
-        "ar": "كشف هذا الموقف بوضوح الفرق بين النية والأثر."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I acknowledged how my wording had landed before clarifying my intention, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the conversation became more candid without turning defensive; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، أصبح الحوار أكثر صراحة دون أن يتحول إلى موقف دفاعي"
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -229,15 +229,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the limits of a generalisation.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يستند أحد المشاركين إلى تجربة محدودة ليصدر حكمًا واسعًا على مجموعة كاملة.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I pointed out that one example could not support such a sweeping claim, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the group considered a broader range of evidence; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -314,15 +314,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus a reservation about the proposal.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تحتاج إلى إبداء تحفظ واضح على مقترح يحظى بتأييد واسع داخل الفريق.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I acknowledged its merits while explaining the risk that had not been addressed, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the team agreed to test the proposal against additional criteria; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -399,15 +399,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the need to reset the discussion.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يتحول اجتماع مهم إلى تبادل للمواقف، وتحتاج إلى إعادة النقاش نحو الهدف المشترك.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I summarised the points of agreement and separated them from unresolved questions, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the participants returned to the issue with a clearer structure; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -484,15 +484,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the nuance of indirect disagreement.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يرد شريك دولي بعبارات مهذبة لا تعكس موافقة فعلية على المقترح.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I treated the response as a request for clarification rather than consent, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, we avoided a premature commitment and explored the concern; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -569,15 +569,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the importance of setting boundaries.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يطلب منك صديق التزامًا متكررًا يتعارض مع وقتك ومسؤولياتك.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I explained my constraints without dismissing the other person's needs, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, we agreed on an arrangement that respected both sides; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -654,15 +654,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the role of cultural expectations.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يُفسَّر أسلوب مباشر في الحديث على أنه جفاء في بيئة عمل متعددة الثقافات.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I asked how the comment had been interpreted instead of assuming offence, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, we agreed on a communication style that felt respectful to everyone; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -739,15 +739,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the difference between an excuse and accountability.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تكتشف أن معلومة غير دقيقة نقلتها تسببت في إرباك شخص آخر.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I acknowledged the error, explained its impact, and offered a concrete correction, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, trust began to recover because the apology was followed by action; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -824,15 +824,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the interests beneath each position.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يطلب منك طرفان متقاربان العمل معًا رغم اختلافهما حول طريقة التنفيذ.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I invited both sides to describe what mattered most to them, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, they identified a shared priority and designed a compromise; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -909,15 +909,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the need for a clear decision process.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تدير اجتماعًا يضم خبراء تختلف أولوياتهم ومستوياتهم من الصلاحية.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I circulated the intended outcomes and invited concise evidence-based contributions, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the group reached a decision with explicit owners and deadlines; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -994,15 +994,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the trade-off between scope and capacity.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يعرض عميل شروطًا جذابة لكنها تتجاوز الموارد المتاحة لفريقك.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I separated essential requirements from negotiable preferences, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, we agreed on phased delivery without compromising the core outcome; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1079,15 +1079,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the balance between candour and tact.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يحتاج أحد أعضاء الفريق إلى ملاحظة صريحة بشأن جودة عمله المتكررة.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I described observable behaviour and its consequences rather than judging character, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the colleague understood the issue and agreed on measurable improvements; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1164,15 +1164,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the importance of transparent communication.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يؤثر خلل مفاجئ في خدمة أساسية، ويتوقع العملاء تحديثًا واضحًا.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I verified what was known, distinguished it from speculation, and set a time for the next update, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, customers received reliable information while the team worked on recovery; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1249,15 +1249,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the long-term value of the initiative.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تقدم مبادرة طويلة الأمد أمام إدارة تريد نتائج سريعة وقابلة للقياس.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I linked the strategic objective to near-term indicators and foreseeable risks, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the proposal gained support for a controlled pilot; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1334,15 +1334,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the difference between correlation and causation.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يعرض تقرير علاقة إحصائية وكأنها دليل قاطع على أن عاملًا واحدًا تسبب في النتيجة.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I examined alternative explanations and asked how the data had been collected, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the conclusion was rewritten to reflect the limits of the evidence; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1419,15 +1419,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the credibility of the source.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تجد مقالًا جذابًا يستشهد بدراسة لا يوضح منهجيتها أو تمويلها.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I traced the original research and checked its methods and conflicts of interest, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, I used the article cautiously and cited the primary study instead; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1504,15 +1504,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the structure of the argument.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تحتاج إلى شرح نقاش طويل لزميل لم يحضر الاجتماعات السابقة.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I distinguished the central claim from supporting evidence and unresolved objections, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the summary preserved the nuance without reproducing every detail; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1589,15 +1589,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the weakness in the reasoning.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يستخدم متحدث مثالًا استثنائيًا لتقويض نتيجة تدعمها أدلة متعددة.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I explained why the example did not address the broader body of evidence, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the discussion returned to the strength of the overall argument; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1674,15 +1674,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the uncertainty surrounding the findings.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تشير النتائج إلى اتجاه واعد لكنها لا تسمح بتوصية نهائية.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I stated what the data suggested and what remained unknown, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the team agreed to gather further evidence before scaling the intervention; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1759,15 +1759,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the distinction between preliminary and established findings.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تنتشر نتيجة أولية لدراسة صحية ويبدأ الناس في التعامل معها كأنها حقيقة نهائية.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I checked the study design and explained why replication mattered, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the discussion became more balanced and less alarmist; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1844,15 +1844,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the limits of general applicability.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يسألك شخص عن توصية عامة رغم أن ظروفه تختلف عن المشاركين في الدراسة.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I explained the population studied and avoided extending the findings beyond it, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the person understood why individual context matters; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -1929,15 +1929,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the degree of uncertainty.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تحتاج إلى اتخاذ قرار يومي بينما لا تزال بعض المعلومات الأساسية غير مكتملة.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I separated what was known from what was plausible and what required confirmation, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, we chose a cautious option and agreed to revisit it; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2014,15 +2014,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the interaction between evidence and personal circumstances.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تختلف مع صديق حول نصيحة شائعة تتجاهل الفروق الفردية والظروف الواقعية.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I acknowledged the general principle while noting the importance of context, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, we focused on sustainable habits rather than rigid rules; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2099,15 +2099,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the distinction between likelihood and impact.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تحتاج إلى شرح خطر منخفض الاحتمال لكنه مرتفع الأثر دون إثارة الذعر.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I described both dimensions and outlined proportionate precautions, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the audience understood the risk without exaggerating it; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2184,15 +2184,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the ambiguity in the clause.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تلاحظ أن صياغة بند في عقد خدمة تسمح بأكثر من تفسير.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I asked for a written definition and checked how the clause affected both parties, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the revised wording reduced the scope for dispute; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2269,15 +2269,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the documented sequence of events.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تتكرر مشكلة في خدمة مدفوعة، وتحتاج إلى شكوى مهنية مدعومة بسجل واضح.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I organised dates, reference numbers, and previous attempts to resolve the issue, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the provider could investigate the complaint without relying on assumptions; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2354,15 +2354,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the total cost of ownership.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يبدو عرض منخفض التكلفة جذابًا لكنه يتضمن رسومًا وشروطًا إضافية.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I compared recurring fees, exclusions, cancellation terms, and likely usage, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the apparently cheaper option proved less economical over time; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2439,15 +2439,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the basis for the refund request.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: ترفض جهة خدمة طلبك الأولي للاسترداد رغم وجود مستندات تدعم موقفك.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I referred to the agreed terms and asked for the decision to be reviewed, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the case was escalated with the relevant evidence attached; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2524,15 +2524,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the balance between liquidity and return.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تحتاج إلى الاختيار بين سيولة فورية ومكسب محتمل على المدى الطويل.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I considered the time horizon, downside exposure, and emergency needs, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, I chose an option consistent with the actual constraints; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2609,15 +2609,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the framing of the headline.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يعرض عنوان خبر جانبًا واحدًا من دراسة ويغفل القيود الأساسية.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I compared the headline with the original findings and identified what had been omitted, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, I shared a more accurate summary with the relevant context; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2694,15 +2694,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the need for independent verification.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: ينتج نظام آلي إجابة واثقة تتضمن مصادر لا يمكن التحقق منها.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I checked each reference and separated verifiable claims from unsupported details, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the final response was corrected before it was circulated; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2779,15 +2779,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the principle of data minimisation.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يقترح تطبيق جديد صلاحيات واسعة لا تتناسب مع الوظيفة التي يقدمها.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I reviewed the permissions and declined access that was not necessary, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, I reduced the amount of personal information exposed; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2864,15 +2864,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the distribution of benefits and disruption.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يخشى زملاء أن تؤدي أداة جديدة إلى إلغاء مهامهم بدلًا من تطويرها.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I acknowledged the uncertainty and proposed retraining alongside a transparent impact review, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the conversation shifted from speculation to practical safeguards; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -2949,15 +2949,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the responsibility to correct misinformation.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تنتشر معلومة غير دقيقة في مجموعة واسعة ويطلب منك أحدهم تأكيدها.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I checked authoritative sources and corrected the claim without humiliating its author, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the correction was more likely to be accepted and shared; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3034,15 +3034,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the competing interests within the community.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تتناقش مجموعة مجتمعية حول مشروع يحقق منفعة للبعض ويثير مخاوف لدى آخرين.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I mapped the concerns and looked for safeguards that addressed the most significant impacts, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the group identified conditions under which the project could proceed; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3119,15 +3119,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the complexity of belonging.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يختلف المشاركون حول معنى الانتماء في مجتمع تتعدد فيه التجارب والهويات.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I avoided treating the community as homogeneous and invited individual perspectives, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the discussion made room for experiences that had previously been overlooked; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3204,15 +3204,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the difference between activity and impact.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تبدو مبادرة محلية ناجحة، لكن أثرها الفعلي لم يُقَس بعد.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I suggested defining outcomes before expanding the programme, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the organisers agreed to collect meaningful feedback; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3289,15 +3289,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the need for a safe and respectful exchange.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يطرح أحد الحضور تجربة مؤلمة خلال لقاء عام ويحتاج النقاش إلى عناية خاصة.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I acknowledged the contribution and set clear expectations for respectful discussion, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, participants could disagree without dismissing personal experience; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3374,15 +3374,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the unequal effects of a uniform policy.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تظهر بيانات محلية أن إجراءً موحدًا لا يخدم جميع الفئات بالقدر نفسه.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I compared outcomes across groups and proposed adjustments based on evidence, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the revised approach became more responsive to different needs; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3459,15 +3459,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the full life-cycle impact.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تختلف الأطراف حول حل بيئي بسبب تباين التكلفة والأثر على المدى الطويل.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I compared immediate costs with resource use and long-term consequences, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the preferred option reflected a broader assessment than its purchase price; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3544,15 +3544,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the distribution of costs and benefits.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تتطلب سياسة جديدة موازنة خفض الانبعاثات مع احتياجات الأسر والشركات.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I outlined who would bear the costs and which measures could ease the transition, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the proposal became more credible because its trade-offs were explicit; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3629,15 +3629,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the evidence behind the environmental claim.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تستخدم شركة وصفًا بيئيًا واسعًا دون تقديم بيانات قابلة للفحص.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I looked for measurable targets and independent verification, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the claim was treated cautiously until supporting data were published; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3714,15 +3714,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the need for adaptive planning.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تحتاج منطقة محلية إلى خطة تراعي المخاطر الحالية والسيناريوهات المستقبلية.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I recommended measures that could be adjusted as local evidence developed, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the plan became more resilient to changing conditions; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3799,15 +3799,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the limits and benefits of each option.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تطلب لجنة منك توصية عملية رغم أن كل خيار ينطوي على آثار جانبية.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I ranked the options against transparent criteria and stated the remaining uncertainties, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the committee received a defensible recommendation rather than an unrealistic promise; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3884,15 +3884,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the turning point in the experience.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تستعيد تجربة مهنية جعلتك تعيد النظر في اعتقاد كنت تتمسك به.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I reconstructed the sequence and explained what changed my interpretation, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the account showed not only what happened but why it mattered; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -3969,15 +3969,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the audience's principal concern.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تعرض مبادرة على جمهور يريد معرفة المخاطر قبل سماع الفوائد.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I opened with the problem, presented evidence, and addressed the strongest objection, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the audience could evaluate the proposal on its merits; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -4054,15 +4054,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the decision that needs to be made.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تحتاج الإدارة إلى خلاصة قصيرة تقارن الخيارات وتحدد الخطوة التالية.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I distilled the evidence into options, implications, and a clear recommendation, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the brief enabled decision-makers to act without losing sight of the caveats; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -4139,15 +4139,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the boundary of what the evidence can support.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: يطرح أحد الحضور سؤالًا خارج نطاق البيانات المتاحة لديك.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I answered the part I could substantiate and committed to checking the remainder, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, the response maintained credibility without pretending to know everything; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
@@ -4224,15 +4224,15 @@ window.REAL_LIFE_LESSONS = [
     "story": [
       {
         "en": "The situation brought into focus the most consequential unknown.",
-        "ar": "كشف هذا الموقف بوضوح الجانب الأساسي في الموقف: تواجه اختيارًا عاجلًا مع معلومات ناقصة وعواقب محتملة متعددة.."
+        "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
         "en": "Rather than relying on an immediate impression, I I identified the reversible elements and set a trigger for reviewing the decision, while making the relevant constraints explicit.",
-        "ar": "وبدلًا من الاعتماد على الانطباع الأول، اتبعت نهجًا مدروسًا، ووضحت العوامل والقيود ذات الصلة."
+        "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
         "en": "Ultimately, we acted promptly while preserving room to adjust; the experience reinforced the value of precision, context, and proportionate judgement.",
-        "ar": "وفي النهاية، تحقق تقدم عملي في معالجة الموقف، مع الحفاظ على الدقة ومراعاة السياق."
+        "ar": "وفي النهاية، ساعد هذا النهج على الوصول إلى نتيجة أكثر توازنًا، وأكد أهمية الدقة ومراعاة السياق."
       }
     ],
     "dialogue": [
