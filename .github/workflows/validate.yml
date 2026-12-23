@@ -24,3 +24,7 @@ jobs:
           node --check b2/lessons.js
           node --check b2/scripts/validate.js
           node b2/scripts/validate.js
+          node --check c1/app.js
+          node --check c1/lessons.js
+          node --check c1/scripts/validate.js
+          node c1/scripts/validate.js
