@@ -20,3 +20,7 @@ jobs:
           node scripts/validate.js
           node a2/scripts/validate.js
           node b1/scripts/validate.js
+          node --check b2/app.js
+          node --check b2/lessons.js
+          node --check b2/scripts/validate.js
+          node b2/scripts/validate.js
