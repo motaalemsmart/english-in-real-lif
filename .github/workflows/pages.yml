@@ -1,4 +1,4 @@
-name: Deploy English in Real Life A1, A2, B1 and B2 to GitHub Pages
+name: Deploy English in Real Life A1, A2, B1, B2 and C1 to GitHub Pages
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: false
-      - name: Validate A1, A2, B1 and B2
+      - name: Validate A1, A2, B1, B2 and C1
         run: |
           node --check app.js
           node --check lessons.js
@@ -34,6 +34,9 @@ jobs:
           node --check b2/app.js
           node --check b2/lessons.js
           node b2/scripts/validate.js
+          node --check c1/app.js
+          node --check c1/lessons.js
+          node c1/scripts/validate.js
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
