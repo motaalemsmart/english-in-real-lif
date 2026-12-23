@@ -59,7 +59,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تدير نقاشًا حساسًا حول مسؤولية قرار سابق.",
     "story": [
       {
-        "en": "تدير نقاشًا حساسًا حول مسؤولية قرار سابق. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would separate the timeline from each person's interpretation.",
         "ar": "في هذا الموقف، تدير نقاشًا حساسًا حول مسؤولية قرار سابق. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -68,13 +68,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "Both colleagues agree to examine the record before drawing conclusions. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، Both colleagues agree to examine the record before drawing conclusions. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تدير نقاشًا حساسًا حول مسؤولية قرار سابق.",
+        "en": "I understand the concern, but I would separate the timeline from each person's interpretation.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -84,7 +84,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إدارة خلاف دقيق دون تبسيط الموقف?",
+        "en": "That is more persuasive. How would you apply the concept of underlying assumption here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -95,12 +95,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إدارة خلاف دقيق دون تبسيط الموقف.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “underlying assumption”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إدارة خلاف دقيق دون تبسيط الموقف is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to qualify” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -109,22 +109,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "underlying assumption",
         "ar": "افتراض ضمني",
-        "example": "The underlying assumption of this decision became central when we considered إدارة خلاف دقيق دون تبسيط الموقف."
+        "example": "The team discussed the expression “underlying assumption” before finalising the recommendation."
       },
       {
         "en": "to qualify",
         "ar": "يقيّد أو يحدد",
-        "example": "The to qualify of this decision became central when we considered إدارة خلاف دقيق دون تبسيط الموقف."
+        "example": "The team discussed the expression “to qualify” before finalising the recommendation."
       },
       {
         "en": "common ground",
         "ar": "أرضية مشتركة",
-        "example": "The common ground of this decision became central when we considered إدارة خلاف دقيق دون تبسيط الموقف."
+        "example": "The team discussed the expression “common ground” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إدارة خلاف دقيق دون تبسيط الموقف?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of underlying assumption?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would separate the timeline from each person's interpretation.",
@@ -144,7 +144,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تلاحظ أن اجتماعًا يبني قراراته على افتراض لم يختبره أحد.",
     "story": [
       {
-        "en": "تلاحظ أن اجتماعًا يبني قراراته على افتراض لم يختبره أحد. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would make the premise explicit and ask what evidence could disconfirm it.",
         "ar": "في هذا الموقف، تلاحظ أن اجتماعًا يبني قراراته على افتراض لم يختبره أحد. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -153,13 +153,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The group revises its recommendation and identifies a testable condition. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The group revises its recommendation and identifies a testable condition. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تلاحظ أن اجتماعًا يبني قراراته على افتراض لم يختبره أحد.",
+        "en": "I understand the concern, but I would make the premise explicit and ask what evidence could disconfirm it.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -169,7 +169,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in كشف الافتراضات غير المعلنة?",
+        "en": "That is more persuasive. How would you apply the concept of misinterpretation here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -180,12 +180,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding كشف الافتراضات غير المعلنة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “misinterpretation”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that كشف الافتراضات غير المعلنة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to clarify” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -194,22 +194,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "misinterpretation",
         "ar": "سوء فهم",
-        "example": "The misinterpretation of this decision became central when we considered كشف الافتراضات غير المعلنة."
+        "example": "The team discussed the expression “misinterpretation” before finalising the recommendation."
       },
       {
         "en": "to clarify",
         "ar": "يوضّح",
-        "example": "The to clarify of this decision became central when we considered كشف الافتراضات غير المعلنة."
+        "example": "The team discussed the expression “to clarify” before finalising the recommendation."
       },
       {
         "en": "constructive",
         "ar": "بنّاء",
-        "example": "The constructive of this decision became central when we considered كشف الافتراضات غير المعلنة."
+        "example": "The team discussed the expression “constructive” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: كشف الافتراضات غير المعلنة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of misinterpretation?",
         "options": [
           "I would make the premise explicit and ask what evidence could disconfirm it.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -229,7 +229,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "ترفض اقتراحًا مهمًا من شخص أعلى منك منصبًا وتحافظ على العلاقة.",
     "story": [
       {
-        "en": "ترفض اقتراحًا مهمًا من شخص أعلى منك منصبًا وتحافظ على العلاقة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would challenge the reasoning rather than the judgement of its author.",
         "ar": "في هذا الموقف، ترفض اقتراحًا مهمًا من شخص أعلى منك منصبًا وتحافظ على العلاقة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -238,13 +238,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The proposal is amended without turning the discussion into a personal dispute. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The proposal is amended without turning the discussion into a personal dispute. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but ترفض اقتراحًا مهمًا من شخص أعلى منك منصبًا وتحافظ على العلاقة.",
+        "en": "I understand the concern, but I would challenge the reasoning rather than the judgement of its author.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -254,7 +254,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in الاعتراض دون إهانة?",
+        "en": "That is more persuasive. How would you apply the concept of generalisation here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -265,12 +265,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding الاعتراض دون إهانة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “generalisation”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that الاعتراض دون إهانة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “anecdotal” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -279,22 +279,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "generalisation",
         "ar": "تعميم",
-        "example": "The generalisation of this decision became central when we considered الاعتراض دون إهانة."
+        "example": "The team discussed the expression “generalisation” before finalising the recommendation."
       },
       {
         "en": "anecdotal",
         "ar": "قائم على تجربة فردية",
-        "example": "The anecdotal of this decision became central when we considered الاعتراض دون إهانة."
+        "example": "The team discussed the expression “anecdotal” before finalising the recommendation."
       },
       {
         "en": "to substantiate",
         "ar": "يدعم بالدليل",
-        "example": "The to substantiate of this decision became central when we considered الاعتراض دون إهانة."
+        "example": "The team discussed the expression “to substantiate” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: الاعتراض دون إهانة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of generalisation?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -314,7 +314,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تستمع إلى روايتين مختلفتين عن واقعة مهنية.",
     "story": [
       {
-        "en": "تستمع إلى روايتين مختلفتين عن واقعة مهنية. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would identify the precise point of divergence and ask each person to clarify it.",
         "ar": "في هذا الموقف، تستمع إلى روايتين مختلفتين عن واقعة مهنية. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -323,13 +323,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "A misunderstanding is identified before it escalates. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، A misunderstanding is identified before it escalates. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تستمع إلى روايتين مختلفتين عن واقعة مهنية.",
+        "en": "I understand the concern, but I would identify the precise point of divergence and ask each person to clarify it.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -339,7 +339,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التعامل مع تناقض في شهادة?",
+        "en": "That is more persuasive. How would you apply the concept of reservation here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -350,12 +350,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التعامل مع تناقض في شهادة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “reservation”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التعامل مع تناقض في شهادة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “viable” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -364,22 +364,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "reservation",
         "ar": "تحفّظ",
-        "example": "The reservation of this decision became central when we considered التعامل مع تناقض في شهادة."
+        "example": "The team discussed the expression “reservation” before finalising the recommendation."
       },
       {
         "en": "viable",
         "ar": "قابل للتطبيق",
-        "example": "The viable of this decision became central when we considered التعامل مع تناقض في شهادة."
+        "example": "The team discussed the expression “viable” before finalising the recommendation."
       },
       {
         "en": "to mitigate",
         "ar": "يخفف",
-        "example": "The to mitigate of this decision became central when we considered التعامل مع تناقض في شهادة."
+        "example": "The team discussed the expression “to mitigate” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التعامل مع تناقض في شهادة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of reservation?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would identify the precise point of divergence and ask each person to clarify it.",
@@ -399,7 +399,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تساعد فريقًا على تحويل موقف قطعي إلى صياغة تسمح بالحوار.",
     "story": [
       {
-        "en": "تساعد فريقًا على تحويل موقف قطعي إلى صياغة تسمح بالحوار. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would preserve the concern while making the claim proportionate to the evidence.",
         "ar": "في هذا الموقف، تساعد فريقًا على تحويل موقف قطعي إلى صياغة تسمح بالحوار. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -408,13 +408,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The revised statement is firm without being needlessly absolute. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The revised statement is firm without being needlessly absolute. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تساعد فريقًا على تحويل موقف قطعي إلى صياغة تسمح بالحوار.",
+        "en": "I understand the concern, but I would preserve the concern while making the claim proportionate to the evidence.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -424,7 +424,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إعادة صياغة موقف متشدد?",
+        "en": "That is more persuasive. How would you apply the concept of to reframe here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -435,12 +435,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إعادة صياغة موقف متشدد.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “to reframe”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إعادة صياغة موقف متشدد is assessed against the available evidence.",
+        "en": "Any discussion of the expression “contentious” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -449,22 +449,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "to reframe",
         "ar": "يعيد صياغة الإطار",
-        "example": "The to reframe of this decision became central when we considered إعادة صياغة موقف متشدد."
+        "example": "The team discussed the expression “to reframe” before finalising the recommendation."
       },
       {
         "en": "contentious",
         "ar": "مثير للخلاف",
-        "example": "The contentious of this decision became central when we considered إعادة صياغة موقف متشدد."
+        "example": "The team discussed the expression “contentious” before finalising the recommendation."
       },
       {
         "en": "resolution",
         "ar": "تسوية أو حل",
-        "example": "The resolution of this decision became central when we considered إعادة صياغة موقف متشدد."
+        "example": "The team discussed the expression “resolution” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إعادة صياغة موقف متشدد?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of to reframe?",
         "options": [
           "I would preserve the concern while making the claim proportionate to the evidence.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -484,7 +484,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تتفاوض مع جهة تملك نفوذًا أكبر وتحتاج إلى تحسين شروط الاتفاق.",
     "story": [
       {
-        "en": "تتفاوض مع جهة تملك نفوذًا أكبر وتحتاج إلى تحسين شروط الاتفاق. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would identify non-negotiables and trade flexibility on lesser issues.",
         "ar": "في هذا الموقف، تتفاوض مع جهة تملك نفوذًا أكبر وتحتاج إلى تحسين شروط الاتفاق. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -493,13 +493,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The parties reach a conditional agreement with safeguards. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The parties reach a conditional agreement with safeguards. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تتفاوض مع جهة تملك نفوذًا أكبر وتحتاج إلى تحسين شروط الاتفاق.",
+        "en": "I understand the concern, but I would identify non-negotiables and trade flexibility on lesser issues.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -509,7 +509,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التفاوض على شروط غير متكافئة?",
+        "en": "That is more persuasive. How would you apply the concept of implicit here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -520,12 +520,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التفاوض على شروط غير متكافئة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “implicit”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التفاوض على شروط غير متكافئة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to infer” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -534,22 +534,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "implicit",
         "ar": "ضمني",
-        "example": "The implicit of this decision became central when we considered التفاوض على شروط غير متكافئة."
+        "example": "The team discussed the expression “implicit” before finalising the recommendation."
       },
       {
         "en": "to infer",
         "ar": "يستنتج",
-        "example": "The to infer of this decision became central when we considered التفاوض على شروط غير متكافئة."
+        "example": "The team discussed the expression “to infer” before finalising the recommendation."
       },
       {
         "en": "diplomatic",
         "ar": "دبلوماسي",
-        "example": "The diplomatic of this decision became central when we considered التفاوض على شروط غير متكافئة."
+        "example": "The team discussed the expression “diplomatic” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التفاوض على شروط غير متكافئة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of implicit?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -569,7 +569,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تقدم تنازلًا محدودًا مقابل مكسب استراتيجي أكبر.",
     "story": [
       {
-        "en": "تقدم تنازلًا محدودًا مقابل مكسب استراتيجي أكبر. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would make the concession explicit, reciprocal, and conditional on delivery.",
         "ar": "في هذا الموقف، تقدم تنازلًا محدودًا مقابل مكسب استراتيجي أكبر. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -578,13 +578,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The negotiation moves forward with a clear exchange of commitments. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The negotiation moves forward with a clear exchange of commitments. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تقدم تنازلًا محدودًا مقابل مكسب استراتيجي أكبر.",
+        "en": "I understand the concern, but I would make the concession explicit, reciprocal, and conditional on delivery.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -594,7 +594,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in صياغة تنازل ذكي?",
+        "en": "That is more persuasive. How would you apply the concept of boundary here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -605,12 +605,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding صياغة تنازل ذكي.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “boundary”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that صياغة تنازل ذكي is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to accommodate” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -619,22 +619,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "boundary",
         "ar": "حدّ شخصي",
-        "example": "The boundary of this decision became central when we considered صياغة تنازل ذكي."
+        "example": "The team discussed the expression “boundary” before finalising the recommendation."
       },
       {
         "en": "to accommodate",
         "ar": "يراعي أو يستوعب",
-        "example": "The to accommodate of this decision became central when we considered صياغة تنازل ذكي."
+        "example": "The team discussed the expression “to accommodate” before finalising the recommendation."
       },
       {
         "en": "reciprocal",
         "ar": "متبادل",
-        "example": "The reciprocal of this decision became central when we considered صياغة تنازل ذكي."
+        "example": "The team discussed the expression “reciprocal” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: صياغة تنازل ذكي?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of boundary?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would make the concession explicit, reciprocal, and conditional on delivery.",
@@ -654,7 +654,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تتوسط بين ثلاث جهات لكل منها أولويات مختلفة.",
     "story": [
       {
-        "en": "تتوسط بين ثلاث جهات لكل منها أولويات مختلفة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would map overlapping interests before proposing linked compromises.",
         "ar": "في هذا الموقف، تتوسط بين ثلاث جهات لكل منها أولويات مختلفة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -663,13 +663,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The group agrees on shared outcomes and separate duties. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The group agrees on shared outcomes and separate duties. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تتوسط بين ثلاث جهات لكل منها أولويات مختلفة.",
+        "en": "I understand the concern, but I would map overlapping interests before proposing linked compromises.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -679,7 +679,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إدارة مفاوضات متعددة الأطراف?",
+        "en": "That is more persuasive. How would you apply the concept of cultural norm here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -690,12 +690,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إدارة مفاوضات متعددة الأطراف.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “cultural norm”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إدارة مفاوضات متعددة الأطراف is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to interpret” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -704,22 +704,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "cultural norm",
         "ar": "عرف ثقافي",
-        "example": "The cultural norm of this decision became central when we considered إدارة مفاوضات متعددة الأطراف."
+        "example": "The team discussed the expression “cultural norm” before finalising the recommendation."
       },
       {
         "en": "to interpret",
         "ar": "يفسّر",
-        "example": "The to interpret of this decision became central when we considered إدارة مفاوضات متعددة الأطراف."
+        "example": "The team discussed the expression “to interpret” before finalising the recommendation."
       },
       {
         "en": "considerate",
         "ar": "مراعٍ للآخرين",
-        "example": "The considerate of this decision became central when we considered إدارة مفاوضات متعددة الأطراف."
+        "example": "The team discussed the expression “considerate” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إدارة مفاوضات متعددة الأطراف?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of cultural norm?",
         "options": [
           "I would map overlapping interests before proposing linked compromises.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -739,7 +739,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يستخدم الطرف الآخر ضغط الوقت لدفعك إلى قبول عرض غير مكتمل.",
     "story": [
       {
-        "en": "يستخدم الطرف الآخر ضغط الوقت لدفعك إلى قبول عرض غير مكتمل. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would resist artificial urgency and request the information needed for a decision.",
         "ar": "في هذا الموقف، يستخدم الطرف الآخر ضغط الوقت لدفعك إلى قبول عرض غير مكتمل. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -748,13 +748,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The deadline is extended and outstanding terms are documented. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The deadline is extended and outstanding terms are documented. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but يستخدم الطرف الآخر ضغط الوقت لدفعك إلى قبول عرض غير مكتمل.",
+        "en": "I understand the concern, but I would resist artificial urgency and request the information needed for a decision.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -764,7 +764,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in الرد على مناورة تفاوضية?",
+        "en": "That is more persuasive. How would you apply the concept of accountability here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -775,12 +775,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding الرد على مناورة تفاوضية.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “accountability”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that الرد على مناورة تفاوضية is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to rectify” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -789,22 +789,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "accountability",
         "ar": "تحمّل المسؤولية",
-        "example": "The accountability of this decision became central when we considered الرد على مناورة تفاوضية."
+        "example": "The team discussed the expression “accountability” before finalising the recommendation."
       },
       {
         "en": "to rectify",
         "ar": "يصحح",
-        "example": "The to rectify of this decision became central when we considered الرد على مناورة تفاوضية."
+        "example": "The team discussed the expression “to rectify” before finalising the recommendation."
       },
       {
         "en": "sincere",
         "ar": "صادق",
-        "example": "The sincere of this decision became central when we considered الرد على مناورة تفاوضية."
+        "example": "The team discussed the expression “sincere” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: الرد على مناورة تفاوضية?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of accountability?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -824,7 +824,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تصل المفاوضات إلى طريق مسدود رغم محاولات متعددة.",
     "story": [
       {
-        "en": "تصل المفاوضات إلى طريق مسدود رغم محاولات متعددة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would summarise agreements, isolate the unresolved issue, and propose a pause.",
         "ar": "في هذا الموقف، تصل المفاوضات إلى طريق مسدود رغم محاولات متعددة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -833,13 +833,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "Both sides leave with a clear record and a route to resume talks. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، Both sides leave with a clear record and a route to resume talks. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تصل المفاوضات إلى طريق مسدود رغم محاولات متعددة.",
+        "en": "I understand the concern, but I would summarise agreements, isolate the unresolved issue, and propose a pause.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -849,7 +849,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إنهاء تفاوض متعثر باحتراف?",
+        "en": "That is more persuasive. How would you apply the concept of mediation here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -860,12 +860,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إنهاء تفاوض متعثر باحتراف.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “mediation”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إنهاء تفاوض متعثر باحتراف is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to reconcile” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -874,22 +874,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "mediation",
         "ar": "وساطة",
-        "example": "The mediation of this decision became central when we considered إنهاء تفاوض متعثر باحتراف."
+        "example": "The team discussed the expression “mediation” before finalising the recommendation."
       },
       {
         "en": "to reconcile",
         "ar": "يوفّق",
-        "example": "The to reconcile of this decision became central when we considered إنهاء تفاوض متعثر باحتراف."
+        "example": "The team discussed the expression “to reconcile” before finalising the recommendation."
       },
       {
         "en": "mutual",
         "ar": "متبادل",
-        "example": "The mutual of this decision became central when we considered إنهاء تفاوض متعثر باحتراف."
+        "example": "The team discussed the expression “mutual” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إنهاء تفاوض متعثر باحتراف?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of mediation?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would summarise agreements, isolate the unresolved issue, and propose a pause.",
@@ -909,7 +909,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تراجع تقريرًا يخلط بين تزامن حدثين وكون أحدهما سببًا للآخر.",
     "story": [
       {
-        "en": "تراجع تقريرًا يخلط بين تزامن حدثين وكون أحدهما سببًا للآخر. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would examine alternative explanations and evidence of the proposed mechanism.",
         "ar": "في هذا الموقف، تراجع تقريرًا يخلط بين تزامن حدثين وكون أحدهما سببًا للآخر. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -918,13 +918,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The report distinguishes observation from causal inference. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The report distinguishes observation from causal inference. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تراجع تقريرًا يخلط بين تزامن حدثين وكون أحدهما سببًا للآخر.",
+        "en": "I understand the concern, but I would examine alternative explanations and evidence of the proposed mechanism.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -934,7 +934,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التمييز بين الارتباط والسببية?",
+        "en": "That is more persuasive. How would you apply the concept of stakeholder here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -945,12 +945,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التمييز بين الارتباط والسببية.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “stakeholder”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التمييز بين الارتباط والسببية is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to facilitate” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -959,22 +959,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "stakeholder",
         "ar": "صاحب مصلحة",
-        "example": "The stakeholder of this decision became central when we considered التمييز بين الارتباط والسببية."
+        "example": "The team discussed the expression “stakeholder” before finalising the recommendation."
       },
       {
         "en": "to facilitate",
         "ar": "يدير أو ييسّر",
-        "example": "The to facilitate of this decision became central when we considered التمييز بين الارتباط والسببية."
+        "example": "The team discussed the expression “to facilitate” before finalising the recommendation."
       },
       {
         "en": "deliverable",
         "ar": "مخرج مطلوب",
-        "example": "The deliverable of this decision became central when we considered التمييز بين الارتباط والسببية."
+        "example": "The team discussed the expression “deliverable” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التمييز بين الارتباط والسببية?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of stakeholder?",
         "options": [
           "I would examine alternative explanations and evidence of the proposed mechanism.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -994,7 +994,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تقيّم دراسة تعتمد على عينة صغيرة وغير ممثلة.",
     "story": [
       {
-        "en": "تقيّم دراسة تعتمد على عينة صغيرة وغير ممثلة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would qualify the claim and specify the population the findings describe.",
         "ar": "في هذا الموقف، تقيّم دراسة تعتمد على عينة صغيرة وغير ممثلة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1003,13 +1003,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The research team narrows its conclusion and plans a broader study. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The research team narrows its conclusion and plans a broader study. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تقيّم دراسة تعتمد على عينة صغيرة وغير ممثلة.",
+        "en": "I understand the concern, but I would qualify the claim and specify the population the findings describe.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1019,7 +1019,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in تقييم قوة عينة بحثية?",
+        "en": "That is more persuasive. How would you apply the concept of trade-off here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1030,12 +1030,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding تقييم قوة عينة بحثية.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “trade-off”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that تقييم قوة عينة بحثية is assessed against the available evidence.",
+        "en": "Any discussion of the expression “feasible” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1044,22 +1044,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "trade-off",
         "ar": "مفاضلة",
-        "example": "The trade-off of this decision became central when we considered تقييم قوة عينة بحثية."
+        "example": "The team discussed the expression “trade-off” before finalising the recommendation."
       },
       {
         "en": "feasible",
         "ar": "قابل للتنفيذ",
-        "example": "The feasible of this decision became central when we considered تقييم قوة عينة بحثية."
+        "example": "The team discussed the expression “feasible” before finalising the recommendation."
       },
       {
         "en": "to negotiate",
         "ar": "يفاوض",
-        "example": "The to negotiate of this decision became central when we considered تقييم قوة عينة بحثية."
+        "example": "The team discussed the expression “to negotiate” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: تقييم قوة عينة بحثية?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of trade-off?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -1079,7 +1079,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تلاحظ أن رسمًا بيانيًا يستخدم مقياسًا مضللًا.",
     "story": [
       {
-        "en": "تلاحظ أن رسمًا بيانيًا يستخدم مقياسًا مضللًا. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would inspect the underlying values and present the scale transparently.",
         "ar": "في هذا الموقف، تلاحظ أن رسمًا بيانيًا يستخدم مقياسًا مضللًا. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1088,13 +1088,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "Readers receive a more balanced account of the data. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، Readers receive a more balanced account of the data. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تلاحظ أن رسمًا بيانيًا يستخدم مقياسًا مضللًا.",
+        "en": "I understand the concern, but I would inspect the underlying values and present the scale transparently.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1104,7 +1104,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in كشف تحيز في عرض البيانات?",
+        "en": "That is more persuasive. How would you apply the concept of candour here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1115,12 +1115,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding كشف تحيز في عرض البيانات.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “candour”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that كشف تحيز في عرض البيانات is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to address” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1129,22 +1129,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "candour",
         "ar": "صراحة",
-        "example": "The candour of this decision became central when we considered كشف تحيز في عرض البيانات."
+        "example": "The team discussed the expression “candour” before finalising the recommendation."
       },
       {
         "en": "to address",
         "ar": "يعالج",
-        "example": "The to address of this decision became central when we considered كشف تحيز في عرض البيانات."
+        "example": "The team discussed the expression “to address” before finalising the recommendation."
       },
       {
         "en": "measurable",
         "ar": "قابل للقياس",
-        "example": "The measurable of this decision became central when we considered كشف تحيز في عرض البيانات."
+        "example": "The team discussed the expression “measurable” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: كشف تحيز في عرض البيانات?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of candour?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would inspect the underlying values and present the scale transparently.",
@@ -1164,7 +1164,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تلخص نقاشًا أكاديميًا متشعبًا لجمهور غير متخصص.",
     "story": [
       {
-        "en": "تلخص نقاشًا أكاديميًا متشعبًا لجمهور غير متخصص. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would preserve the central claim, its qualifications, and the strongest counterargument.",
         "ar": "في هذا الموقف، تلخص نقاشًا أكاديميًا متشعبًا لجمهور غير متخصص. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1173,13 +1173,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The audience understands both the conclusion and its limits. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The audience understands both the conclusion and its limits. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تلخص نقاشًا أكاديميًا متشعبًا لجمهور غير متخصص.",
+        "en": "I understand the concern, but I would preserve the central claim, its qualifications, and the strongest counterargument.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1189,7 +1189,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in تلخيص حجة معقدة بأمانة?",
+        "en": "That is more persuasive. How would you apply the concept of contingency here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1200,12 +1200,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding تلخيص حجة معقدة بأمانة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “contingency”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that تلخيص حجة معقدة بأمانة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to escalate” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1214,22 +1214,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "contingency",
         "ar": "خطة بديلة",
-        "example": "The contingency of this decision became central when we considered تلخيص حجة معقدة بأمانة."
+        "example": "The team discussed the expression “contingency” before finalising the recommendation."
       },
       {
         "en": "to escalate",
         "ar": "يصعّد",
-        "example": "The to escalate of this decision became central when we considered تلخيص حجة معقدة بأمانة."
+        "example": "The team discussed the expression “to escalate” before finalising the recommendation."
       },
       {
         "en": "transparent",
         "ar": "شفاف",
-        "example": "The transparent of this decision became central when we considered تلخيص حجة معقدة بأمانة."
+        "example": "The team discussed the expression “transparent” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: تلخيص حجة معقدة بأمانة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of contingency?",
         "options": [
           "I would preserve the central claim, its qualifications, and the strongest counterargument.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -1249,7 +1249,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يسألك مدير عن نتيجة لا تسمح البيانات الحالية بالجزم بها.",
     "story": [
       {
-        "en": "يسألك مدير عن نتيجة لا تسمح البيانات الحالية بالجزم بها. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would state what is known, what remains uncertain, and what would resolve the gap.",
         "ar": "في هذا الموقف، يسألك مدير عن نتيجة لا تسمح البيانات الحالية بالجزم بها. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1258,13 +1258,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The decision is postponed until the missing evidence is obtained. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The decision is postponed until the missing evidence is obtained. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but يسألك مدير عن نتيجة لا تسمح البيانات الحالية بالجزم بها.",
+        "en": "I understand the concern, but I would state what is known, what remains uncertain, and what would resolve the gap.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1274,7 +1274,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in الاعتراف بحدود المعرفة?",
+        "en": "That is more persuasive. How would you apply the concept of strategic here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1285,12 +1285,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding الاعتراف بحدود المعرفة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “strategic”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that الاعتراف بحدود المعرفة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to validate” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1299,22 +1299,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "strategic",
         "ar": "استراتيجي",
-        "example": "The strategic of this decision became central when we considered الاعتراف بحدود المعرفة."
+        "example": "The team discussed the expression “strategic” before finalising the recommendation."
       },
       {
         "en": "to validate",
         "ar": "يدعم بالصحة",
-        "example": "The to validate of this decision became central when we considered الاعتراف بحدود المعرفة."
+        "example": "The team discussed the expression “to validate” before finalising the recommendation."
       },
       {
         "en": "milestone",
         "ar": "مرحلة إنجاز",
-        "example": "The milestone of this decision became central when we considered الاعتراف بحدود المعرفة."
+        "example": "The team discussed the expression “milestone” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: الاعتراف بحدود المعرفة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of strategic?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -1334,7 +1334,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تكتب تقريرًا قصيرًا لصنّاع قرار لا يملكون وقتًا للتفاصيل.",
     "story": [
       {
-        "en": "تكتب تقريرًا قصيرًا لصنّاع قرار لا يملكون وقتًا للتفاصيل. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would lead with the decision required, then set out evidence, risks, and assumptions.",
         "ar": "في هذا الموقف، تكتب تقريرًا قصيرًا لصنّاع قرار لا يملكون وقتًا للتفاصيل. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1343,13 +1343,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The team can act while understanding the limits of the recommendation. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The team can act while understanding the limits of the recommendation. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تكتب تقريرًا قصيرًا لصنّاع قرار لا يملكون وقتًا للتفاصيل.",
+        "en": "I understand the concern, but I would lead with the decision required, then set out evidence, risks, and assumptions.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1359,7 +1359,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in كتابة تقرير تنفيذي بالغ الدقة?",
+        "en": "That is more persuasive. How would you apply the concept of correlation here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1370,12 +1370,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding كتابة تقرير تنفيذي بالغ الدقة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “correlation”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that كتابة تقرير تنفيذي بالغ الدقة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “causality” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1384,22 +1384,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "correlation",
         "ar": "ارتباط",
-        "example": "The correlation of this decision became central when we considered كتابة تقرير تنفيذي بالغ الدقة."
+        "example": "The team discussed the expression “correlation” before finalising the recommendation."
       },
       {
         "en": "causality",
         "ar": "علاقة سببية",
-        "example": "The causality of this decision became central when we considered كتابة تقرير تنفيذي بالغ الدقة."
+        "example": "The team discussed the expression “causality” before finalising the recommendation."
       },
       {
         "en": "confounding factor",
         "ar": "عامل مربك",
-        "example": "The confounding factor of this decision became central when we considered كتابة تقرير تنفيذي بالغ الدقة."
+        "example": "The team discussed the expression “confounding factor” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: كتابة تقرير تنفيذي بالغ الدقة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of correlation?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would lead with the decision required, then set out evidence, risks, and assumptions.",
@@ -1419,7 +1419,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تراجع رسالة عمل قد تُفهم على أنها اتهام مباشر.",
     "story": [
       {
-        "en": "تراجع رسالة عمل قد تُفهم على أنها اتهام مباشر. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would describe the impact, request clarification, and avoid imputing intent.",
         "ar": "في هذا الموقف، تراجع رسالة عمل قد تُفهم على أنها اتهام مباشر. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1428,13 +1428,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The recipient responds constructively rather than defensively. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The recipient responds constructively rather than defensively. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تراجع رسالة عمل قد تُفهم على أنها اتهام مباشر.",
+        "en": "I understand the concern, but I would describe the impact, request clarification, and avoid imputing intent.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1444,7 +1444,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إعادة صياغة رسالة شديدة اللهجة?",
+        "en": "That is more persuasive. How would you apply the concept of credibility here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1455,12 +1455,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إعادة صياغة رسالة شديدة اللهجة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “credibility”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إعادة صياغة رسالة شديدة اللهجة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “methodology” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1469,22 +1469,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "credibility",
         "ar": "مصداقية",
-        "example": "The credibility of this decision became central when we considered إعادة صياغة رسالة شديدة اللهجة."
+        "example": "The team discussed the expression “credibility” before finalising the recommendation."
       },
       {
         "en": "methodology",
         "ar": "منهجية",
-        "example": "The methodology of this decision became central when we considered إعادة صياغة رسالة شديدة اللهجة."
+        "example": "The team discussed the expression “methodology” before finalising the recommendation."
       },
       {
         "en": "bias",
         "ar": "تحيز",
-        "example": "The bias of this decision became central when we considered إعادة صياغة رسالة شديدة اللهجة."
+        "example": "The team discussed the expression “bias” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إعادة صياغة رسالة شديدة اللهجة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of credibility?",
         "options": [
           "I would describe the impact, request clarification, and avoid imputing intent.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -1504,7 +1504,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تنتقل من فعالية رسمية إلى حوار غير رسمي مع الحضور.",
     "story": [
       {
-        "en": "تنتقل من فعالية رسمية إلى حوار غير رسمي مع الحضور. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would adjust formality, idiom, and directness without changing the substance.",
         "ar": "في هذا الموقف، تنتقل من فعالية رسمية إلى حوار غير رسمي مع الحضور. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1513,13 +1513,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The exchange feels natural in both settings. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The exchange feels natural in both settings. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تنتقل من فعالية رسمية إلى حوار غير رسمي مع الحضور.",
+        "en": "I understand the concern, but I would adjust formality, idiom, and directness without changing the substance.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1529,7 +1529,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in اختيار السجل اللغوي المناسب?",
+        "en": "That is more persuasive. How would you apply the concept of premise here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1540,12 +1540,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding اختيار السجل اللغوي المناسب.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “premise”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that اختيار السجل اللغوي المناسب is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to synthesise” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1554,22 +1554,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "premise",
         "ar": "مقدمة منطقية",
-        "example": "The premise of this decision became central when we considered اختيار السجل اللغوي المناسب."
+        "example": "The team discussed the expression “premise” before finalising the recommendation."
       },
       {
         "en": "to synthesise",
         "ar": "يركب الأفكار",
-        "example": "The to synthesise of this decision became central when we considered اختيار السجل اللغوي المناسب."
+        "example": "The team discussed the expression “to synthesise” before finalising the recommendation."
       },
       {
         "en": "nuance",
         "ar": "دقة أو فارق دقيق",
-        "example": "The nuance of this decision became central when we considered اختيار السجل اللغوي المناسب."
+        "example": "The team discussed the expression “nuance” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: اختيار السجل اللغوي المناسب?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of premise?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -1589,7 +1589,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تشارك في نقاش ثقافي قد تُفهم فيه السخرية حرفيًا.",
     "story": [
       {
-        "en": "تشارك في نقاش ثقافي قد تُفهم فيه السخرية حرفيًا. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would signal the playful intent or choose a transparent formulation.",
         "ar": "في هذا الموقف، تشارك في نقاش ثقافي قد تُفهم فيه السخرية حرفيًا. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1598,13 +1598,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The humour lands without embarrassing anyone. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The humour lands without embarrassing anyone. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تشارك في نقاش ثقافي قد تُفهم فيه السخرية حرفيًا.",
+        "en": "I understand the concern, but I would signal the playful intent or choose a transparent formulation.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1614,7 +1614,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in استخدام السخرية بحذر?",
+        "en": "That is more persuasive. How would you apply the concept of fallacy here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1625,12 +1625,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding استخدام السخرية بحذر.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “fallacy”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that استخدام السخرية بحذر is assessed against the available evidence.",
+        "en": "Any discussion of the expression “counterargument” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1639,22 +1639,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "fallacy",
         "ar": "مغالطة",
-        "example": "The fallacy of this decision became central when we considered استخدام السخرية بحذر."
+        "example": "The team discussed the expression “fallacy” before finalising the recommendation."
       },
       {
         "en": "counterargument",
         "ar": "حجة مضادة",
-        "example": "The counterargument of this decision became central when we considered استخدام السخرية بحذر."
+        "example": "The team discussed the expression “counterargument” before finalising the recommendation."
       },
       {
         "en": "to undermine",
         "ar": "يقوّض",
-        "example": "The to undermine of this decision became central when we considered استخدام السخرية بحذر."
+        "example": "The team discussed the expression “to undermine” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: استخدام السخرية بحذر?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of fallacy?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would signal the playful intent or choose a transparent formulation.",
@@ -1674,7 +1674,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تلاحظ أن عبارة مهذبة تحمل رفضًا غير مباشر.",
     "story": [
       {
-        "en": "تلاحظ أن عبارة مهذبة تحمل رفضًا غير مباشر. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would acknowledge the hesitation without forcing a blunt refusal.",
         "ar": "في هذا الموقف، تلاحظ أن عبارة مهذبة تحمل رفضًا غير مباشر. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1683,13 +1683,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The conversation moves towards a more candid exchange. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The conversation moves towards a more candid exchange. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تلاحظ أن عبارة مهذبة تحمل رفضًا غير مباشر.",
+        "en": "I understand the concern, but I would acknowledge the hesitation without forcing a blunt refusal.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1699,7 +1699,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إدارة معنى ضمني في الحوار?",
+        "en": "That is more persuasive. How would you apply the concept of inconclusive here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1710,12 +1710,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إدارة معنى ضمني في الحوار.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “inconclusive”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إدارة معنى ضمني في الحوار is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to warrant” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1724,22 +1724,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "inconclusive",
         "ar": "غير حاسم",
-        "example": "The inconclusive of this decision became central when we considered إدارة معنى ضمني في الحوار."
+        "example": "The team discussed the expression “inconclusive” before finalising the recommendation."
       },
       {
         "en": "to warrant",
         "ar": "يبرر",
-        "example": "The to warrant of this decision became central when we considered إدارة معنى ضمني في الحوار."
+        "example": "The team discussed the expression “to warrant” before finalising the recommendation."
       },
       {
         "en": "provisional",
         "ar": "مؤقت",
-        "example": "The provisional of this decision became central when we considered إدارة معنى ضمني في الحوار."
+        "example": "The team discussed the expression “provisional” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إدارة معنى ضمني في الحوار?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of inconclusive?",
         "options": [
           "I would acknowledge the hesitation without forcing a blunt refusal.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -1759,7 +1759,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تتواصل مع عميل فقد ثقته بعد إخفاق متكرر.",
     "story": [
       {
-        "en": "تتواصل مع عميل فقد ثقته بعد إخفاق متكرر. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would acknowledge the impact, explain corrective action, and set measurable checkpoints.",
         "ar": "في هذا الموقف، تتواصل مع عميل فقد ثقته بعد إخفاق متكرر. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1768,13 +1768,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The client agrees to review progress against the commitments. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The client agrees to review progress against the commitments. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تتواصل مع عميل فقد ثقته بعد إخفاق متكرر.",
+        "en": "I understand the concern, but I would acknowledge the impact, explain corrective action, and set measurable checkpoints.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1784,7 +1784,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إعادة بناء الثقة بعد إخفاق?",
+        "en": "That is more persuasive. How would you apply the concept of preliminary here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1795,12 +1795,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إعادة بناء الثقة بعد إخفاق.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “preliminary”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إعادة بناء الثقة بعد إخفاق is assessed against the available evidence.",
+        "en": "Any discussion of the expression “replication” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1809,22 +1809,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "preliminary",
         "ar": "أولي",
-        "example": "The preliminary of this decision became central when we considered إعادة بناء الثقة بعد إخفاق."
+        "example": "The team discussed the expression “preliminary” before finalising the recommendation."
       },
       {
         "en": "replication",
         "ar": "إعادة إجراء الدراسة",
-        "example": "The replication of this decision became central when we considered إعادة بناء الثقة بعد إخفاق."
+        "example": "The team discussed the expression “replication” before finalising the recommendation."
       },
       {
         "en": "to corroborate",
         "ar": "يؤيد بمصدر آخر",
-        "example": "The to corroborate of this decision became central when we considered إعادة بناء الثقة بعد إخفاق."
+        "example": "The team discussed the expression “to corroborate” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إعادة بناء الثقة بعد إخفاق?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of preliminary?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -1844,7 +1844,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تعتذر عن قرار أثر سلبًا في فريقك.",
     "story": [
       {
-        "en": "تعتذر عن قرار أثر سلبًا في فريقك. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would name the decision, acknowledge its consequences, and explain what I will change.",
         "ar": "في هذا الموقف، تعتذر عن قرار أثر سلبًا في فريقك. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1853,13 +1853,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The team receives a direct apology and a credible improvement plan. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The team receives a direct apology and a credible improvement plan. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تعتذر عن قرار أثر سلبًا في فريقك.",
+        "en": "I understand the concern, but I would name the decision, acknowledge its consequences, and explain what I will change.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1869,7 +1869,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in الاعتذار دون تهرب من المسؤولية?",
+        "en": "That is more persuasive. How would you apply the concept of applicability here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1880,12 +1880,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding الاعتذار دون تهرب من المسؤولية.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “applicability”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that الاعتذار دون تهرب من المسؤولية is assessed against the available evidence.",
+        "en": "Any discussion of the expression “sample size” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1894,22 +1894,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "applicability",
         "ar": "قابلية التطبيق",
-        "example": "The applicability of this decision became central when we considered الاعتذار دون تهرب من المسؤولية."
+        "example": "The team discussed the expression “applicability” before finalising the recommendation."
       },
       {
         "en": "sample size",
         "ar": "حجم العينة",
-        "example": "The sample size of this decision became central when we considered الاعتذار دون تهرب من المسؤولية."
+        "example": "The team discussed the expression “sample size” before finalising the recommendation."
       },
       {
         "en": "to extrapolate",
         "ar": "يستنبط خارج النطاق",
-        "example": "The to extrapolate of this decision became central when we considered الاعتذار دون تهرب من المسؤولية."
+        "example": "The team discussed the expression “to extrapolate” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: الاعتذار دون تهرب من المسؤولية?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of applicability?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would name the decision, acknowledge its consequences, and explain what I will change.",
@@ -1929,7 +1929,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تتلقى ملاحظات تتضمن نقطة صحيحة وأخرى مبالغًا فيها.",
     "story": [
       {
-        "en": "تتلقى ملاحظات تتضمن نقطة صحيحة وأخرى مبالغًا فيها. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would accept the substantiated part and ask for evidence for the broader claim.",
         "ar": "في هذا الموقف، تتلقى ملاحظات تتضمن نقطة صحيحة وأخرى مبالغًا فيها. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -1938,13 +1938,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The discussion becomes specific enough to be useful. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The discussion becomes specific enough to be useful. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تتلقى ملاحظات تتضمن نقطة صحيحة وأخرى مبالغًا فيها.",
+        "en": "I understand the concern, but I would accept the substantiated part and ask for evidence for the broader claim.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -1954,7 +1954,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التعامل مع نقد غير منصف?",
+        "en": "That is more persuasive. How would you apply the concept of uncertainty here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1965,12 +1965,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التعامل مع نقد غير منصف.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “uncertainty”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التعامل مع نقد غير منصف is assessed against the available evidence.",
+        "en": "Any discussion of the expression “plausible” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -1979,22 +1979,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "uncertainty",
         "ar": "عدم يقين",
-        "example": "The uncertainty of this decision became central when we considered التعامل مع نقد غير منصف."
+        "example": "The team discussed the expression “uncertainty” before finalising the recommendation."
       },
       {
         "en": "plausible",
         "ar": "معقول أو محتمل",
-        "example": "The plausible of this decision became central when we considered التعامل مع نقد غير منصف."
+        "example": "The team discussed the expression “plausible” before finalising the recommendation."
       },
       {
         "en": "to reassess",
         "ar": "يعيد التقييم",
-        "example": "The to reassess of this decision became central when we considered التعامل مع نقد غير منصف."
+        "example": "The team discussed the expression “to reassess” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التعامل مع نقد غير منصف?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of uncertainty?",
         "options": [
           "I would accept the substantiated part and ask for evidence for the broader claim.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -2014,7 +2014,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يطلب منك زميل تجاوز مسؤولياتك بصورة متكررة.",
     "story": [
       {
-        "en": "يطلب منك زميل تجاوز مسؤولياتك بصورة متكررة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would clarify my remit and offer a realistic alternative without sounding dismissive.",
         "ar": "في هذا الموقف، يطلب منك زميل تجاوز مسؤولياتك بصورة متكررة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2023,13 +2023,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The colleague understands the boundary and agrees on a fair division of work. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The colleague understands the boundary and agrees on a fair division of work. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but يطلب منك زميل تجاوز مسؤولياتك بصورة متكررة.",
+        "en": "I understand the concern, but I would clarify my remit and offer a realistic alternative without sounding dismissive.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2039,7 +2039,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in وضع حدود مهنية واضحة?",
+        "en": "That is more persuasive. How would you apply the concept of sustainable here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2050,12 +2050,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding وضع حدود مهنية واضحة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “sustainable”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that وضع حدود مهنية واضحة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “well-being” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2064,22 +2064,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "sustainable",
         "ar": "مستدام",
-        "example": "The sustainable of this decision became central when we considered وضع حدود مهنية واضحة."
+        "example": "The team discussed the expression “sustainable” before finalising the recommendation."
       },
       {
         "en": "well-being",
         "ar": "الرفاه",
-        "example": "The well-being of this decision became central when we considered وضع حدود مهنية واضحة."
+        "example": "The team discussed the expression “well-being” before finalising the recommendation."
       },
       {
         "en": "individual variation",
         "ar": "اختلاف فردي",
-        "example": "The individual variation of this decision became central when we considered وضع حدود مهنية واضحة."
+        "example": "The team discussed the expression “individual variation” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: وضع حدود مهنية واضحة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of sustainable?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -2099,7 +2099,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تساعد أفراد أسرتك على مناقشة قرار شخصي حساس.",
     "story": [
       {
-        "en": "تساعد أفراد أسرتك على مناقشة قرار شخصي حساس. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would reflect each concern accurately and focus on needs rather than blame.",
         "ar": "في هذا الموقف، تساعد أفراد أسرتك على مناقشة قرار شخصي حساس. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2108,13 +2108,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The family identifies a compromise that respects everyone involved. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The family identifies a compromise that respects everyone involved. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تساعد أفراد أسرتك على مناقشة قرار شخصي حساس.",
+        "en": "I understand the concern, but I would reflect each concern accurately and focus on needs rather than blame.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2124,7 +2124,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إدارة خلاف عائلي حساس?",
+        "en": "That is more persuasive. How would you apply the concept of likelihood here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2135,12 +2135,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إدارة خلاف عائلي حساس.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “likelihood”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إدارة خلاف عائلي حساس is assessed against the available evidence.",
+        "en": "Any discussion of the expression “severity” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2149,22 +2149,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "likelihood",
         "ar": "احتمالية",
-        "example": "The likelihood of this decision became central when we considered إدارة خلاف عائلي حساس."
+        "example": "The team discussed the expression “likelihood” before finalising the recommendation."
       },
       {
         "en": "severity",
         "ar": "شدة",
-        "example": "The severity of this decision became central when we considered إدارة خلاف عائلي حساس."
+        "example": "The team discussed the expression “severity” before finalising the recommendation."
       },
       {
         "en": "proportionate",
         "ar": "متناسب",
-        "example": "The proportionate of this decision became central when we considered إدارة خلاف عائلي حساس."
+        "example": "The team discussed the expression “proportionate” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إدارة خلاف عائلي حساس?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of likelihood?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would reflect each concern accurately and focus on needs rather than blame.",
@@ -2184,7 +2184,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تحلل خطابًا يستخدم لغة عاطفية لتمرير استنتاج غير مثبت.",
     "story": [
       {
-        "en": "تحلل خطابًا يستخدم لغة عاطفية لتمرير استنتاج غير مثبت. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would separate verifiable statements from evaluative language and inspect omitted context.",
         "ar": "في هذا الموقف، تحلل خطابًا يستخدم لغة عاطفية لتمرير استنتاج غير مثبت. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2193,13 +2193,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The analysis distinguishes persuasion from evidence. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The analysis distinguishes persuasion from evidence. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تحلل خطابًا يستخدم لغة عاطفية لتمرير استنتاج غير مثبت.",
+        "en": "I understand the concern, but I would separate verifiable statements from evaluative language and inspect omitted context.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2209,7 +2209,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in تحليل خطاب إعلامي مؤثر?",
+        "en": "That is more persuasive. How would you apply the concept of ambiguity here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2220,12 +2220,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding تحليل خطاب إعلامي مؤثر.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “ambiguity”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that تحليل خطاب إعلامي مؤثر is assessed against the available evidence.",
+        "en": "Any discussion of the expression “clause” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2234,22 +2234,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "ambiguity",
         "ar": "غموض",
-        "example": "The ambiguity of this decision became central when we considered تحليل خطاب إعلامي مؤثر."
+        "example": "The team discussed the expression “ambiguity” before finalising the recommendation."
       },
       {
         "en": "clause",
         "ar": "بند تعاقدي",
-        "example": "The clause of this decision became central when we considered تحليل خطاب إعلامي مؤثر."
+        "example": "The team discussed the expression “clause” before finalising the recommendation."
       },
       {
         "en": "binding",
         "ar": "ملزم",
-        "example": "The binding of this decision became central when we considered تحليل خطاب إعلامي مؤثر."
+        "example": "The team discussed the expression “binding” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: تحليل خطاب إعلامي مؤثر?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of ambiguity?",
         "options": [
           "I would separate verifiable statements from evaluative language and inspect omitted context.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -2269,7 +2269,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تراجع منشورًا يخلط بين الوقائع والتعليق الشخصي.",
     "story": [
       {
-        "en": "تراجع منشورًا يخلط بين الوقائع والتعليق الشخصي. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would label each claim by its evidential status and trace the original source.",
         "ar": "في هذا الموقف، تراجع منشورًا يخلط بين الوقائع والتعليق الشخصي. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2278,13 +2278,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The corrected summary makes the distinction explicit. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The corrected summary makes the distinction explicit. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تراجع منشورًا يخلط بين الوقائع والتعليق الشخصي.",
+        "en": "I understand the concern, but I would label each claim by its evidential status and trace the original source.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2294,7 +2294,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التمييز بين الخبر والرأي?",
+        "en": "That is more persuasive. How would you apply the concept of documentary evidence here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2305,12 +2305,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التمييز بين الخبر والرأي.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “documentary evidence”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التمييز بين الخبر والرأي is assessed against the available evidence.",
+        "en": "Any discussion of the expression “remedy” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2319,22 +2319,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "documentary evidence",
         "ar": "دليل مستندي",
-        "example": "The documentary evidence of this decision became central when we considered التمييز بين الخبر والرأي."
+        "example": "The team discussed the expression “documentary evidence” before finalising the recommendation."
       },
       {
         "en": "remedy",
         "ar": "إنصاف أو معالجة",
-        "example": "The remedy of this decision became central when we considered التمييز بين الخبر والرأي."
+        "example": "The team discussed the expression “remedy” before finalising the recommendation."
       },
       {
         "en": "recurring",
         "ar": "متكرر",
-        "example": "The recurring of this decision became central when we considered التمييز بين الخبر والرأي."
+        "example": "The team discussed the expression “recurring” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التمييز بين الخبر والرأي?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of documentary evidence?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -2354,7 +2354,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تشرح لفريقك حدود نظام ذكاء اصطناعي يستخدم في اتخاذ القرار.",
     "story": [
       {
-        "en": "تشرح لفريقك حدود نظام ذكاء اصطناعي يستخدم في اتخاذ القرار. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would explain failure modes, affected groups, and human oversight requirements.",
         "ar": "في هذا الموقف، تشرح لفريقك حدود نظام ذكاء اصطناعي يستخدم في اتخاذ القرار. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2363,13 +2363,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The team adopts a monitored pilot rather than unrestricted deployment. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The team adopts a monitored pilot rather than unrestricted deployment. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تشرح لفريقك حدود نظام ذكاء اصطناعي يستخدم في اتخاذ القرار.",
+        "en": "I understand the concern, but I would explain failure modes, affected groups, and human oversight requirements.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2379,7 +2379,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in شرح مخاطر الذكاء الاصطناعي بدقة?",
+        "en": "That is more persuasive. How would you apply the concept of hidden charge here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2390,12 +2390,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding شرح مخاطر الذكاء الاصطناعي بدقة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “hidden charge”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that شرح مخاطر الذكاء الاصطناعي بدقة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “exclusion” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2404,22 +2404,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "hidden charge",
         "ar": "رسوم خفية",
-        "example": "The hidden charge of this decision became central when we considered شرح مخاطر الذكاء الاصطناعي بدقة."
+        "example": "The team discussed the expression “hidden charge” before finalising the recommendation."
       },
       {
         "en": "exclusion",
         "ar": "استثناء",
-        "example": "The exclusion of this decision became central when we considered شرح مخاطر الذكاء الاصطناعي بدقة."
+        "example": "The team discussed the expression “exclusion” before finalising the recommendation."
       },
       {
         "en": "cost-effective",
         "ar": "مجدٍ من حيث التكلفة",
-        "example": "The cost-effective of this decision became central when we considered شرح مخاطر الذكاء الاصطناعي بدقة."
+        "example": "The team discussed the expression “cost-effective” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: شرح مخاطر الذكاء الاصطناعي بدقة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of hidden charge?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would explain failure modes, affected groups, and human oversight requirements.",
@@ -2439,7 +2439,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تراجع تطبيقًا يجمع بيانات المستخدمين لأغراض متعددة.",
     "story": [
       {
-        "en": "تراجع تطبيقًا يجمع بيانات المستخدمين لأغراض متعددة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would ask whether consent is informed, specific, and genuinely reversible.",
         "ar": "في هذا الموقف، تراجع تطبيقًا يجمع بيانات المستخدمين لأغراض متعددة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2448,13 +2448,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The product team simplifies choices and limits collection. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The product team simplifies choices and limits collection. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تراجع تطبيقًا يجمع بيانات المستخدمين لأغراض متعددة.",
+        "en": "I understand the concern, but I would ask whether consent is informed, specific, and genuinely reversible.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2464,7 +2464,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in مناقشة الخصوصية والموافقة?",
+        "en": "That is more persuasive. How would you apply the concept of entitlement here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2475,12 +2475,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding مناقشة الخصوصية والموافقة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “entitlement”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that مناقشة الخصوصية والموافقة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to dispute” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2489,22 +2489,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "entitlement",
         "ar": "استحقاق",
-        "example": "The entitlement of this decision became central when we considered مناقشة الخصوصية والموافقة."
+        "example": "The team discussed the expression “entitlement” before finalising the recommendation."
       },
       {
         "en": "to dispute",
         "ar": "يعترض على",
-        "example": "The to dispute of this decision became central when we considered مناقشة الخصوصية والموافقة."
+        "example": "The team discussed the expression “to dispute” before finalising the recommendation."
       },
       {
         "en": "to reimburse",
         "ar": "يعوّض ماليًا",
-        "example": "The to reimburse of this decision became central when we considered مناقشة الخصوصية والموافقة."
+        "example": "The team discussed the expression “to reimburse” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: مناقشة الخصوصية والموافقة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of entitlement?",
         "options": [
           "I would ask whether consent is informed, specific, and genuinely reversible.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -2524,7 +2524,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تنتشر معلومة خاطئة بسرعة ويطلب منك الرد عليها.",
     "story": [
       {
-        "en": "تنتشر معلومة خاطئة بسرعة ويطلب منك الرد عليها. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would assess the audience, lead with the verified fact, and provide original evidence.",
         "ar": "في هذا الموقف، تنتشر معلومة خاطئة بسرعة ويطلب منك الرد عليها. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2533,13 +2533,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The response corrects the record without unnecessarily repeating the false claim. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The response corrects the record without unnecessarily repeating the false claim. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تنتشر معلومة خاطئة بسرعة ويطلب منك الرد عليها.",
+        "en": "I understand the concern, but I would assess the audience, lead with the verified fact, and provide original evidence.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2549,7 +2549,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التعامل مع معلومة مضللة واسعة الانتشار?",
+        "en": "That is more persuasive. How would you apply the concept of liquidity here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2560,12 +2560,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التعامل مع معلومة مضللة واسعة الانتشار.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “liquidity”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التعامل مع معلومة مضللة واسعة الانتشار is assessed against the available evidence.",
+        "en": "Any discussion of the expression “exposure” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2574,22 +2574,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "liquidity",
         "ar": "سيولة",
-        "example": "The liquidity of this decision became central when we considered التعامل مع معلومة مضللة واسعة الانتشار."
+        "example": "The team discussed the expression “liquidity” before finalising the recommendation."
       },
       {
         "en": "exposure",
         "ar": "تعرّض للمخاطر",
-        "example": "The exposure of this decision became central when we considered التعامل مع معلومة مضللة واسعة الانتشار."
+        "example": "The team discussed the expression “exposure” before finalising the recommendation."
       },
       {
         "en": "time horizon",
         "ar": "أفق زمني",
-        "example": "The time horizon of this decision became central when we considered التعامل مع معلومة مضللة واسعة الانتشار."
+        "example": "The team discussed the expression “time horizon” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التعامل مع معلومة مضللة واسعة الانتشار?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of liquidity?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -2609,7 +2609,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تناقش سياسة تحقق منفعة لكنها تفرض تكلفة على فئة محددة.",
     "story": [
       {
-        "en": "تناقش سياسة تحقق منفعة لكنها تفرض تكلفة على فئة محددة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would examine who benefits, who bears the burden, and what safeguards are proportionate.",
         "ar": "في هذا الموقف، تناقش سياسة تحقق منفعة لكنها تفرض تكلفة على فئة محددة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2618,13 +2618,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The proposal is revised to include protections and review criteria. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The proposal is revised to include protections and review criteria. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تناقش سياسة تحقق منفعة لكنها تفرض تكلفة على فئة محددة.",
+        "en": "I understand the concern, but I would examine who benefits, who bears the burden, and what safeguards are proportionate.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2634,7 +2634,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in صياغة موقف أخلاقي متوازن?",
+        "en": "That is more persuasive. How would you apply the concept of framing here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2645,12 +2645,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding صياغة موقف أخلاقي متوازن.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “framing”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that صياغة موقف أخلاقي متوازن is assessed against the available evidence.",
+        "en": "Any discussion of the expression “omission” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2659,22 +2659,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "framing",
         "ar": "تأطير",
-        "example": "The framing of this decision became central when we considered صياغة موقف أخلاقي متوازن."
+        "example": "The team discussed the expression “framing” before finalising the recommendation."
       },
       {
         "en": "omission",
         "ar": "إغفال",
-        "example": "The omission of this decision became central when we considered صياغة موقف أخلاقي متوازن."
+        "example": "The team discussed the expression “omission” before finalising the recommendation."
       },
       {
         "en": "misleading",
         "ar": "مضلل",
-        "example": "The misleading of this decision became central when we considered صياغة موقف أخلاقي متوازن."
+        "example": "The team discussed the expression “misleading” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: صياغة موقف أخلاقي متوازن?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of framing?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would examine who benefits, who bears the burden, and what safeguards are proportionate.",
@@ -2694,7 +2694,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تعمل مع فريق دولي تختلف فيه دلالات الصراحة واللباقة.",
     "story": [
       {
-        "en": "تعمل مع فريق دولي تختلف فيه دلالات الصراحة واللباقة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would clarify expectations and adapt delivery without stereotyping individuals.",
         "ar": "في هذا الموقف، تعمل مع فريق دولي تختلف فيه دلالات الصراحة واللباقة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2703,13 +2703,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The team agrees on shared communication norms. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The team agrees on shared communication norms. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تعمل مع فريق دولي تختلف فيه دلالات الصراحة واللباقة.",
+        "en": "I understand the concern, but I would clarify expectations and adapt delivery without stereotyping individuals.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2719,7 +2719,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التواصل عبر اختلاف ثقافي?",
+        "en": "That is more persuasive. How would you apply the concept of hallucination here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2730,12 +2730,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التواصل عبر اختلاف ثقافي.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “hallucination”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التواصل عبر اختلاف ثقافي is assessed against the available evidence.",
+        "en": "Any discussion of the expression “verifiable” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2744,22 +2744,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "hallucination",
         "ar": "معلومة مختلقة من النظام",
-        "example": "The hallucination of this decision became central when we considered التواصل عبر اختلاف ثقافي."
+        "example": "The team discussed the expression “hallucination” before finalising the recommendation."
       },
       {
         "en": "verifiable",
         "ar": "قابل للتحقق",
-        "example": "The verifiable of this decision became central when we considered التواصل عبر اختلاف ثقافي."
+        "example": "The team discussed the expression “verifiable” before finalising the recommendation."
       },
       {
         "en": "to cross-check",
         "ar": "يراجع بمصدر مستقل",
-        "example": "The to cross-check of this decision became central when we considered التواصل عبر اختلاف ثقافي."
+        "example": "The team discussed the expression “to cross-check” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التواصل عبر اختلاف ثقافي?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of hallucination?",
         "options": [
           "I would clarify expectations and adapt delivery without stereotyping individuals.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -2779,7 +2779,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تقيّم سياسة نجحت في هدفها الأول لكنها أحدثت آثارًا جانبية.",
     "story": [
       {
-        "en": "تقيّم سياسة نجحت في هدفها الأول لكنها أحدثت آثارًا جانبية. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would trace the incentives created by the policy and monitor unintended consequences.",
         "ar": "في هذا الموقف، تقيّم سياسة نجحت في هدفها الأول لكنها أحدثت آثارًا جانبية. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2788,13 +2788,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The policy is adjusted using evidence from implementation. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The policy is adjusted using evidence from implementation. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تقيّم سياسة نجحت في هدفها الأول لكنها أحدثت آثارًا جانبية.",
+        "en": "I understand the concern, but I would trace the incentives created by the policy and monitor unintended consequences.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2804,7 +2804,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التفكير في عواقب غير مقصودة?",
+        "en": "That is more persuasive. How would you apply the concept of data minimisation here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2815,12 +2815,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التفكير في عواقب غير مقصودة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “data minimisation”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التفكير في عواقب غير مقصودة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “consent” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2829,22 +2829,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "data minimisation",
         "ar": "تقليل البيانات",
-        "example": "The data minimisation of this decision became central when we considered التفكير في عواقب غير مقصودة."
+        "example": "The team discussed the expression “data minimisation” before finalising the recommendation."
       },
       {
         "en": "consent",
         "ar": "موافقة",
-        "example": "The consent of this decision became central when we considered التفكير في عواقب غير مقصودة."
+        "example": "The team discussed the expression “consent” before finalising the recommendation."
       },
       {
         "en": "intrusive",
         "ar": "متطفل أو متجاوز",
-        "example": "The intrusive of this decision became central when we considered التفكير في عواقب غير مقصودة."
+        "example": "The team discussed the expression “intrusive” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التفكير في عواقب غير مقصودة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of data minimisation?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -2864,7 +2864,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تكتب موقفًا قويًا مع تحديد ما قد يجعلك تغير رأيك.",
     "story": [
       {
-        "en": "تكتب موقفًا قويًا مع تحديد ما قد يجعلك تغير رأيك. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would state the claim, the evidence required, and the conditions that would alter my view.",
         "ar": "في هذا الموقف، تكتب موقفًا قويًا مع تحديد ما قد يجعلك تغير رأيك. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2873,13 +2873,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "Readers can evaluate the argument and understand its limits. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، Readers can evaluate the argument and understand its limits. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تكتب موقفًا قويًا مع تحديد ما قد يجعلك تغير رأيك.",
+        "en": "I understand the concern, but I would state the claim, the evidence required, and the conditions that would alter my view.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2889,7 +2889,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in صياغة رأي قابل للمراجعة?",
+        "en": "That is more persuasive. How would you apply the concept of automation here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2900,12 +2900,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding صياغة رأي قابل للمراجعة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “automation”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that صياغة رأي قابل للمراجعة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “displacement” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2914,22 +2914,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "automation",
         "ar": "أتمتة",
-        "example": "The automation of this decision became central when we considered صياغة رأي قابل للمراجعة."
+        "example": "The team discussed the expression “automation” before finalising the recommendation."
       },
       {
         "en": "displacement",
         "ar": "إزاحة وظيفية",
-        "example": "The displacement of this decision became central when we considered صياغة رأي قابل للمراجعة."
+        "example": "The team discussed the expression “displacement” before finalising the recommendation."
       },
       {
         "en": "reskilling",
         "ar": "إعادة اكتساب المهارات",
-        "example": "The reskilling of this decision became central when we considered صياغة رأي قابل للمراجعة."
+        "example": "The team discussed the expression “reskilling” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: صياغة رأي قابل للمراجعة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of automation?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would state the claim, the evidence required, and the conditions that would alter my view.",
@@ -2949,7 +2949,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تدير حوارًا عامًا حول قضية تثير انقسامًا واضحًا.",
     "story": [
       {
-        "en": "تدير حوارًا عامًا حول قضية تثير انقسامًا واضحًا. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would establish shared terms, steelman each position, and challenge claims rather than people.",
         "ar": "في هذا الموقف، تدير حوارًا عامًا حول قضية تثير انقسامًا واضحًا. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -2958,13 +2958,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The discussion becomes rigorous without becoming hostile. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The discussion becomes rigorous without becoming hostile. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تدير حوارًا عامًا حول قضية تثير انقسامًا واضحًا.",
+        "en": "I understand the concern, but I would establish shared terms, steelman each position, and challenge claims rather than people.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -2974,7 +2974,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إدارة نقاش حول قضية خلافية?",
+        "en": "That is more persuasive. How would you apply the concept of misinformation here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2985,12 +2985,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إدارة نقاش حول قضية خلافية.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “misinformation”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إدارة نقاش حول قضية خلافية is assessed against the available evidence.",
+        "en": "Any discussion of the expression “authoritative” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -2999,22 +2999,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "misinformation",
         "ar": "معلومات مضللة",
-        "example": "The misinformation of this decision became central when we considered إدارة نقاش حول قضية خلافية."
+        "example": "The team discussed the expression “misinformation” before finalising the recommendation."
       },
       {
         "en": "authoritative",
         "ar": "موثوق وذو حجية",
-        "example": "The authoritative of this decision became central when we considered إدارة نقاش حول قضية خلافية."
+        "example": "The team discussed the expression “authoritative” before finalising the recommendation."
       },
       {
         "en": "to retract",
         "ar": "يسحب تصريحًا",
-        "example": "The to retract of this decision became central when we considered إدارة نقاش حول قضية خلافية."
+        "example": "The team discussed the expression “to retract” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إدارة نقاش حول قضية خلافية?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of misinformation?",
         "options": [
           "I would establish shared terms, steelman each position, and challenge claims rather than people.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -3034,7 +3034,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تتحدث باسم مؤسسة أثناء أزمة لا تزال تفاصيلها تتكشف.",
     "story": [
       {
-        "en": "تتحدث باسم مؤسسة أثناء أزمة لا تزال تفاصيلها تتكشف. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would confirm what is known, identify what is being investigated, and commit to updates.",
         "ar": "في هذا الموقف، تتحدث باسم مؤسسة أثناء أزمة لا تزال تفاصيلها تتكشف. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3043,13 +3043,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The statement remains credible as the investigation develops. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The statement remains credible as the investigation develops. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تتحدث باسم مؤسسة أثناء أزمة لا تزال تفاصيلها تتكشف.",
+        "en": "I understand the concern, but I would confirm what is known, identify what is being investigated, and commit to updates.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3059,7 +3059,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إدارة أزمة بعبارات محسوبة?",
+        "en": "That is more persuasive. How would you apply the concept of stakeholder engagement here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3070,12 +3070,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إدارة أزمة بعبارات محسوبة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “stakeholder engagement”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إدارة أزمة بعبارات محسوبة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “compromise” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3084,22 +3084,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "stakeholder engagement",
         "ar": "إشراك أصحاب المصلحة",
-        "example": "The stakeholder engagement of this decision became central when we considered إدارة أزمة بعبارات محسوبة."
+        "example": "The team discussed the expression “stakeholder engagement” before finalising the recommendation."
       },
       {
         "en": "compromise",
         "ar": "حل وسط",
-        "example": "The compromise of this decision became central when we considered إدارة أزمة بعبارات محسوبة."
+        "example": "The team discussed the expression “compromise” before finalising the recommendation."
       },
       {
         "en": "inclusive",
         "ar": "شامل",
-        "example": "The inclusive of this decision became central when we considered إدارة أزمة بعبارات محسوبة."
+        "example": "The team discussed the expression “inclusive” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إدارة أزمة بعبارات محسوبة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of stakeholder engagement?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -3119,7 +3119,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تعتذر مؤسسة عن خلل أثر في عدد كبير من العملاء.",
     "story": [
       {
-        "en": "تعتذر مؤسسة عن خلل أثر في عدد كبير من العملاء. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would name the failure, explain the remedy, and state how recurrence will be prevented.",
         "ar": "في هذا الموقف، تعتذر مؤسسة عن خلل أثر في عدد كبير من العملاء. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3128,13 +3128,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "Customers receive a clear account of responsibility and redress. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، Customers receive a clear account of responsibility and redress. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تعتذر مؤسسة عن خلل أثر في عدد كبير من العملاء.",
+        "en": "I understand the concern, but I would name the failure, explain the remedy, and state how recurrence will be prevented.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3144,7 +3144,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in صياغة بيان اعتذار مؤسسي?",
+        "en": "That is more persuasive. How would you apply the concept of homogeneous here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3155,12 +3155,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding صياغة بيان اعتذار مؤسسي.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “homogeneous”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that صياغة بيان اعتذار مؤسسي is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to marginalise” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3169,22 +3169,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "homogeneous",
         "ar": "متجانس",
-        "example": "The homogeneous of this decision became central when we considered صياغة بيان اعتذار مؤسسي."
+        "example": "The team discussed the expression “homogeneous” before finalising the recommendation."
       },
       {
         "en": "to marginalise",
         "ar": "يهمّش",
-        "example": "The to marginalise of this decision became central when we considered صياغة بيان اعتذار مؤسسي."
+        "example": "The team discussed the expression “to marginalise” before finalising the recommendation."
       },
       {
         "en": "belonging",
         "ar": "الانتماء",
-        "example": "The belonging of this decision became central when we considered صياغة بيان اعتذار مؤسسي."
+        "example": "The team discussed the expression “belonging” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: صياغة بيان اعتذار مؤسسي?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of homogeneous?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would name the failure, explain the remedy, and state how recurrence will be prevented.",
@@ -3204,7 +3204,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تشارك في لجنة قد تتأثر قراراتها بعلاقة شخصية لأحد الأعضاء.",
     "story": [
       {
-        "en": "تشارك في لجنة قد تتأثر قراراتها بعلاقة شخصية لأحد الأعضاء. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would disclose the connection and follow an independent review process.",
         "ar": "في هذا الموقف، تشارك في لجنة قد تتأثر قراراتها بعلاقة شخصية لأحد الأعضاء. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3213,13 +3213,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The committee protects integrity and the appearance of fairness. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The committee protects integrity and the appearance of fairness. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تشارك في لجنة قد تتأثر قراراتها بعلاقة شخصية لأحد الأعضاء.",
+        "en": "I understand the concern, but I would disclose the connection and follow an independent review process.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3229,7 +3229,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التعامل مع تضارب المصالح?",
+        "en": "That is more persuasive. How would you apply the concept of outcome here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3240,12 +3240,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التعامل مع تضارب المصالح.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “outcome”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التعامل مع تضارب المصالح is assessed against the available evidence.",
+        "en": "Any discussion of the expression “impact assessment” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3254,22 +3254,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "outcome",
         "ar": "نتيجة",
-        "example": "The outcome of this decision became central when we considered التعامل مع تضارب المصالح."
+        "example": "The team discussed the expression “outcome” before finalising the recommendation."
       },
       {
         "en": "impact assessment",
         "ar": "تقييم الأثر",
-        "example": "The impact assessment of this decision became central when we considered التعامل مع تضارب المصالح."
+        "example": "The team discussed the expression “impact assessment” before finalising the recommendation."
       },
       {
         "en": "to sustain",
         "ar": "يحافظ على",
-        "example": "The to sustain of this decision became central when we considered التعامل مع تضارب المصالح."
+        "example": "The team discussed the expression “to sustain” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التعامل مع تضارب المصالح?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of outcome?",
         "options": [
           "I would disclose the connection and follow an independent review process.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -3289,7 +3289,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تجري مقابلة لمنصب قيادي وتحتاج إلى إجابات دقيقة وغير محفوظة.",
     "story": [
       {
-        "en": "تجري مقابلة لمنصب قيادي وتحتاج إلى إجابات دقيقة وغير محفوظة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would structure each answer around context, decision, trade-off, and measurable outcome.",
         "ar": "في هذا الموقف، تجري مقابلة لمنصب قيادي وتحتاج إلى إجابات دقيقة وغير محفوظة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3298,13 +3298,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The answers demonstrate reflective leadership and intellectual honesty. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The answers demonstrate reflective leadership and intellectual honesty. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تجري مقابلة لمنصب قيادي وتحتاج إلى إجابات دقيقة وغير محفوظة.",
+        "en": "I understand the concern, but I would structure each answer around context, decision, trade-off, and measurable outcome.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3314,7 +3314,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إدارة مقابلة رفيعة المستوى?",
+        "en": "That is more persuasive. How would you apply the concept of sensitive here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3325,12 +3325,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إدارة مقابلة رفيعة المستوى.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “sensitive”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إدارة مقابلة رفيعة المستوى is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to acknowledge” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3339,22 +3339,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "sensitive",
         "ar": "حساس",
-        "example": "The sensitive of this decision became central when we considered إدارة مقابلة رفيعة المستوى."
+        "example": "The team discussed the expression “sensitive” before finalising the recommendation."
       },
       {
         "en": "to acknowledge",
         "ar": "يقرّ أو يعترف",
-        "example": "The to acknowledge of this decision became central when we considered إدارة مقابلة رفيعة المستوى."
+        "example": "The team discussed the expression “to acknowledge” before finalising the recommendation."
       },
       {
         "en": "respectful",
         "ar": "محترم",
-        "example": "The respectful of this decision became central when we considered إدارة مقابلة رفيعة المستوى."
+        "example": "The team discussed the expression “respectful” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إدارة مقابلة رفيعة المستوى?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of sensitive?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -3374,7 +3374,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تشرح قرارًا مثيرًا للجدل أمام لجنة تطلب تبريرًا قابلًا للفحص.",
     "story": [
       {
-        "en": "تشرح قرارًا مثيرًا للجدل أمام لجنة تطلب تبريرًا قابلًا للفحص. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would disclose the criteria, evidence, alternatives, and safeguards used at the time.",
         "ar": "في هذا الموقف، تشرح قرارًا مثيرًا للجدل أمام لجنة تطلب تبريرًا قابلًا للفحص. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3383,13 +3383,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The committee assesses the process separately from its preferred outcome. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The committee assesses the process separately from its preferred outcome. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تشرح قرارًا مثيرًا للجدل أمام لجنة تطلب تبريرًا قابلًا للفحص.",
+        "en": "I understand the concern, but I would disclose the criteria, evidence, alternatives, and safeguards used at the time.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3399,7 +3399,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in الدفاع عن قرار أمام لجنة مستقلة?",
+        "en": "That is more persuasive. How would you apply the concept of equity here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3410,12 +3410,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding الدفاع عن قرار أمام لجنة مستقلة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “equity”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that الدفاع عن قرار أمام لجنة مستقلة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “disparity” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3424,22 +3424,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "equity",
         "ar": "إنصاف",
-        "example": "The equity of this decision became central when we considered الدفاع عن قرار أمام لجنة مستقلة."
+        "example": "The team discussed the expression “equity” before finalising the recommendation."
       },
       {
         "en": "disparity",
         "ar": "تفاوت",
-        "example": "The disparity of this decision became central when we considered الدفاع عن قرار أمام لجنة مستقلة."
+        "example": "The team discussed the expression “disparity” before finalising the recommendation."
       },
       {
         "en": "targeted",
         "ar": "موجّه",
-        "example": "The targeted of this decision became central when we considered الدفاع عن قرار أمام لجنة مستقلة."
+        "example": "The team discussed the expression “targeted” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: الدفاع عن قرار أمام لجنة مستقلة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of equity?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would disclose the criteria, evidence, alternatives, and safeguards used at the time.",
@@ -3459,7 +3459,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تكتشف أن بندًا تعاقديًا يحتمل تفسيرين مختلفين.",
     "story": [
       {
-        "en": "تكتشف أن بندًا تعاقديًا يحتمل تفسيرين مختلفين. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would request a plain-language clarification and define the trigger, scope, and remedy.",
         "ar": "في هذا الموقف، تكتشف أن بندًا تعاقديًا يحتمل تفسيرين مختلفين. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3468,13 +3468,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The revised clause reduces the risk of later dispute. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The revised clause reduces the risk of later dispute. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تكتشف أن بندًا تعاقديًا يحتمل تفسيرين مختلفين.",
+        "en": "I understand the concern, but I would request a plain-language clarification and define the trigger, scope, and remedy.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3484,7 +3484,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in مراجعة عقد ملتبس?",
+        "en": "That is more persuasive. How would you apply the concept of life cycle here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3495,12 +3495,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding مراجعة عقد ملتبس.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “life cycle”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that مراجعة عقد ملتبس is assessed against the available evidence.",
+        "en": "Any discussion of the expression “carbon footprint” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3509,22 +3509,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "life cycle",
         "ar": "دورة الحياة",
-        "example": "The life cycle of this decision became central when we considered مراجعة عقد ملتبس."
+        "example": "The team discussed the expression “life cycle” before finalising the recommendation."
       },
       {
         "en": "carbon footprint",
         "ar": "بصمة كربونية",
-        "example": "The carbon footprint of this decision became central when we considered مراجعة عقد ملتبس."
+        "example": "The team discussed the expression “carbon footprint” before finalising the recommendation."
       },
       {
         "en": "long-term",
         "ar": "طويل الأمد",
-        "example": "The long-term of this decision became central when we considered مراجعة عقد ملتبس."
+        "example": "The team discussed the expression “long-term” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: مراجعة عقد ملتبس?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of life cycle?",
         "options": [
           "I would request a plain-language clarification and define the trigger, scope, and remedy.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -3544,7 +3544,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تكتب شكوى لجهة خدمة بعد تكرار إخفاق موثق.",
     "story": [
       {
-        "en": "تكتب شكوى لجهة خدمة بعد تكرار إخفاق موثق. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would set out the facts, identify the standard breached, and specify the remedy sought.",
         "ar": "في هذا الموقف، تكتب شكوى لجهة خدمة بعد تكرار إخفاق موثق. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3553,13 +3553,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The organisation can investigate against clear evidence. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The organisation can investigate against clear evidence. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تكتب شكوى لجهة خدمة بعد تكرار إخفاق موثق.",
+        "en": "I understand the concern, but I would set out the facts, identify the standard breached, and specify the remedy sought.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3569,7 +3569,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in تقديم شكوى رسمية مدعومة?",
+        "en": "That is more persuasive. How would you apply the concept of emissions here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3580,12 +3580,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding تقديم شكوى رسمية مدعومة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “emissions”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that تقديم شكوى رسمية مدعومة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “transition” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3594,22 +3594,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "emissions",
         "ar": "انبعاثات",
-        "example": "The emissions of this decision became central when we considered تقديم شكوى رسمية مدعومة."
+        "example": "The team discussed the expression “emissions” before finalising the recommendation."
       },
       {
         "en": "transition",
         "ar": "تحول",
-        "example": "The transition of this decision became central when we considered تقديم شكوى رسمية مدعومة."
+        "example": "The team discussed the expression “transition” before finalising the recommendation."
       },
       {
         "en": "to offset",
         "ar": "يعوّض",
-        "example": "The to offset of this decision became central when we considered تقديم شكوى رسمية مدعومة."
+        "example": "The team discussed the expression “to offset” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: تقديم شكوى رسمية مدعومة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of emissions?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -3629,7 +3629,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تختار مسار عمل قبل اكتمال جميع البيانات.",
     "story": [
       {
-        "en": "تختار مسار عمل قبل اكتمال جميع البيانات. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would compare reversible and irreversible choices and define a review point.",
         "ar": "في هذا الموقف، تختار مسار عمل قبل اكتمال جميع البيانات. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3638,13 +3638,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The team proceeds with a limited decision and explicit safeguards. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The team proceeds with a limited decision and explicit safeguards. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تختار مسار عمل قبل اكتمال جميع البيانات.",
+        "en": "I understand the concern, but I would compare reversible and irreversible choices and define a review point.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3654,7 +3654,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in اتخاذ قرار في ظل معلومات ناقصة?",
+        "en": "That is more persuasive. How would you apply the concept of sustainability claim here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3665,12 +3665,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding اتخاذ قرار في ظل معلومات ناقصة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “sustainability claim”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that اتخاذ قرار في ظل معلومات ناقصة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “independent verification” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3679,22 +3679,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "sustainability claim",
         "ar": "ادعاء استدامة",
-        "example": "The sustainability claim of this decision became central when we considered اتخاذ قرار في ظل معلومات ناقصة."
+        "example": "The team discussed the expression “sustainability claim” before finalising the recommendation."
       },
       {
         "en": "independent verification",
         "ar": "تحقق مستقل",
-        "example": "The independent verification of this decision became central when we considered اتخاذ قرار في ظل معلومات ناقصة."
+        "example": "The team discussed the expression “independent verification” before finalising the recommendation."
       },
       {
         "en": "quantifiable",
         "ar": "قابل للقياس الكمي",
-        "example": "The quantifiable of this decision became central when we considered اتخاذ قرار في ظل معلومات ناقصة."
+        "example": "The team discussed the expression “quantifiable” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: اتخاذ قرار في ظل معلومات ناقصة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of sustainability claim?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would compare reversible and irreversible choices and define a review point.",
@@ -3714,7 +3714,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تتفاوض مع شريك حول نسب الفضل والملكية الفكرية لمشروع مشترك.",
     "story": [
       {
-        "en": "تتفاوض مع شريك حول نسب الفضل والملكية الفكرية لمشروع مشترك. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would separate attribution from licensing and document each party's contribution.",
         "ar": "في هذا الموقف، تتفاوض مع شريك حول نسب الفضل والملكية الفكرية لمشروع مشترك. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3723,13 +3723,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The agreement protects credit and clarifies future rights. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The agreement protects credit and clarifies future rights. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تتفاوض مع شريك حول نسب الفضل والملكية الفكرية لمشروع مشترك.",
+        "en": "I understand the concern, but I would separate attribution from licensing and document each party's contribution.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3739,7 +3739,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التفاوض على ملكية فكرة?",
+        "en": "That is more persuasive. How would you apply the concept of adaptation here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3750,12 +3750,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التفاوض على ملكية فكرة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “adaptation”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التفاوض على ملكية فكرة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “resilience” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3764,22 +3764,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "adaptation",
         "ar": "تكيف",
-        "example": "The adaptation of this decision became central when we considered التفاوض على ملكية فكرة."
+        "example": "The team discussed the expression “adaptation” before finalising the recommendation."
       },
       {
         "en": "resilience",
         "ar": "قدرة على الصمود",
-        "example": "The resilience of this decision became central when we considered التفاوض على ملكية فكرة."
+        "example": "The team discussed the expression “resilience” before finalising the recommendation."
       },
       {
         "en": "vulnerability",
         "ar": "قابلية للتضرر",
-        "example": "The vulnerability of this decision became central when we considered التفاوض على ملكية فكرة."
+        "example": "The team discussed the expression “vulnerability” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التفاوض على ملكية فكرة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of adaptation?",
         "options": [
           "I would separate attribution from licensing and document each party's contribution.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -3799,7 +3799,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تدير الجولة الأخيرة من تفاوض قد يحدد مستقبل شراكة طويلة.",
     "story": [
       {
-        "en": "تدير الجولة الأخيرة من تفاوض قد يحدد مستقبل شراكة طويلة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would verify assumptions, clarify exit conditions, and record unresolved dependencies.",
         "ar": "في هذا الموقف، تدير الجولة الأخيرة من تفاوض قد يحدد مستقبل شراكة طويلة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3808,13 +3808,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The parties sign only after material risks are allocated. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The parties sign only after material risks are allocated. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تدير الجولة الأخيرة من تفاوض قد يحدد مستقبل شراكة طويلة.",
+        "en": "I understand the concern, but I would verify assumptions, clarify exit conditions, and record unresolved dependencies.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3824,7 +3824,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in التعامل مع مفاوضة نهائية عالية المخاطر?",
+        "en": "That is more persuasive. How would you apply the concept of criterion here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3835,12 +3835,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding التعامل مع مفاوضة نهائية عالية المخاطر.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “criterion”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that التعامل مع مفاوضة نهائية عالية المخاطر is assessed against the available evidence.",
+        "en": "Any discussion of the expression “unintended consequence” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3849,22 +3849,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "criterion",
         "ar": "معيار",
-        "example": "The criterion of this decision became central when we considered التعامل مع مفاوضة نهائية عالية المخاطر."
+        "example": "The team discussed the expression “criterion” before finalising the recommendation."
       },
       {
         "en": "unintended consequence",
         "ar": "نتيجة غير مقصودة",
-        "example": "The unintended consequence of this decision became central when we considered التعامل مع مفاوضة نهائية عالية المخاطر."
+        "example": "The team discussed the expression “unintended consequence” before finalising the recommendation."
       },
       {
         "en": "defensible",
         "ar": "يمكن الدفاع عنه",
-        "example": "The defensible of this decision became central when we considered التعامل مع مفاوضة نهائية عالية المخاطر."
+        "example": "The team discussed the expression “defensible” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: التعامل مع مفاوضة نهائية عالية المخاطر?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of criterion?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -3884,7 +3884,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تعرض فكرة جديدة أمام متخصصين سيختبرون تفاصيلها.",
     "story": [
       {
-        "en": "تعرض فكرة جديدة أمام متخصصين سيختبرون تفاصيلها. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would foreground the evidence, anticipate objections, and distinguish findings from proposals.",
         "ar": "في هذا الموقف، تعرض فكرة جديدة أمام متخصصين سيختبرون تفاصيلها. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3893,13 +3893,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The discussion focuses on substance and produces useful questions. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The discussion focuses on substance and produces useful questions. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تعرض فكرة جديدة أمام متخصصين سيختبرون تفاصيلها.",
+        "en": "I understand the concern, but I would foreground the evidence, anticipate objections, and distinguish findings from proposals.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3909,7 +3909,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in تقديم عرض أمام جمهور خبير?",
+        "en": "That is more persuasive. How would you apply the concept of turning point here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3920,12 +3920,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding تقديم عرض أمام جمهور خبير.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “turning point”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that تقديم عرض أمام جمهور خبير is assessed against the available evidence.",
+        "en": "Any discussion of the expression “to reconsider” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -3934,22 +3934,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "turning point",
         "ar": "نقطة تحول",
-        "example": "The turning point of this decision became central when we considered تقديم عرض أمام جمهور خبير."
+        "example": "The team discussed the expression “turning point” before finalising the recommendation."
       },
       {
         "en": "to reconsider",
         "ar": "يعيد النظر",
-        "example": "The to reconsider of this decision became central when we considered تقديم عرض أمام جمهور خبير."
+        "example": "The team discussed the expression “to reconsider” before finalising the recommendation."
       },
       {
         "en": "retrospective",
         "ar": "استعادي",
-        "example": "The retrospective of this decision became central when we considered تقديم عرض أمام جمهور خبير."
+        "example": "The team discussed the expression “retrospective” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: تقديم عرض أمام جمهور خبير?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of turning point?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would foreground the evidence, anticipate objections, and distinguish findings from proposals.",
@@ -3969,7 +3969,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "يوجه أحد الحضور سؤالًا صيغ بهدف إحراجك.",
     "story": [
       {
-        "en": "يوجه أحد الحضور سؤالًا صيغ بهدف إحراجك. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would reject the framing calmly, answer the legitimate concern, and clarify the missing option.",
         "ar": "في هذا الموقف، يوجه أحد الحضور سؤالًا صيغ بهدف إحراجك. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -3978,13 +3978,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The exchange returns to the issue rather than the provocation. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The exchange returns to the issue rather than the provocation. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but يوجه أحد الحضور سؤالًا صيغ بهدف إحراجك.",
+        "en": "I understand the concern, but I would reject the framing calmly, answer the legitimate concern, and clarify the missing option.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -3994,7 +3994,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in الإجابة عن سؤال عدائي?",
+        "en": "That is more persuasive. How would you apply the concept of objection here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -4005,12 +4005,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding الإجابة عن سؤال عدائي.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “objection”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that الإجابة عن سؤال عدائي is assessed against the available evidence.",
+        "en": "Any discussion of the expression “compelling” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -4019,22 +4019,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "objection",
         "ar": "اعتراض",
-        "example": "The objection of this decision became central when we considered الإجابة عن سؤال عدائي."
+        "example": "The team discussed the expression “objection” before finalising the recommendation."
       },
       {
         "en": "compelling",
         "ar": "مقنع",
-        "example": "The compelling of this decision became central when we considered الإجابة عن سؤال عدائي."
+        "example": "The team discussed the expression “compelling” before finalising the recommendation."
       },
       {
         "en": "to anticipate",
         "ar": "يتوقع مسبقًا",
-        "example": "The to anticipate of this decision became central when we considered الإجابة عن سؤال عدائي."
+        "example": "The team discussed the expression “to anticipate” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: الإجابة عن سؤال عدائي?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of objection?",
         "options": [
           "I would reject the framing calmly, answer the legitimate concern, and clarify the missing option.",
           "I would accept the first interpretation without checking its assumptions.",
@@ -4054,7 +4054,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تروي تجربة عمل لإقناع لجنة بقدرتك على قيادة تغيير.",
     "story": [
       {
-        "en": "تروي تجربة عمل لإقناع لجنة بقدرتك على قيادة تغيير. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would connect turning points, trade-offs, and measurable consequences.",
         "ar": "في هذا الموقف، تروي تجربة عمل لإقناع لجنة بقدرتك على قيادة تغيير. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -4063,13 +4063,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The panel hears a coherent account of leadership, not a résumé recital. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The panel hears a coherent account of leadership, not a résumé recital. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تروي تجربة عمل لإقناع لجنة بقدرتك على قيادة تغيير.",
+        "en": "I understand the concern, but I would connect turning points, trade-offs, and measurable consequences.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -4079,7 +4079,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in بناء قصة مهنية مقنعة?",
+        "en": "That is more persuasive. How would you apply the concept of executive summary here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -4090,12 +4090,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding بناء قصة مهنية مقنعة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “executive summary”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that بناء قصة مهنية مقنعة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “implication” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -4104,22 +4104,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "executive summary",
         "ar": "ملخص تنفيذي",
-        "example": "The executive summary of this decision became central when we considered بناء قصة مهنية مقنعة."
+        "example": "The team discussed the expression “executive summary” before finalising the recommendation."
       },
       {
         "en": "implication",
         "ar": "أثر مترتب",
-        "example": "The implication of this decision became central when we considered بناء قصة مهنية مقنعة."
+        "example": "The team discussed the expression “implication” before finalising the recommendation."
       },
       {
         "en": "caveat",
         "ar": "تحفظ أو قيد",
-        "example": "The caveat of this decision became central when we considered بناء قصة مهنية مقنعة."
+        "example": "The team discussed the expression “caveat” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: بناء قصة مهنية مقنعة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of executive summary?",
         "options": [
           "I would accept the first interpretation without checking its assumptions.",
           "I would dismiss the concern and insist that my position is beyond question.",
@@ -4139,7 +4139,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تختتم كلمة أمام جمهور بعد عرض قضية إنسانية معقدة.",
     "story": [
       {
-        "en": "تختتم كلمة أمام جمهور بعد عرض قضية إنسانية معقدة. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would return to the central image, state a credible next step, and avoid grand claims.",
         "ar": "في هذا الموقف، تختتم كلمة أمام جمهور بعد عرض قضية إنسانية معقدة. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -4148,13 +4148,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "The audience leaves with a clear reason to act. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، The audience leaves with a clear reason to act. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تختتم كلمة أمام جمهور بعد عرض قضية إنسانية معقدة.",
+        "en": "I understand the concern, but I would return to the central image, state a credible next step, and avoid grand claims.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -4164,7 +4164,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in إنهاء خطاب مؤثر دون مبالغة?",
+        "en": "That is more persuasive. How would you apply the concept of to verify here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -4175,12 +4175,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding إنهاء خطاب مؤثر دون مبالغة.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “to verify”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that إنهاء خطاب مؤثر دون مبالغة is assessed against the available evidence.",
+        "en": "Any discussion of the expression “scope” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -4189,22 +4189,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "to verify",
         "ar": "يتحقق من",
-        "example": "The to verify of this decision became central when we considered إنهاء خطاب مؤثر دون مبالغة."
+        "example": "The team discussed the expression “to verify” before finalising the recommendation."
       },
       {
         "en": "scope",
         "ar": "نطاق",
-        "example": "The scope of this decision became central when we considered إنهاء خطاب مؤثر دون مبالغة."
+        "example": "The team discussed the expression “scope” before finalising the recommendation."
       },
       {
         "en": "follow-up",
         "ar": "متابعة",
-        "example": "The follow-up of this decision became central when we considered إنهاء خطاب مؤثر دون مبالغة."
+        "example": "The team discussed the expression “follow-up” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: إنهاء خطاب مؤثر دون مبالغة?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of to verify?",
         "options": [
           "I would dismiss the concern and insist that my position is beyond question.",
           "I would return to the central image, state a credible next step, and avoid grand claims.",
@@ -4224,7 +4224,7 @@ window.REAL_LIFE_LESSONS = [
     "scene": "تختتم نقاشًا متعدد الأطراف وتسجل المتفق عليه وما بقي مفتوحًا.",
     "story": [
       {
-        "en": "تختتم نقاشًا متعدد الأطراف وتسجل المتفق عليه وما بقي مفتوحًا. The situation required more than an immediate reaction; it called for a careful reading of the competing interests.",
+        "en": "The situation called for careful judgement and a clear account of competing interests. I would separate agreed points, unresolved questions, and actions with named owners.",
         "ar": "في هذا الموقف، تختتم نقاشًا متعدد الأطراف وتسجل المتفق عليه وما بقي مفتوحًا. وكان المطلوب فهم المصالح المختلفة قبل إصدار حكم متسرع."
       },
       {
@@ -4233,13 +4233,13 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "en": "Everyone leaves with an accurate account of the discussion. The result was not a simplistic compromise, but a position that those involved could examine and defend.",
-        "ar": "ونتيجة لذلك، Everyone leaves with an accurate account of the discussion. وأصبح بالإمكان مراجعة القرار والدفاع عنه بأسباب واضحة."
+        "ar": "ونتيجة لذلك، أصبح لدى المشاركين تصور أوضح للقرار والخطوة التالية."
       }
     ],
     "dialogue": [
       {
         "who": "Colleague",
-        "en": "I see the point, but تختتم نقاشًا متعدد الأطراف وتسجل المتفق عليه وما بقي مفتوحًا.",
+        "en": "I understand the concern, but I would separate agreed points, unresolved questions, and actions with named owners.",
         "ar": "الزميل: أفهم وجهة النظر، لكن هناك جانبًا مهمًا يحتاج إلى توضيح."
       },
       {
@@ -4249,7 +4249,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. How would you take the next step in صياغة خلاصة دقيقة لنقاش معقد?",
+        "en": "That is more persuasive. How would you apply the concept of reversible here?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -4260,12 +4260,12 @@ window.REAL_LIFE_LESSONS = [
         "use": "لإظهار الدقة والمرونة عند النقاش."
       },
       {
-        "en": "The distinction I would draw is between the issue itself and the assumptions surrounding صياغة خلاصة دقيقة لنقاش معقد.",
+        "en": "The distinction between evidence and interpretation becomes crucial when considering the expression “reversible”.",
         "ar": "التمييز الذي أود توضيحه هو بين القضية نفسها والافتراضات المحيطة بها.",
         "use": "لتفكيك النقاش وتحديد موضع الاختلاف."
       },
       {
-        "en": "That remains a defensible position, provided that صياغة خلاصة دقيقة لنقاش معقد is assessed against the available evidence.",
+        "en": "Any discussion of the expression “threshold” should remain provisional until the relevant assumptions have been tested.",
         "ar": "يظل ذلك موقفًا يمكن الدفاع عنه، بشرط تقييم المسألة في ضوء الأدلة المتاحة.",
         "use": "لصياغة استنتاج مشروط ومتوازن."
       }
@@ -4274,22 +4274,22 @@ window.REAL_LIFE_LESSONS = [
       {
         "en": "reversible",
         "ar": "قابل للتراجع",
-        "example": "The reversible of this decision became central when we considered صياغة خلاصة دقيقة لنقاش معقد."
+        "example": "The team discussed the expression “reversible” before finalising the recommendation."
       },
       {
         "en": "threshold",
         "ar": "عتبة",
-        "example": "The threshold of this decision became central when we considered صياغة خلاصة دقيقة لنقاش معقد."
+        "example": "The team discussed the expression “threshold” before finalising the recommendation."
       },
       {
         "en": "fallback",
         "ar": "خيار احتياطي",
-        "example": "The fallback of this decision became central when we considered صياغة خلاصة دقيقة لنقاش معقد."
+        "example": "The team discussed the expression “fallback” before finalising the recommendation."
       }
     ],
     "quiz": [
       {
-        "q": "Which response best demonstrates precise, nuanced judgement in this situation: صياغة خلاصة دقيقة لنقاش معقد?",
+        "q": "Which response best demonstrates precise judgement in relation to the concept of reversible?",
         "options": [
           "I would separate agreed points, unresolved questions, and actions with named owners.",
           "I would accept the first interpretation without checking its assumptions.",
