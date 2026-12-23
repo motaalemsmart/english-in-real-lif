@@ -36,7 +36,7 @@
     const t=e.target.closest("[data-open-topic]");if(t){openTopic(Number(t.dataset.openTopic));return}
     const l=e.target.closest("[data-open-lesson]");if(l){renderLesson(Number(l.dataset.openLesson));return}
     const ans=e.target.closest("[data-answer]");if(ans){const box=ans.closest("[data-question]");if(box.dataset.answered)return;box.dataset.answered="1";const correct=Number(ans.dataset.correct),chosen=Number(ans.dataset.answer);box.querySelectorAll("button").forEach((b,i)=>{b.disabled=true;if(i===correct)b.classList.add("correct")});if(chosen!==correct)ans.classList.add("wrong");box.querySelector(".feedback").textContent=chosen===correct?"أحسنت! إجابة صحيحة.":"ليست هذه الإجابة. راجع الاختيار الصحيح المميز.";return}
-    const aa=e.target.closest("[data-assess-answer]");if(aa&&assessment){const i=Number(aa.dataset.index);assessment.answers[i]=Number(aa.dataset.assessAnswer);aa.parentElement.querySelectorAll("button").forEach((b,j)=>{b.disabled=true;if(j===Number(aa.dataset.assessAnswer))b.classList.add("correct")});return}
+    const aa=e.target.closest("[data-assess-answer]");if(aa&&assessment){const i=Number(aa.dataset.index);assessment.answers[i]=Number(aa.dataset.assessAnswer);aa.parentElement.querySelectorAll("button").forEach((b,j)=>{b.disabled=true;if(j===Number(aa.dataset.assessAnswer))b.classList.add("selected")});return}
     const au=e.target.closest("[data-speak]");if(au){speak(decodeURIComponent(au.dataset.speak));return}
     if(e.target.id==="backTopics"){$("#lessonView").hidden=true;$("#topics").scrollIntoView({behavior:"smooth"});return}
     if(e.target.id==="backTopic"){openTopic(activeTopic);return}
