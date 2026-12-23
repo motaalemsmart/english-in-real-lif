@@ -62,7 +62,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I asked each colleague to state what they were taking for granted, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I asked each colleague to state what they were taking for granted, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -147,7 +147,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I acknowledged how my wording had landed before clarifying my intention, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I acknowledged how my wording had landed before clarifying my intention, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -232,7 +232,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I pointed out that one example could not support such a sweeping claim, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I pointed out that one example could not support such a sweeping claim, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -317,7 +317,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I acknowledged its merits while explaining the risk that had not been addressed, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I acknowledged its merits while explaining the risk that had not been addressed, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -402,7 +402,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I summarised the points of agreement and separated them from unresolved questions, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I summarised the points of agreement and separated them from unresolved questions, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -487,7 +487,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I treated the response as a request for clarification rather than consent, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I treated the response as a request for clarification rather than consent, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -572,7 +572,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I explained my constraints without dismissing the other person's needs, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I explained my constraints without dismissing the other person's needs, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -657,7 +657,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I asked how the comment had been interpreted instead of assuming offence, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I asked how the comment had been interpreted instead of assuming offence, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -742,7 +742,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I acknowledged the error, explained its impact, and offered a concrete correction, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I acknowledged the error, explained its impact, and offered a concrete correction, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -827,7 +827,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I invited both sides to describe what mattered most to them, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I invited both sides to describe what mattered most to them, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -912,7 +912,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I circulated the intended outcomes and invited concise evidence-based contributions, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I circulated the intended outcomes and invited concise evidence-based contributions, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -997,7 +997,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I separated essential requirements from negotiable preferences, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I separated essential requirements from negotiable preferences, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1082,7 +1082,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I described observable behaviour and its consequences rather than judging character, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I described observable behaviour and its consequences rather than judging character, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1167,7 +1167,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I verified what was known, distinguished it from speculation, and set a time for the next update, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I verified what was known, distinguished it from speculation, and set a time for the next update, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1252,7 +1252,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I linked the strategic objective to near-term indicators and foreseeable risks, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I linked the strategic objective to near-term indicators and foreseeable risks, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1337,7 +1337,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I examined alternative explanations and asked how the data had been collected, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I examined alternative explanations and asked how the data had been collected, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1422,7 +1422,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I traced the original research and checked its methods and conflicts of interest, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I traced the original research and checked its methods and conflicts of interest, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1507,7 +1507,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I distinguished the central claim from supporting evidence and unresolved objections, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I distinguished the central claim from supporting evidence and unresolved objections, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1592,7 +1592,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I explained why the example did not address the broader body of evidence, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I explained why the example did not address the broader body of evidence, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1677,7 +1677,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I stated what the data suggested and what remained unknown, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I stated what the data suggested and what remained unknown, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1762,7 +1762,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I checked the study design and explained why replication mattered, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I checked the study design and explained why replication mattered, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1847,7 +1847,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I explained the population studied and avoided extending the findings beyond it, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I explained the population studied and avoided extending the findings beyond it, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -1932,7 +1932,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I separated what was known from what was plausible and what required confirmation, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I separated what was known from what was plausible and what required confirmation, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2017,7 +2017,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I acknowledged the general principle while noting the importance of context, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I acknowledged the general principle while noting the importance of context, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2102,7 +2102,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I described both dimensions and outlined proportionate precautions, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I described both dimensions and outlined proportionate precautions, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2187,7 +2187,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I asked for a written definition and checked how the clause affected both parties, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I asked for a written definition and checked how the clause affected both parties, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2272,7 +2272,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I organised dates, reference numbers, and previous attempts to resolve the issue, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I organised dates, reference numbers, and previous attempts to resolve the issue, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2357,7 +2357,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I compared recurring fees, exclusions, cancellation terms, and likely usage, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I compared recurring fees, exclusions, cancellation terms, and likely usage, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2442,7 +2442,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I referred to the agreed terms and asked for the decision to be reviewed, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I referred to the agreed terms and asked for the decision to be reviewed, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2527,7 +2527,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I considered the time horizon, downside exposure, and emergency needs, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I considered the time horizon, downside exposure, and emergency needs, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2612,7 +2612,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I compared the headline with the original findings and identified what had been omitted, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I compared the headline with the original findings and identified what had been omitted, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2697,7 +2697,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I checked each reference and separated verifiable claims from unsupported details, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I checked each reference and separated verifiable claims from unsupported details, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2782,7 +2782,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I reviewed the permissions and declined access that was not necessary, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I reviewed the permissions and declined access that was not necessary, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2867,7 +2867,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I acknowledged the uncertainty and proposed retraining alongside a transparent impact review, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I acknowledged the uncertainty and proposed retraining alongside a transparent impact review, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -2952,7 +2952,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I checked authoritative sources and corrected the claim without humiliating its author, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I checked authoritative sources and corrected the claim without humiliating its author, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3037,7 +3037,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I mapped the concerns and looked for safeguards that addressed the most significant impacts, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I mapped the concerns and looked for safeguards that addressed the most significant impacts, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3122,7 +3122,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I avoided treating the community as homogeneous and invited individual perspectives, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I avoided treating the community as homogeneous and invited individual perspectives, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3207,7 +3207,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I suggested defining outcomes before expanding the programme, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I suggested defining outcomes before expanding the programme, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3292,7 +3292,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I acknowledged the contribution and set clear expectations for respectful discussion, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I acknowledged the contribution and set clear expectations for respectful discussion, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3377,7 +3377,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I compared outcomes across groups and proposed adjustments based on evidence, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I compared outcomes across groups and proposed adjustments based on evidence, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3462,7 +3462,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I compared immediate costs with resource use and long-term consequences, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I compared immediate costs with resource use and long-term consequences, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3547,7 +3547,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I outlined who would bear the costs and which measures could ease the transition, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I outlined who would bear the costs and which measures could ease the transition, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3632,7 +3632,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I looked for measurable targets and independent verification, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I looked for measurable targets and independent verification, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3717,7 +3717,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I recommended measures that could be adjusted as local evidence developed, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I recommended measures that could be adjusted as local evidence developed, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3802,7 +3802,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I ranked the options against transparent criteria and stated the remaining uncertainties, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I ranked the options against transparent criteria and stated the remaining uncertainties, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3887,7 +3887,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I reconstructed the sequence and explained what changed my interpretation, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I reconstructed the sequence and explained what changed my interpretation, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -3972,7 +3972,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I opened with the problem, presented evidence, and addressed the strongest objection, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I opened with the problem, presented evidence, and addressed the strongest objection, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -4057,7 +4057,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I distilled the evidence into options, implications, and a clear recommendation, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I distilled the evidence into options, implications, and a clear recommendation, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -4142,7 +4142,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I answered the part I could substantiate and committed to checking the remainder, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I answered the part I could substantiate and committed to checking the remainder, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
@@ -4227,7 +4227,7 @@ window.REAL_LIFE_LESSONS = [
         "ar": "أبرز الموقف أن معالجة المسألة تتطلب فهم سياقها والنظر إلى ما وراء الانطباع الأول."
       },
       {
-        "en": "Rather than relying on an immediate impression, I I identified the reversible elements and set a trigger for reviewing the decision, while making the relevant constraints explicit.",
+        "en": "Rather than relying on an immediate impression, I identified the reversible elements and set a trigger for reviewing the decision, while making the relevant constraints explicit.",
         "ar": "وبدلًا من التسرع في الحكم، اتبعت نهجًا قائمًا على الحوار وفحص المعطيات، مع توضيح القيود ذات الصلة."
       },
       {
