@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://motaalemsmart.github.io/english-in-real-lif/sitemap.xml
