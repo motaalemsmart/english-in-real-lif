@@ -89,19 +89,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the assumptions behind the disagreement as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the assumptions behind the disagreement into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the assumptions behind the disagreement should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -174,19 +174,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the distinction between intent and impact as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the distinction between intent and impact into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the distinction between intent and impact should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -259,19 +259,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the limits of a generalisation as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the limits of a generalisation into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the limits of a generalisation should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -344,19 +344,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard a reservation about the proposal as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take a reservation about the proposal into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how a reservation about the proposal should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -429,19 +429,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the need to reset the discussion as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the need to reset the discussion into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the need to reset the discussion should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -514,19 +514,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the nuance of indirect disagreement as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the nuance of indirect disagreement into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the nuance of indirect disagreement should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -599,19 +599,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the importance of setting boundaries as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the importance of setting boundaries into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the importance of setting boundaries should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -684,19 +684,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the role of cultural expectations as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the role of cultural expectations into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the role of cultural expectations should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -769,19 +769,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the difference between an excuse and accountability as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the difference between an excuse and accountability into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the difference between an excuse and accountability should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -854,19 +854,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the interests beneath each position as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the interests beneath each position into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the interests beneath each position should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -939,19 +939,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the need for a clear decision process as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the need for a clear decision process into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the need for a clear decision process should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1024,19 +1024,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the trade-off between scope and capacity as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the trade-off between scope and capacity into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the trade-off between scope and capacity should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1109,19 +1109,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the balance between candour and tact as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the balance between candour and tact into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the balance between candour and tact should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1194,19 +1194,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the importance of transparent communication as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the importance of transparent communication into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the importance of transparent communication should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1279,19 +1279,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the long-term value of the initiative as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the long-term value of the initiative into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the long-term value of the initiative should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1364,19 +1364,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the difference between correlation and causation as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the difference between correlation and causation into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the difference between correlation and causation should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1449,19 +1449,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the credibility of the source as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the credibility of the source into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the credibility of the source should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1534,19 +1534,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the structure of the argument as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the structure of the argument into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the structure of the argument should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1619,19 +1619,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the weakness in the reasoning as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the weakness in the reasoning into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the weakness in the reasoning should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1704,19 +1704,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the uncertainty surrounding the findings as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the uncertainty surrounding the findings into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the uncertainty surrounding the findings should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1789,19 +1789,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the distinction between preliminary and established findings as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the distinction between preliminary and established findings into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the distinction between preliminary and established findings should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1874,19 +1874,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the limits of general applicability as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the limits of general applicability into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the limits of general applicability should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -1959,19 +1959,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the degree of uncertainty as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the degree of uncertainty into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the degree of uncertainty should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2044,19 +2044,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the interaction between evidence and personal circumstances as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the interaction between evidence and personal circumstances into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the interaction between evidence and personal circumstances should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2129,19 +2129,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the distinction between likelihood and impact as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the distinction between likelihood and impact into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the distinction between likelihood and impact should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2214,19 +2214,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the ambiguity in the clause as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the ambiguity in the clause into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the ambiguity in the clause should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2299,19 +2299,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the documented sequence of events as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the documented sequence of events into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the documented sequence of events should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2384,19 +2384,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the total cost of ownership as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the total cost of ownership into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the total cost of ownership should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2469,19 +2469,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the basis for the refund request as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the basis for the refund request into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the basis for the refund request should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2554,19 +2554,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the balance between liquidity and return as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the balance between liquidity and return into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the balance between liquidity and return should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2639,19 +2639,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the framing of the headline as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the framing of the headline into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the framing of the headline should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2724,19 +2724,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the need for independent verification as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the need for independent verification into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the need for independent verification should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2809,19 +2809,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the principle of data minimisation as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the principle of data minimisation into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the principle of data minimisation should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2894,19 +2894,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the distribution of benefits and disruption as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the distribution of benefits and disruption into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the distribution of benefits and disruption should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -2979,19 +2979,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the responsibility to correct misinformation as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the responsibility to correct misinformation into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the responsibility to correct misinformation should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3064,19 +3064,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the competing interests within the community as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the competing interests within the community into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the competing interests within the community should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3149,19 +3149,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the complexity of belonging as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the complexity of belonging into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the complexity of belonging should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3234,19 +3234,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the difference between activity and impact as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the difference between activity and impact into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the difference between activity and impact should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3319,19 +3319,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the need for a safe and respectful exchange as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the need for a safe and respectful exchange into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the need for a safe and respectful exchange should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3404,19 +3404,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the unequal effects of a uniform policy as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the unequal effects of a uniform policy into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the unequal effects of a uniform policy should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3489,19 +3489,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the full life-cycle impact as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the full life-cycle impact into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the full life-cycle impact should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3574,19 +3574,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the distribution of costs and benefits as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the distribution of costs and benefits into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the distribution of costs and benefits should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3659,19 +3659,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the evidence behind the environmental claim as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the evidence behind the environmental claim into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the evidence behind the environmental claim should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3744,19 +3744,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the need for adaptive planning as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the need for adaptive planning into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the need for adaptive planning should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3829,19 +3829,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the limits and benefits of each option as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the limits and benefits of each option into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the limits and benefits of each option should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3914,19 +3914,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the turning point in the experience as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the turning point in the experience into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the turning point in the experience should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -3999,19 +3999,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the audience's principal concern as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the audience's principal concern into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the audience's principal concern should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -4084,19 +4084,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the decision that needs to be made as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the decision that needs to be made into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the decision that needs to be made should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -4169,19 +4169,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the boundary of what the evidence can support as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the boundary of what the evidence can support into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the boundary of what the evidence can support should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
@@ -4254,19 +4254,19 @@ window.REAL_LIFE_LESSONS = [
     ],
     "expressions": [
       {
-        "en": "It is worth distinguishing between the principle and its practical implications.",
-        "ar": "من المهم التمييز بين المبدأ وآثاره العملية.",
-        "use": "لتقديم تحليل متوازن بدلًا من قبول الفكرة أو رفضها بصورة مطلقة."
+        "en": "It would be premature to regard the most consequential unknown as settled.",
+        "ar": "من السابق لأوانه اعتبار هذه النقطة محسومة.",
+        "use": "للتنبيه إلى أن المسألة ما زالت تحتاج إلى فحص."
       },
       {
-        "en": "I would be reluctant to draw a firm conclusion at this stage.",
-        "ar": "سأتحفظ على الوصول إلى استنتاج قاطع في هذه المرحلة.",
-        "use": "للتعبير عن الحذر عندما تكون الأدلة غير مكتملة."
+        "en": "A more nuanced assessment would take the most consequential unknown into account.",
+        "ar": "يتطلب التقييم الأكثر دقة أخذ هذا العامل في الحسبان.",
+        "use": "لتقديم قراءة أكثر توازنًا للموقف."
       },
       {
-        "en": "The most constructive way forward would be to address the underlying issue.",
-        "ar": "الطريقة الأكثر بنّاءة للمضي قدمًا هي معالجة المشكلة الأساسية.",
-        "use": "لإعادة النقاش من تبادل المواقف إلى الحل."
+        "en": "The key question is how the most consequential unknown should influence the decision.",
+        "ar": "السؤال الأساسي هو كيف ينبغي أن يؤثر هذا العامل في القرار.",
+        "use": "لتحويل التحليل إلى معيار واضح لاتخاذ القرار."
       }
     ],
     "vocab": [
