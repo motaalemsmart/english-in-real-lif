@@ -1,4 +1,4 @@
-name: Deploy English in Real Life A1 to GitHub Pages
+name: Deploy English in Real Life A1 and A2 to GitHub Pages
 on:
   push:
     branches: [main]
@@ -20,11 +20,14 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: false
-      - name: Check JavaScript syntax and lesson data
+      - name: Validate A1 and A2
         run: |
           node --check app.js
           node --check lessons.js
           node scripts/validate.js
+          node --check a2/app.js
+          node --check a2/lessons.js
+          node a2/scripts/validate.js
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
