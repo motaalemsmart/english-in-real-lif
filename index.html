@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123f70">
+  <meta name="description" content="تعلّم الإنجليزية من خلال القصص والمواقف اليومية في المستوى A1 مع المتعلم الذكي.">
+  <title>الإنجليزية من الحياة | المتعلم الذكي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="المتعلم الذكي">
+      <span class="brand-mark">م</span>
+      <span><b>المتعلم الذكي</b><small>نتعلم بذكاء، ونطور مهاراتنا</small></span>
+    </a>
+    <div class="header-side"><span class="level-pill">CEFR · A1</span><button id="themeToggle" class="icon-btn" type="button" aria-label="تغيير المظهر">◐</button></div>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">ENGLISH IN REAL LIFE</span>
+        <h1>الإنجليزية من <em>الحياة</em></h1>
+        <p>تعلّم الإنجليزية كما تُستخدم كل يوم؛ من خلال قصص قصيرة، ومواقف حقيقية، وحوارات يمكنك استخدامها خارج الدرس.</p>
+        <div class="hero-meta"><span>50 درسًا عمليًا</span><span>10 موضوعات</span><span>مبتدئ A1</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="bubble bubble-one">Hello!</div><div class="bubble bubble-two">How are you?</div><div class="book">A1</div><span class="spark s1">✦</span><span class="spark s2">✧</span></div>
+    </section>
+    <section class="progress-panel" aria-label="تقدمك">
+      <div class="progress-head"><div><span class="eyebrow">YOUR JOURNEY</span><h2>رحلتك التعليمية</h2></div><strong id="progressText">0 من 50 درسًا</strong></div>
+      <div class="progress-track"><span id="progressBar"></span></div>
+      <div class="progress-foot"><span id="progressPercent">0% مكتمل</span><button id="resetProgress" class="text-btn" type="button">إعادة ضبط التقدم</button></div>
+    </section>
+    <div class="section-heading"><div><span class="eyebrow">A1 LEARNING PATH</span><h2>موضوعات المستوى الأول</h2><p>اختر موضوعًا، ثم ابدأ دروسه بالترتيب أو تابع من حيث توقفت.</p></div><span class="count-chip">10 موضوعات</span></div>
+    <section id="topics" class="topics-grid" aria-live="polite"><div class="loading">جارٍ تجهيز مسارك التعليمي…</div></section>
+    <section id="lessonView" class="lesson-view" hidden></section>
+    <footer class="site-footer"><b>المتعلم الذكي</b><p>نتعلم بذكاء، ونطور مهاراتنا، ونصنع مستقبلاً أفضل.</p><a href="https://motaalemsmart.wordpress.com/english/">العودة إلى تعلم الإنجليزية</a></footer>
+  </main>
+  <script src="lessons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
