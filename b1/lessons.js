@@ -1,5 +1,5 @@
 "use strict";
-window.REAL_LIFE_TOPICS = [
+window.REAL_LIFE_TOPICS=[
   {
     "id": 1,
     "title": "التواصل بثقة في المواقف الاجتماعية",
@@ -51,1309 +51,3985 @@ window.REAL_LIFE_TOPICS = [
     "description": "تحكي قصصًا مترابطة، وتصف المشاعر، وتدعم رأيك وتستخلص الدروس."
   }
 ];
-const raw = [
-  [
-    1,
-    1,
-    "التعارف في فعالية مهنية",
-    "تلتقي بأشخاص جدد في فعالية وتقدم نفسك وتتحدث عن اهتماماتك.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"It was great meeting you.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «It was great meeting you.».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about التعارف في فعالية مهنية.|كنت أريد أن أسألك عن التعارف في فعالية مهنية.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "It was great meeting you.|سعدت بلقائك.|لبداية تواصل إيجابي.",
-    "Would you mind if I joined you?|هل تمانع لو انضممت إليكم؟|تعبير مرتبط بالموقف.",
-    "From my point of view, …|من وجهة نظري…|لإضافة تفصيل أو توضيح.",
-    "network|شبكة علاقات|Building a professional network takes time.",
-    "confident|واثق|She sounded confident during the discussion.",
-    "misunderstanding|سوء فهم|A quick question can prevent a misunderstanding.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"It was great meeting you.\".",
-    "Write a short message or paragraph about: التعارف في فعالية مهنية. Give reasons and one practical example.",
-    "It was great meeting you."
-  ],
-  [
-    2,
-    1,
-    "الانضمام إلى محادثة جماعية",
-    "تنضم إلى نقاش قائم وتجد طريقة طبيعية للمشاركة.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Would you mind if I joined you?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Would you mind if I joined you?».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about الانضمام إلى محادثة جماعية.|كنت أريد أن أسألك عن الانضمام إلى محادثة جماعية.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Would you mind if I joined you?|هل تمانع لو انضممت إليكم؟|للانضمام إلى مجموعة بأدب.",
-    "From my point of view, …|من وجهة نظري…|تعبير مرتبط بالموقف.",
-    "What I meant was…|ما قصدته هو…|لإضافة تفصيل أو توضيح.",
-    "confident|واثق|She sounded confident during the discussion.",
-    "misunderstanding|سوء فهم|A quick question can prevent a misunderstanding.",
-    "contribute|يساهم|Everyone had a chance to contribute.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Would you mind if I joined you?\".",
-    "Write a short message or paragraph about: الانضمام إلى محادثة جماعية. Give reasons and one practical example.",
-    "Would you mind if I joined you?"
-  ],
-  [
-    3,
-    1,
-    "توضيح وجهة نظرك",
-    "تعرض رأيك وتدعمه بأسباب وأمثلة واضحة.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"From my point of view, …\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «From my point of view, …».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about توضيح وجهة نظرك.|كنت أريد أن أسألك عن توضيح وجهة نظرك.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "From my point of view, …|من وجهة نظري…|لتقديم رأي شخصي.",
-    "What I meant was…|ما قصدته هو…|تعبير مرتبط بالموقف.",
-    "I should let you get back to it.|سأتركك لتعود إلى ما كنت تفعله.|لإضافة تفصيل أو توضيح.",
-    "misunderstanding|سوء فهم|A quick question can prevent a misunderstanding.",
-    "contribute|يساهم|Everyone had a chance to contribute.",
-    "contact details|بيانات التواصل|We exchanged contact details after the event.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"From my point of view, …\".",
-    "Write a short message or paragraph about: توضيح وجهة نظرك. Give reasons and one practical example.",
-    "From my point of view, …"
-  ],
-  [
-    4,
-    1,
-    "التعامل مع سوء الفهم",
-    "تشرح ما قصدته وتتحقق من فهم الطرف الآخر.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"What I meant was…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «What I meant was…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about التعامل مع سوء الفهم.|كنت أريد أن أسألك عن التعامل مع سوء الفهم.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "What I meant was…|ما قصدته هو…|لتوضيح المعنى.",
-    "I should let you get back to it.|سأتركك لتعود إلى ما كنت تفعله.|تعبير مرتبط بالموقف.",
-    "It was great meeting you.|سعدت بلقائك.|لإضافة تفصيل أو توضيح.",
-    "contribute|يساهم|Everyone had a chance to contribute.",
-    "contact details|بيانات التواصل|We exchanged contact details after the event.",
-    "network|شبكة علاقات|Building a professional network takes time.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"What I meant was…\".",
-    "Write a short message or paragraph about: التعامل مع سوء الفهم. Give reasons and one practical example.",
-    "What I meant was…"
-  ],
-  [
-    5,
-    1,
-    "إنهاء الحديث بلباقة",
-    "تنهي محادثة ممتعة وتبادل بيانات التواصل.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I should let you get back to it.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I should let you get back to it.».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about إنهاء الحديث بلباقة.|كنت أريد أن أسألك عن إنهاء الحديث بلباقة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I should let you get back to it.|سأتركك لتعود إلى ما كنت تفعله.|لإنهاء الحديث بلطف.",
-    "It was great meeting you.|سعدت بلقائك.|تعبير مرتبط بالموقف.",
-    "Would you mind if I joined you?|هل تمانع لو انضممت إليكم؟|لإضافة تفصيل أو توضيح.",
-    "contact details|بيانات التواصل|We exchanged contact details after the event.",
-    "network|شبكة علاقات|Building a professional network takes time.",
-    "confident|واثق|She sounded confident during the discussion.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I should let you get back to it.\".",
-    "Write a short message or paragraph about: إنهاء الحديث بلباقة. Give reasons and one practical example.",
-    "I should let you get back to it."
-  ],
-  [
-    6,
-    2,
-    "التخطيط لرحلة مستقلة",
-    "توازن بين الميزانية والوقت والأنشطة قبل حجز الرحلة.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I have allowed some extra time for delays.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I have allowed some extra time for delays.».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about التخطيط لرحلة مستقلة.|كنت أريد أن أسألك عن التخطيط لرحلة مستقلة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I have allowed some extra time for delays.|خصصت وقتًا إضافيًا لأي تأخير.|للتخطيط المرن.",
-    "Could you confirm the changes in writing?|هل يمكنك تأكيد التغييرات كتابيًا؟|تعبير مرتبط بالموقف.",
-    "Is there anything I should be aware of?|هل هناك أمر ينبغي أن أنتبه إليه؟|لإضافة تفصيل أو توضيح.",
-    "itinerary|برنامج الرحلة|We changed our itinerary because of the weather.",
-    "accommodation|مكان الإقامة|The accommodation was close to the station.",
-    "custom|عادة اجتماعية|It is useful to learn about local customs.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I have allowed some extra time for delays.\".",
-    "Write a short message or paragraph about: التخطيط لرحلة مستقلة. Give reasons and one practical example.",
-    "I have allowed some extra time for delays."
-  ],
-  [
-    7,
-    2,
-    "تغيير الحجز بسبب ظرف طارئ",
-    "تتواصل مع شركة السفر وتشرح سبب تعديل الحجز.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Could you confirm the changes in writing?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Could you confirm the changes in writing?».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about تغيير الحجز بسبب ظرف طارئ.|كنت أريد أن أسألك عن تغيير الحجز بسبب ظرف طارئ.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Could you confirm the changes in writing?|هل يمكنك تأكيد التغييرات كتابيًا؟|لتوثيق تعديل الحجز.",
-    "Is there anything I should be aware of?|هل هناك أمر ينبغي أن أنتبه إليه؟|تعبير مرتبط بالموقف.",
-    "One of the highlights was…|كان من أبرز ما في الرحلة…|لإضافة تفصيل أو توضيح.",
-    "accommodation|مكان الإقامة|The accommodation was close to the station.",
-    "custom|عادة اجتماعية|It is useful to learn about local customs.",
-    "highlight|أبرز ما في التجربة|The boat trip was the highlight of our holiday.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Could you confirm the changes in writing?\".",
-    "Write a short message or paragraph about: تغيير الحجز بسبب ظرف طارئ. Give reasons and one practical example.",
-    "Could you confirm the changes in writing?"
-  ],
-  [
-    8,
-    2,
-    "التعرف على عادات محلية",
-    "تسأل عن قواعد المكان وتحترم اختلاف العادات.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"Is there anything I should be aware of?\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «Is there anything I should be aware of?».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about التعرف على عادات محلية.|كنت أريد أن أسألك عن التعرف على عادات محلية.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Is there anything I should be aware of?|هل هناك أمر ينبغي أن أنتبه إليه؟|للسؤال عن العادات.",
-    "One of the highlights was…|كان من أبرز ما في الرحلة…|تعبير مرتبط بالموقف.",
-    "Would you be able to look into this?|هل يمكنك التحقق من هذا الأمر؟|لإضافة تفصيل أو توضيح.",
-    "custom|عادة اجتماعية|It is useful to learn about local customs.",
-    "highlight|أبرز ما في التجربة|The boat trip was the highlight of our holiday.",
-    "refund|استرداد المال|The hotel offered a partial refund.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Is there anything I should be aware of?\".",
-    "Write a short message or paragraph about: التعرف على عادات محلية. Give reasons and one practical example.",
-    "Is there anything I should be aware of?"
-  ],
-  [
-    9,
-    2,
-    "وصف تجربة سفر مميزة",
-    "تحكي قصة رحلة وتوضح ما تعلمته منها.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"One of the highlights was…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «One of the highlights was…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about وصف تجربة سفر مميزة.|كنت أريد أن أسألك عن وصف تجربة سفر مميزة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "One of the highlights was…|كان من أبرز ما في الرحلة…|لوصف تجربة مميزة.",
-    "Would you be able to look into this?|هل يمكنك التحقق من هذا الأمر؟|تعبير مرتبط بالموقف.",
-    "I have allowed some extra time for delays.|خصصت وقتًا إضافيًا لأي تأخير.|لإضافة تفصيل أو توضيح.",
-    "highlight|أبرز ما في التجربة|The boat trip was the highlight of our holiday.",
-    "refund|استرداد المال|The hotel offered a partial refund.",
-    "itinerary|برنامج الرحلة|We changed our itinerary because of the weather.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"One of the highlights was…\".",
-    "Write a short message or paragraph about: وصف تجربة سفر مميزة. Give reasons and one practical example.",
-    "One of the highlights was…"
-  ],
-  [
-    10,
-    2,
-    "حل مشكلة أثناء السفر",
-    "تشرح مشكلة في الإقامة وتقترح حلًا مناسبًا.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Would you be able to look into this?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Would you be able to look into this?».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about حل مشكلة أثناء السفر.|كنت أريد أن أسألك عن حل مشكلة أثناء السفر.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Would you be able to look into this?|هل يمكنك التحقق من هذا الأمر؟|لطلب حل مشكلة.",
-    "I have allowed some extra time for delays.|خصصت وقتًا إضافيًا لأي تأخير.|تعبير مرتبط بالموقف.",
-    "Could you confirm the changes in writing?|هل يمكنك تأكيد التغييرات كتابيًا؟|لإضافة تفصيل أو توضيح.",
-    "refund|استرداد المال|The hotel offered a partial refund.",
-    "itinerary|برنامج الرحلة|We changed our itinerary because of the weather.",
-    "accommodation|مكان الإقامة|The accommodation was close to the station.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Would you be able to look into this?\".",
-    "Write a short message or paragraph about: حل مشكلة أثناء السفر. Give reasons and one practical example.",
-    "Would you be able to look into this?"
-  ],
-  [
-    11,
-    3,
-    "تقديم نفسك مهنيًا",
-    "تشرح خبراتك ومهاراتك وما تبحث عنه في عمل جديد.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"My background is mainly in…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «My background is mainly in…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about تقديم نفسك مهنيًا.|كنت أريد أن أسألك عن تقديم نفسك مهنيًا.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "My background is mainly in…|تتركز خبرتي أساسًا في…|للتعريف بالخبرة.",
-    "So far, I have completed…|حتى الآن أنجزت…|تعبير مرتبط بالموقف.",
-    "I would like to build on that idea.|أود البناء على هذه الفكرة.|لإضافة تفصيل أو توضيح.",
-    "background|خلفية / خبرة|My background is in customer support.",
-    "deadline|موعد نهائي|We need to meet the deadline.",
-    "agenda|جدول أعمال|The first item on the agenda is recruitment.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"My background is mainly in…\".",
-    "Write a short message or paragraph about: تقديم نفسك مهنيًا. Give reasons and one practical example.",
-    "My background is mainly in…"
-  ],
-  [
-    12,
-    3,
-    "تحديث الفريق عن تقدم العمل",
-    "تقدم ملخصًا لما أنجزته وما يحتاج إلى متابعة.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"So far, I have completed…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «So far, I have completed…».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about تحديث الفريق عن تقدم العمل.|كنت أريد أن أسألك عن تحديث الفريق عن تقدم العمل.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "So far, I have completed…|حتى الآن أنجزت…|لتقديم تحديث.",
-    "I would like to build on that idea.|أود البناء على هذه الفكرة.|تعبير مرتبط بالموقف.",
-    "Could you clarify what you mean by…?|هل يمكنك توضيح ما تقصده بـ…؟|لإضافة تفصيل أو توضيح.",
-    "deadline|موعد نهائي|We need to meet the deadline.",
-    "agenda|جدول أعمال|The first item on the agenda is recruitment.",
-    "priority|أولوية|Safety is our main priority.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"So far, I have completed…\".",
-    "Write a short message or paragraph about: تحديث الفريق عن تقدم العمل. Give reasons and one practical example.",
-    "So far, I have completed…"
-  ],
-  [
-    13,
-    3,
-    "المشاركة في اجتماع",
-    "تعرض اقتراحًا وتستجيب لآراء الزملاء.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I would like to build on that idea.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I would like to build on that idea.».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about المشاركة في اجتماع.|كنت أريد أن أسألك عن المشاركة في اجتماع.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I would like to build on that idea.|أود البناء على هذه الفكرة.|للمشاركة في اجتماع.",
-    "Could you clarify what you mean by…?|هل يمكنك توضيح ما تقصده بـ…؟|تعبير مرتبط بالموقف.",
-    "One suggestion would be to…|أحد الاقتراحات هو أن…|لإضافة تفصيل أو توضيح.",
-    "agenda|جدول أعمال|The first item on the agenda is recruitment.",
-    "priority|أولوية|Safety is our main priority.",
-    "constructive|بنّاء|She gave me constructive feedback.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I would like to build on that idea.\".",
-    "Write a short message or paragraph about: المشاركة في اجتماع. Give reasons and one practical example.",
-    "I would like to build on that idea."
-  ],
-  [
-    14,
-    3,
-    "طلب توضيح مهمة",
-    "تتحقق من الأولويات والموعد النهائي قبل البدء.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Could you clarify what you mean by…?\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Could you clarify what you mean by…?».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about طلب توضيح مهمة.|كنت أريد أن أسألك عن طلب توضيح مهمة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Could you clarify what you mean by…?|هل يمكنك توضيح ما تقصده بـ…؟|لطلب التوضيح.",
-    "One suggestion would be to…|أحد الاقتراحات هو أن…|تعبير مرتبط بالموقف.",
-    "My background is mainly in…|تتركز خبرتي أساسًا في…|لإضافة تفصيل أو توضيح.",
-    "priority|أولوية|Safety is our main priority.",
-    "constructive|بنّاء|She gave me constructive feedback.",
-    "background|خلفية / خبرة|My background is in customer support.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Could you clarify what you mean by…?\".",
-    "Write a short message or paragraph about: طلب توضيح مهمة. Give reasons and one practical example.",
-    "Could you clarify what you mean by…?"
-  ],
-  [
-    15,
-    3,
-    "تقديم ملاحظات بناءة",
-    "تقدم ملاحظة باحترام وتقترح تحسينًا عمليًا.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"One suggestion would be to…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «One suggestion would be to…».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about تقديم ملاحظات بناءة.|كنت أريد أن أسألك عن تقديم ملاحظات بناءة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "One suggestion would be to…|أحد الاقتراحات هو أن…|لتقديم ملاحظة بناءة.",
-    "My background is mainly in…|تتركز خبرتي أساسًا في…|تعبير مرتبط بالموقف.",
-    "So far, I have completed…|حتى الآن أنجزت…|لإضافة تفصيل أو توضيح.",
-    "constructive|بنّاء|She gave me constructive feedback.",
-    "background|خلفية / خبرة|My background is in customer support.",
-    "deadline|موعد نهائي|We need to meet the deadline.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"One suggestion would be to…\".",
-    "Write a short message or paragraph about: تقديم ملاحظات بناءة. Give reasons and one practical example.",
-    "One suggestion would be to…"
-  ],
-  [
-    16,
-    4,
-    "اختيار هدف تعليمي",
-    "تحدد مهارة تريد تطويرها وتضع خطة قابلة للتنفيذ.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"My main goal is to become more confident in…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «My main goal is to become more confident in…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about اختيار هدف تعليمي.|كنت أريد أن أسألك عن اختيار هدف تعليمي.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "My main goal is to become more confident in…|هدفي الأساسي أن أصبح أكثر ثقة في…|لتحديد هدف.",
-    "Looking back, I can see that…|عندما أراجع الأمر ألاحظ أن…|تعبير مرتبط بالموقف.",
-    "I tend to study better when…|أميل إلى الدراسة بشكل أفضل عندما…|لإضافة تفصيل أو توضيح.",
-    "goal|هدف|Set a clear goal for each week.",
-    "reflect|يتأمل / يراجع|Take time to reflect on your progress.",
-    "consistent|منتظم / ثابت|Consistent practice makes a difference.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"My main goal is to become more confident in…\".",
-    "Write a short message or paragraph about: اختيار هدف تعليمي. Give reasons and one practical example.",
-    "My main goal is to become more confident in…"
-  ],
-  [
-    17,
-    4,
-    "التعلم من الأخطاء",
-    "تراجع خطأً سابقًا وتشرح كيف ستتجنبه مستقبلًا.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Looking back, I can see that…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Looking back, I can see that…».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about التعلم من الأخطاء.|كنت أريد أن أسألك عن التعلم من الأخطاء.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Looking back, I can see that…|عندما أراجع الأمر ألاحظ أن…|للتعلم من الأخطاء.",
-    "I tend to study better when…|أميل إلى الدراسة بشكل أفضل عندما…|تعبير مرتبط بالموقف.",
-    "Could you walk me through this example?|هل يمكنك شرح هذا المثال خطوة بخطوة؟|لإضافة تفصيل أو توضيح.",
-    "reflect|يتأمل / يراجع|Take time to reflect on your progress.",
-    "consistent|منتظم / ثابت|Consistent practice makes a difference.",
-    "clarify|يوضح|Ask the teacher to clarify the instructions.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Looking back, I can see that…\".",
-    "Write a short message or paragraph about: التعلم من الأخطاء. Give reasons and one practical example.",
-    "Looking back, I can see that…"
-  ],
-  [
-    18,
-    4,
-    "تنظيم وقت الدراسة",
-    "توازن بين الدراسة والعمل والراحة.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I tend to study better when…\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I tend to study better when…».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about تنظيم وقت الدراسة.|كنت أريد أن أسألك عن تنظيم وقت الدراسة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I tend to study better when…|أميل إلى الدراسة بشكل أفضل عندما…|لوصف أسلوب التعلم.",
-    "Could you walk me through this example?|هل يمكنك شرح هذا المثال خطوة بخطوة؟|تعبير مرتبط بالموقف.",
-    "I have made steady progress in…|أحرزت تقدمًا ثابتًا في…|لإضافة تفصيل أو توضيح.",
-    "consistent|منتظم / ثابت|Consistent practice makes a difference.",
-    "clarify|يوضح|Ask the teacher to clarify the instructions.",
-    "milestone|مرحلة مهمة|Finishing the course was a major milestone.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I tend to study better when…\".",
-    "Write a short message or paragraph about: تنظيم وقت الدراسة. Give reasons and one practical example.",
-    "I tend to study better when…"
-  ],
-  [
-    19,
-    4,
-    "طلب المساعدة الأكاديمية",
-    "تشرح نقطة غير واضحة وتطلب مثالًا إضافيًا.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Could you walk me through this example?\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Could you walk me through this example?».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about طلب المساعدة الأكاديمية.|كنت أريد أن أسألك عن طلب المساعدة الأكاديمية.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Could you walk me through this example?|هل يمكنك شرح هذا المثال خطوة بخطوة؟|لطلب مساعدة.",
-    "I have made steady progress in…|أحرزت تقدمًا ثابتًا في…|تعبير مرتبط بالموقف.",
-    "My main goal is to become more confident in…|هدفي الأساسي أن أصبح أكثر ثقة في…|لإضافة تفصيل أو توضيح.",
-    "clarify|يوضح|Ask the teacher to clarify the instructions.",
-    "milestone|مرحلة مهمة|Finishing the course was a major milestone.",
-    "goal|هدف|Set a clear goal for each week.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Could you walk me through this example?\".",
-    "Write a short message or paragraph about: طلب المساعدة الأكاديمية. Give reasons and one practical example.",
-    "Could you walk me through this example?"
-  ],
-  [
-    20,
-    4,
-    "تقييم التقدم",
-    "تقارن مستواك الحالي بهدفك وتحدد الخطوة التالية.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I have made steady progress in…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I have made steady progress in…».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about تقييم التقدم.|كنت أريد أن أسألك عن تقييم التقدم.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I have made steady progress in…|أحرزت تقدمًا ثابتًا في…|لتقييم التقدم.",
-    "My main goal is to become more confident in…|هدفي الأساسي أن أصبح أكثر ثقة في…|تعبير مرتبط بالموقف.",
-    "Looking back, I can see that…|عندما أراجع الأمر ألاحظ أن…|لإضافة تفصيل أو توضيح.",
-    "milestone|مرحلة مهمة|Finishing the course was a major milestone.",
-    "goal|هدف|Set a clear goal for each week.",
-    "reflect|يتأمل / يراجع|Take time to reflect on your progress.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I have made steady progress in…\".",
-    "Write a short message or paragraph about: تقييم التقدم. Give reasons and one practical example.",
-    "I have made steady progress in…"
-  ],
-  [
-    21,
-    5,
-    "شرح تغير في العادات الصحية",
-    "توضح عادة جديدة وتأثيرها في يومك.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I have been trying to cut down on…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I have been trying to cut down on…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about شرح تغير في العادات الصحية.|كنت أريد أن أسألك عن شرح تغير في العادات الصحية.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I have been trying to cut down on…|أحاول تقليل…|لوصف تغيير عادة.",
-    "What usually helps me is…|ما يساعدني عادة هو…|تعبير مرتبط بالموقف.",
-    "It depends on what works for you.|يعتمد الأمر على ما يناسبك.|لإضافة تفصيل أو توضيح.",
-    "routine|روتين|A simple evening routine helps me relax.",
-    "stress|ضغط|A short walk can reduce stress.",
-    "balanced|متوازن|Try to maintain a balanced lifestyle.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I have been trying to cut down on…\".",
-    "Write a short message or paragraph about: شرح تغير في العادات الصحية. Give reasons and one practical example.",
-    "I have been trying to cut down on…"
-  ],
-  [
-    22,
-    5,
-    "التعامل مع ضغط الحياة",
-    "تشرح أسباب الضغط وتناقش طرقًا عملية للتخفيف منه.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"What usually helps me is…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «What usually helps me is…».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about التعامل مع ضغط الحياة.|كنت أريد أن أسألك عن التعامل مع ضغط الحياة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "What usually helps me is…|ما يساعدني عادة هو…|للتحدث عن التعامل مع الضغط.",
-    "It depends on what works for you.|يعتمد الأمر على ما يناسبك.|تعبير مرتبط بالموقف.",
-    "Could you explain the next steps?|هل يمكنك شرح الخطوات التالية؟|لإضافة تفصيل أو توضيح.",
-    "stress|ضغط|A short walk can reduce stress.",
-    "balanced|متوازن|Try to maintain a balanced lifestyle.",
-    "symptom|عَرَض|Write down when each symptom started.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"What usually helps me is…\".",
-    "Write a short message or paragraph about: التعامل مع ضغط الحياة. Give reasons and one practical example.",
-    "What usually helps me is…"
-  ],
-  [
-    23,
-    5,
-    "مناقشة خيارات نمط الحياة",
-    "تقارن بين عادات مختلفة وتوضح ما يناسبك.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"It depends on what works for you.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «It depends on what works for you.».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about مناقشة خيارات نمط الحياة.|كنت أريد أن أسألك عن مناقشة خيارات نمط الحياة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "It depends on what works for you.|يعتمد الأمر على ما يناسبك.|لمقارنة الخيارات.",
-    "Could you explain the next steps?|هل يمكنك شرح الخطوات التالية؟|تعبير مرتبط بالموقف.",
-    "You might find it helpful to…|قد تجد أنه من المفيد أن…|لإضافة تفصيل أو توضيح.",
-    "balanced|متوازن|Try to maintain a balanced lifestyle.",
-    "symptom|عَرَض|Write down when each symptom started.",
-    "supportive|داعم|A supportive friend can make things easier.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"It depends on what works for you.\".",
-    "Write a short message or paragraph about: مناقشة خيارات نمط الحياة. Give reasons and one practical example.",
-    "It depends on what works for you."
-  ],
-  [
-    24,
-    5,
-    "التواصل مع مختص صحي",
-    "تصف الأعراض وتسأل عن التعليمات والمتابعة.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Could you explain the next steps?\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Could you explain the next steps?».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about التواصل مع مختص صحي.|كنت أريد أن أسألك عن التواصل مع مختص صحي.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Could you explain the next steps?|هل يمكنك شرح الخطوات التالية؟|للتواصل مع مختص.",
-    "You might find it helpful to…|قد تجد أنه من المفيد أن…|تعبير مرتبط بالموقف.",
-    "I have been trying to cut down on…|أحاول تقليل…|لإضافة تفصيل أو توضيح.",
-    "symptom|عَرَض|Write down when each symptom started.",
-    "supportive|داعم|A supportive friend can make things easier.",
-    "routine|روتين|A simple evening routine helps me relax.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Could you explain the next steps?\".",
-    "Write a short message or paragraph about: التواصل مع مختص صحي. Give reasons and one practical example.",
-    "Could you explain the next steps?"
-  ],
-  [
-    25,
-    5,
-    "تشجيع صديق على التغيير",
-    "تدعم صديقًا وتقدم اقتراحات واقعية دون إصدار أحكام.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"You might find it helpful to…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «You might find it helpful to…».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about تشجيع صديق على التغيير.|كنت أريد أن أسألك عن تشجيع صديق على التغيير.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "You might find it helpful to…|قد تجد أنه من المفيد أن…|لتقديم اقتراح لطيف.",
-    "I have been trying to cut down on…|أحاول تقليل…|تعبير مرتبط بالموقف.",
-    "What usually helps me is…|ما يساعدني عادة هو…|لإضافة تفصيل أو توضيح.",
-    "supportive|داعم|A supportive friend can make things easier.",
-    "routine|روتين|A simple evening routine helps me relax.",
-    "stress|ضغط|A short walk can reduce stress.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"You might find it helpful to…\".",
-    "Write a short message or paragraph about: تشجيع صديق على التغيير. Give reasons and one practical example.",
-    "You might find it helpful to…"
-  ],
-  [
-    26,
-    6,
-    "تقديم شكوى لخدمة",
-    "تشرح المشكلة وتوضح ما تتوقعه من مقدم الخدمة.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I am not satisfied with the service because…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I am not satisfied with the service because…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about تقديم شكوى لخدمة.|كنت أريد أن أسألك عن تقديم شكوى لخدمة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I am not satisfied with the service because…|لست راضيًا عن الخدمة لأن…|لتقديم شكوى.",
-    "Could you break down the charges for me?|هل يمكنك توضيح تفاصيل الرسوم؟|تعبير مرتبط بالموقف.",
-    "Would you consider a slightly lower price?|هل يمكن أن تفكر في سعر أقل قليلًا؟|لإضافة تفصيل أو توضيح.",
-    "complaint|شكوى|I would like to make a complaint.",
-    "charge|رسوم / مبلغ|There is an extra charge for delivery.",
-    "negotiate|يتفاوض|They negotiated a better price.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I am not satisfied with the service because…\".",
-    "Write a short message or paragraph about: تقديم شكوى لخدمة. Give reasons and one practical example.",
-    "I am not satisfied with the service because…"
-  ],
-  [
-    27,
-    6,
-    "مناقشة فاتورة غير صحيحة",
-    "تطلب مراجعة الرسوم وتستفسر عن تفاصيلها.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Could you break down the charges for me?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Could you break down the charges for me?».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about مناقشة فاتورة غير صحيحة.|كنت أريد أن أسألك عن مناقشة فاتورة غير صحيحة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Could you break down the charges for me?|هل يمكنك توضيح تفاصيل الرسوم؟|للاستفسار عن فاتورة.",
-    "Would you consider a slightly lower price?|هل يمكن أن تفكر في سعر أقل قليلًا؟|تعبير مرتبط بالموقف.",
-    "The main difference seems to be…|يبدو أن الفرق الأساسي هو…|لإضافة تفصيل أو توضيح.",
-    "charge|رسوم / مبلغ|There is an extra charge for delivery.",
-    "negotiate|يتفاوض|They negotiated a better price.",
-    "warranty|ضمان|The laptop comes with a two-year warranty.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Could you break down the charges for me?\".",
-    "Write a short message or paragraph about: مناقشة فاتورة غير صحيحة. Give reasons and one practical example.",
-    "Could you break down the charges for me?"
-  ],
-  [
-    28,
-    6,
-    "التفاوض على سعر",
-    "توضح ميزانيتك وتقترح سعرًا مناسبًا.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"Would you consider a slightly lower price?\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «Would you consider a slightly lower price?».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about التفاوض على سعر.|كنت أريد أن أسألك عن التفاوض على سعر.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Would you consider a slightly lower price?|هل يمكن أن تفكر في سعر أقل قليلًا؟|للتفاوض.",
-    "The main difference seems to be…|يبدو أن الفرق الأساسي هو…|تعبير مرتبط بالموقف.",
-    "What are my options in this case?|ما الخيارات المتاحة لي في هذه الحالة؟|لإضافة تفصيل أو توضيح.",
-    "negotiate|يتفاوض|They negotiated a better price.",
-    "warranty|ضمان|The laptop comes with a two-year warranty.",
-    "replacement|بديل / استبدال|The shop offered a replacement.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Would you consider a slightly lower price?\".",
-    "Write a short message or paragraph about: التفاوض على سعر. Give reasons and one practical example.",
-    "Would you consider a slightly lower price?"
-  ],
-  [
-    29,
-    6,
-    "اتخاذ قرار شراء مدروس",
-    "تقارن الجودة والتكلفة والضمان قبل الاختيار.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"The main difference seems to be…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «The main difference seems to be…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about اتخاذ قرار شراء مدروس.|كنت أريد أن أسألك عن اتخاذ قرار شراء مدروس.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "The main difference seems to be…|يبدو أن الفرق الأساسي هو…|للمقارنة قبل الشراء.",
-    "What are my options in this case?|ما الخيارات المتاحة لي في هذه الحالة؟|تعبير مرتبط بالموقف.",
-    "I am not satisfied with the service because…|لست راضيًا عن الخدمة لأن…|لإضافة تفصيل أو توضيح.",
-    "warranty|ضمان|The laptop comes with a two-year warranty.",
-    "replacement|بديل / استبدال|The shop offered a replacement.",
-    "complaint|شكوى|I would like to make a complaint.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"The main difference seems to be…\".",
-    "Write a short message or paragraph about: اتخاذ قرار شراء مدروس. Give reasons and one practical example.",
-    "The main difference seems to be…"
-  ],
-  [
-    30,
-    6,
-    "إرجاع منتج أو استبداله",
-    "تشرح سبب الإرجاع وتستفسر عن الخيارات المتاحة.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"What are my options in this case?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «What are my options in this case?».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about إرجاع منتج أو استبداله.|كنت أريد أن أسألك عن إرجاع منتج أو استبداله.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "What are my options in this case?|ما الخيارات المتاحة لي في هذه الحالة؟|للسؤال عن الإرجاع.",
-    "I am not satisfied with the service because…|لست راضيًا عن الخدمة لأن…|تعبير مرتبط بالموقف.",
-    "Could you break down the charges for me?|هل يمكنك توضيح تفاصيل الرسوم؟|لإضافة تفصيل أو توضيح.",
-    "replacement|بديل / استبدال|The shop offered a replacement.",
-    "complaint|شكوى|I would like to make a complaint.",
-    "charge|رسوم / مبلغ|There is an extra charge for delivery.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"What are my options in this case?\".",
-    "Write a short message or paragraph about: إرجاع منتج أو استبداله. Give reasons and one practical example.",
-    "What are my options in this case?"
-  ],
-  [
-    31,
-    7,
-    "التحقق من خبر متداول",
-    "تتأكد من مصدر الخبر قبل مشاركته.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I checked the original source before sharing it.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I checked the original source before sharing it.».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about التحقق من خبر متداول.|كنت أريد أن أسألك عن التحقق من خبر متداول.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I checked the original source before sharing it.|تحققت من المصدر الأصلي قبل مشاركته.|للتحقق من الأخبار.",
-    "I prefer not to share that information publicly.|أفضل عدم مشاركة تلك المعلومات علنًا.|تعبير مرتبط بالموقف.",
-    "I have already tried restarting the device.|لقد جربت بالفعل إعادة تشغيل الجهاز.|لإضافة تفصيل أو توضيح.",
-    "source|مصدر|Always check the source of a claim.",
-    "privacy|خصوصية|Review your privacy settings regularly.",
-    "glitch|خلل تقني|A small glitch caused the app to close.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I checked the original source before sharing it.\".",
-    "Write a short message or paragraph about: التحقق من خبر متداول. Give reasons and one practical example.",
-    "I checked the original source before sharing it."
-  ],
-  [
-    32,
-    7,
-    "مناقشة الخصوصية الرقمية",
-    "تشرح إعدادات الخصوصية وما تفضّل مشاركته.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I prefer not to share that information publicly.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I prefer not to share that information publicly.».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about مناقشة الخصوصية الرقمية.|كنت أريد أن أسألك عن مناقشة الخصوصية الرقمية.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I prefer not to share that information publicly.|أفضل عدم مشاركة تلك المعلومات علنًا.|للحديث عن الخصوصية.",
-    "I have already tried restarting the device.|لقد جربت بالفعل إعادة تشغيل الجهاز.|تعبير مرتبط بالموقف.",
-    "Overall, I would say the app is worth trying.|بوجه عام أرى أن التطبيق يستحق التجربة.|لإضافة تفصيل أو توضيح.",
-    "privacy|خصوصية|Review your privacy settings regularly.",
-    "glitch|خلل تقني|A small glitch caused the app to close.",
-    "reliable|موثوق|Use reliable websites for research.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I prefer not to share that information publicly.\".",
-    "Write a short message or paragraph about: مناقشة الخصوصية الرقمية. Give reasons and one practical example.",
-    "I prefer not to share that information publicly."
-  ],
-  [
-    33,
-    7,
-    "حل مشكلة تقنية",
-    "تصف العطل والخطوات التي جربتها بالفعل.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I have already tried restarting the device.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I have already tried restarting the device.».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about حل مشكلة تقنية.|كنت أريد أن أسألك عن حل مشكلة تقنية.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I have already tried restarting the device.|لقد جربت بالفعل إعادة تشغيل الجهاز.|لوصف خطوات إصلاح.",
-    "Overall, I would say the app is worth trying.|بوجه عام أرى أن التطبيق يستحق التجربة.|تعبير مرتبط بالموقف.",
-    "I see your point, although I look at it differently.|أفهم وجهة نظرك، رغم أنني أرى الأمر بشكل مختلف.|لإضافة تفصيل أو توضيح.",
-    "glitch|خلل تقني|A small glitch caused the app to close.",
-    "reliable|موثوق|Use reliable websites for research.",
-    "comment section|قسم التعليقات|The comment section became very active.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I have already tried restarting the device.\".",
-    "Write a short message or paragraph about: حل مشكلة تقنية. Give reasons and one practical example.",
-    "I have already tried restarting the device."
-  ],
-  [
-    34,
-    7,
-    "مراجعة تطبيق أو خدمة",
-    "توازن بين المزايا والعيوب وتقدم توصية.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Overall, I would say the app is worth trying.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Overall, I would say the app is worth trying.».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about مراجعة تطبيق أو خدمة.|كنت أريد أن أسألك عن مراجعة تطبيق أو خدمة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Overall, I would say the app is worth trying.|بوجه عام أرى أن التطبيق يستحق التجربة.|لتقييم خدمة.",
-    "I see your point, although I look at it differently.|أفهم وجهة نظرك، رغم أنني أرى الأمر بشكل مختلف.|تعبير مرتبط بالموقف.",
-    "I checked the original source before sharing it.|تحققت من المصدر الأصلي قبل مشاركته.|لإضافة تفصيل أو توضيح.",
-    "reliable|موثوق|Use reliable websites for research.",
-    "comment section|قسم التعليقات|The comment section became very active.",
-    "source|مصدر|Always check the source of a claim.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Overall, I would say the app is worth trying.\".",
-    "Write a short message or paragraph about: مراجعة تطبيق أو خدمة. Give reasons and one practical example.",
-    "Overall, I would say the app is worth trying."
-  ],
-  [
-    35,
-    7,
-    "التعامل مع اختلاف الآراء عبر الإنترنت",
-    "ترد باحترام وتوضح سبب اختلافك.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I see your point, although I look at it differently.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I see your point, although I look at it differently.».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about التعامل مع اختلاف الآراء عبر الإنترنت.|كنت أريد أن أسألك عن التعامل مع اختلاف الآراء عبر الإنترنت.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I see your point, although I look at it differently.|أفهم وجهة نظرك، رغم أنني أرى الأمر بشكل مختلف.|لاختلاف الرأي.",
-    "I checked the original source before sharing it.|تحققت من المصدر الأصلي قبل مشاركته.|تعبير مرتبط بالموقف.",
-    "I prefer not to share that information publicly.|أفضل عدم مشاركة تلك المعلومات علنًا.|لإضافة تفصيل أو توضيح.",
-    "comment section|قسم التعليقات|The comment section became very active.",
-    "source|مصدر|Always check the source of a claim.",
-    "privacy|خصوصية|Review your privacy settings regularly.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I see your point, although I look at it differently.\".",
-    "Write a short message or paragraph about: التعامل مع اختلاف الآراء عبر الإنترنت. Give reasons and one practical example.",
-    "I see your point, although I look at it differently."
-  ],
-  [
-    36,
-    8,
-    "تنظيم مناسبة مشتركة",
-    "تنسق المهام والميزانية مع مجموعة من الأصدقاء.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Shall we divide the tasks between us?\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Shall we divide the tasks between us?».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about تنظيم مناسبة مشتركة.|كنت أريد أن أسألك عن تنظيم مناسبة مشتركة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Shall we divide the tasks between us?|هل نقسم المهام بيننا؟|لتنظيم مناسبة.",
-    "I should have handled that differently.|كان ينبغي أن أتعامل مع ذلك بشكل مختلف.|تعبير مرتبط بالموقف.",
-    "I really appreciate the time you gave me.|أقدر حقًا الوقت الذي خصصته لي.|لإضافة تفصيل أو توضيح.",
-    "coordinate|ينسق|We need to coordinate our plans.",
-    "apologise|يعتذر|He apologised for arriving late.",
-    "appreciate|يقدّر|I appreciate your support.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Shall we divide the tasks between us?\".",
-    "Write a short message or paragraph about: تنظيم مناسبة مشتركة. Give reasons and one practical example.",
-    "Shall we divide the tasks between us?"
-  ],
-  [
-    37,
-    8,
-    "الاعتذار عن موقف محرج",
-    "تتحمل مسؤولية تصرفك وتشرح نيتك دون تبرير زائد.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I should have handled that differently.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I should have handled that differently.».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about الاعتذار عن موقف محرج.|كنت أريد أن أسألك عن الاعتذار عن موقف محرج.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I should have handled that differently.|كان ينبغي أن أتعامل مع ذلك بشكل مختلف.|للاعتذار.",
-    "I really appreciate the time you gave me.|أقدر حقًا الوقت الذي خصصته لي.|تعبير مرتبط بالموقف.",
-    "I would be happy to help with…|يسعدني أن أساعد في…|لإضافة تفصيل أو توضيح.",
-    "apologise|يعتذر|He apologised for arriving late.",
-    "appreciate|يقدّر|I appreciate your support.",
-    "volunteer|يتطوع|She volunteers at a local library.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I should have handled that differently.\".",
-    "Write a short message or paragraph about: الاعتذار عن موقف محرج. Give reasons and one practical example.",
-    "I should have handled that differently."
-  ],
-  [
-    38,
-    8,
-    "التعبير عن الامتنان",
-    "توضح أثر مساعدة شخص في حياتك.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I really appreciate the time you gave me.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I really appreciate the time you gave me.».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about التعبير عن الامتنان.|كنت أريد أن أسألك عن التعبير عن الامتنان.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I really appreciate the time you gave me.|أقدر حقًا الوقت الذي خصصته لي.|للتعبير عن الامتنان.",
-    "I would be happy to help with…|يسعدني أن أساعد في…|تعبير مرتبط بالموقف.",
-    "I would rather be clear about my limits.|أفضل أن أكون واضحًا بشأن حدودي.|لإضافة تفصيل أو توضيح.",
-    "appreciate|يقدّر|I appreciate your support.",
-    "volunteer|يتطوع|She volunteers at a local library.",
-    "personal boundary|حد شخصي|It is healthy to set a personal boundary.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I really appreciate the time you gave me.\".",
-    "Write a short message or paragraph about: التعبير عن الامتنان. Give reasons and one practical example.",
-    "I really appreciate the time you gave me."
-  ],
-  [
-    39,
-    8,
-    "التطوع في المجتمع",
-    "تشرح دورك في مبادرة محلية وما حققته.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I would be happy to help with…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I would be happy to help with…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about التطوع في المجتمع.|كنت أريد أن أسألك عن التطوع في المجتمع.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I would be happy to help with…|يسعدني أن أساعد في…|للتطوع.",
-    "I would rather be clear about my limits.|أفضل أن أكون واضحًا بشأن حدودي.|تعبير مرتبط بالموقف.",
-    "Shall we divide the tasks between us?|هل نقسم المهام بيننا؟|لإضافة تفصيل أو توضيح.",
-    "volunteer|يتطوع|She volunteers at a local library.",
-    "personal boundary|حد شخصي|It is healthy to set a personal boundary.",
-    "coordinate|ينسق|We need to coordinate our plans.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I would be happy to help with…\".",
-    "Write a short message or paragraph about: التطوع في المجتمع. Give reasons and one practical example.",
-    "I would be happy to help with…"
-  ],
-  [
-    40,
-    8,
-    "مناقشة حدود شخصية",
-    "توضح ما يريحك بطريقة محترمة وواضحة.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I would rather be clear about my limits.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I would rather be clear about my limits.».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about مناقشة حدود شخصية.|كنت أريد أن أسألك عن مناقشة حدود شخصية.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I would rather be clear about my limits.|أفضل أن أكون واضحًا بشأن حدودي.|لتوضيح الحدود الشخصية.",
-    "Shall we divide the tasks between us?|هل نقسم المهام بيننا؟|تعبير مرتبط بالموقف.",
-    "I should have handled that differently.|كان ينبغي أن أتعامل مع ذلك بشكل مختلف.|لإضافة تفصيل أو توضيح.",
-    "personal boundary|حد شخصي|It is healthy to set a personal boundary.",
-    "coordinate|ينسق|We need to coordinate our plans.",
-    "apologise|يعتذر|He apologised for arriving late.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I would rather be clear about my limits.\".",
-    "Write a short message or paragraph about: مناقشة حدود شخصية. Give reasons and one practical example.",
-    "I would rather be clear about my limits."
-  ],
-  [
-    41,
-    9,
-    "مناقشة تقليل النفايات",
-    "تقترح خطوات بسيطة لتقليل المخلفات في الحي.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"A practical first step would be to…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «A practical first step would be to…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about مناقشة تقليل النفايات.|كنت أريد أن أسألك عن مناقشة تقليل النفايات.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "A practical first step would be to…|خطوة أولى عملية قد تكون…|لاقتراح تقليل النفايات.",
-    "One possible solution is to improve…|أحد الحلول الممكنة هو تحسين…|تعبير مرتبط بالموقف.",
-    "This could make a noticeable difference.|قد يُحدث هذا فرقًا ملحوظًا.|لإضافة تفصيل أو توضيح.",
-    "waste|مخلفات / هدر|The campaign aims to reduce plastic waste.",
-    "public transport|مواصلات عامة|Public transport can reduce traffic.",
-    "efficient|فعّال|LED lights are more energy-efficient.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"A practical first step would be to…\".",
-    "Write a short message or paragraph about: مناقشة تقليل النفايات. Give reasons and one practical example.",
-    "A practical first step would be to…"
-  ],
-  [
-    42,
-    9,
-    "اقتراح تحسين للمواصلات",
-    "تصف مشكلة يومية وتقترح تعديلًا قابلًا للتطبيق.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"One possible solution is to improve…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «One possible solution is to improve…».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about اقتراح تحسين للمواصلات.|كنت أريد أن أسألك عن اقتراح تحسين للمواصلات.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "One possible solution is to improve…|أحد الحلول الممكنة هو تحسين…|لاقتراح تطوير.",
-    "This could make a noticeable difference.|قد يُحدث هذا فرقًا ملحوظًا.|تعبير مرتبط بالموقف.",
-    "The project would benefit the whole neighbourhood.|سيعود المشروع بالنفع على الحي كله.|لإضافة تفصيل أو توضيح.",
-    "public transport|مواصلات عامة|Public transport can reduce traffic.",
-    "efficient|فعّال|LED lights are more energy-efficient.",
-    "initiative|مبادرة|The initiative brought neighbours together.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"One possible solution is to improve…\".",
-    "Write a short message or paragraph about: اقتراح تحسين للمواصلات. Give reasons and one practical example.",
-    "One possible solution is to improve…"
-  ],
-  [
-    43,
-    9,
-    "التحدث عن استهلاك الطاقة",
-    "تشرح كيف يمكن للأسرة توفير الطاقة.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"This could make a noticeable difference.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «This could make a noticeable difference.».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about التحدث عن استهلاك الطاقة.|كنت أريد أن أسألك عن التحدث عن استهلاك الطاقة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "This could make a noticeable difference.|قد يُحدث هذا فرقًا ملحوظًا.|للتحدث عن الطاقة.",
-    "The project would benefit the whole neighbourhood.|سيعود المشروع بالنفع على الحي كله.|تعبير مرتبط بالموقف.",
-    "Compared with the other option, this is…|مقارنة بالخيار الآخر، هذا…|لإضافة تفصيل أو توضيح.",
-    "efficient|فعّال|LED lights are more energy-efficient.",
-    "initiative|مبادرة|The initiative brought neighbours together.",
-    "drawback|عيب / جانب سلبي|One drawback is the initial cost.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"This could make a noticeable difference.\".",
-    "Write a short message or paragraph about: التحدث عن استهلاك الطاقة. Give reasons and one practical example.",
-    "This could make a noticeable difference."
-  ],
-  [
-    44,
-    9,
-    "المشاركة في مبادرة محلية",
-    "تدعو الآخرين للمشاركة وتشرح الفائدة المشتركة.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"The project would benefit the whole neighbourhood.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «The project would benefit the whole neighbourhood.».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about المشاركة في مبادرة محلية.|كنت أريد أن أسألك عن المشاركة في مبادرة محلية.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "The project would benefit the whole neighbourhood.|سيعود المشروع بالنفع على الحي كله.|لشرح فائدة المبادرة.",
-    "Compared with the other option, this is…|مقارنة بالخيار الآخر، هذا…|تعبير مرتبط بالموقف.",
-    "A practical first step would be to…|خطوة أولى عملية قد تكون…|لإضافة تفصيل أو توضيح.",
-    "initiative|مبادرة|The initiative brought neighbours together.",
-    "drawback|عيب / جانب سلبي|One drawback is the initial cost.",
-    "waste|مخلفات / هدر|The campaign aims to reduce plastic waste.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"The project would benefit the whole neighbourhood.\".",
-    "Write a short message or paragraph about: المشاركة في مبادرة محلية. Give reasons and one practical example.",
-    "The project would benefit the whole neighbourhood."
-  ],
-  [
-    45,
-    9,
-    "مقارنة حلول لمشكلة عامة",
-    "تقارن بين بدائل وتحدد نقاط القوة والضعف.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Compared with the other option, this is…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Compared with the other option, this is…».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about مقارنة حلول لمشكلة عامة.|كنت أريد أن أسألك عن مقارنة حلول لمشكلة عامة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "Compared with the other option, this is…|مقارنة بالخيار الآخر، هذا…|لمقارنة الحلول.",
-    "A practical first step would be to…|خطوة أولى عملية قد تكون…|تعبير مرتبط بالموقف.",
-    "One possible solution is to improve…|أحد الحلول الممكنة هو تحسين…|لإضافة تفصيل أو توضيح.",
-    "drawback|عيب / جانب سلبي|One drawback is the initial cost.",
-    "waste|مخلفات / هدر|The campaign aims to reduce plastic waste.",
-    "public transport|مواصلات عامة|Public transport can reduce traffic.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"Compared with the other option, this is…\".",
-    "Write a short message or paragraph about: مقارنة حلول لمشكلة عامة. Give reasons and one practical example.",
-    "Compared with the other option, this is…"
-  ],
-  [
-    46,
-    10,
-    "رواية موقف غير متوقع",
-    "تحكي ما حدث بالترتيب وتوضح كيف تصرفت.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"To give you some background, …\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «To give you some background, …».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about رواية موقف غير متوقع.|كنت أريد أن أسألك عن رواية موقف غير متوقع.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "To give you some background, …|لأعطيك بعض الخلفية…|لبداية قصة.",
-    "After weighing up the options, …|بعد موازنة الخيارات…|تعبير مرتبط بالموقف.",
-    "I was disappointed at first, but…|شعرت بخيبة أمل في البداية، لكن…|لإضافة تفصيل أو توضيح.",
-    "unexpected|غير متوقع|An unexpected delay changed our plans.",
-    "weigh up|يوازن بين|Weigh up the advantages before deciding.",
-    "disappointed|يشعر بخيبة أمل|She was disappointed with the result.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"To give you some background, …\".",
-    "Write a short message or paragraph about: رواية موقف غير متوقع. Give reasons and one practical example.",
-    "To give you some background, …"
-  ],
-  [
-    47,
-    10,
-    "وصف قرار صعب",
-    "تشرح الخيارات التي درستها وسبب اختيارك.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"After weighing up the options, …\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «After weighing up the options, …».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about وصف قرار صعب.|كنت أريد أن أسألك عن وصف قرار صعب.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "After weighing up the options, …|بعد موازنة الخيارات…|لشرح قرار.",
-    "I was disappointed at first, but…|شعرت بخيبة أمل في البداية، لكن…|تعبير مرتبط بالموقف.",
-    "What made the difference was…|ما أحدث الفرق هو…|لإضافة تفصيل أو توضيح.",
-    "weigh up|يوازن بين|Weigh up the advantages before deciding.",
-    "disappointed|يشعر بخيبة أمل|She was disappointed with the result.",
-    "achievement|إنجاز|Completing the challenge was a real achievement.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"After weighing up the options, …\".",
-    "Write a short message or paragraph about: وصف قرار صعب. Give reasons and one practical example.",
-    "After weighing up the options, …"
-  ],
-  [
-    48,
-    10,
-    "التعبير عن خيبة أمل",
-    "تصف ما كنت تتوقعه وكيف تعاملت مع النتيجة.",
-    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
-    "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I was disappointed at first, but…\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I was disappointed at first, but…».",
-    "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
-    "Maya: I wanted to ask you about التعبير عن خيبة أمل.|كنت أريد أن أسألك عن التعبير عن خيبة أمل.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "I was disappointed at first, but…|شعرت بخيبة أمل في البداية، لكن…|لوصف المشاعر.",
-    "What made the difference was…|ما أحدث الفرق هو…|تعبير مرتبط بالموقف.",
-    "The experience taught me that…|علمتني التجربة أن…|لإضافة تفصيل أو توضيح.",
-    "disappointed|يشعر بخيبة أمل|She was disappointed with the result.",
-    "achievement|إنجاز|Completing the challenge was a real achievement.",
-    "lesson|درس / عِبرة|The experience taught me an important lesson.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"I was disappointed at first, but…\".",
-    "Write a short message or paragraph about: التعبير عن خيبة أمل. Give reasons and one practical example.",
-    "I was disappointed at first, but…"
-  ],
-  [
-    49,
-    10,
-    "مشاركة إنجاز شخصي",
-    "تشرح التحدي الذي واجهته وما ساعدك على النجاح.",
-    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
-    "I took a moment to explain the situation and listen to the other person. I also used the phrase \"What made the difference was…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «What made the difference was…».",
-    "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
-    "Maya: I wanted to ask you about مشاركة إنجاز شخصي.|كنت أريد أن أسألك عن مشاركة إنجاز شخصي.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "What made the difference was…|ما أحدث الفرق هو…|لشرح النجاح.",
-    "The experience taught me that…|علمتني التجربة أن…|تعبير مرتبط بالموقف.",
-    "To give you some background, …|لأعطيك بعض الخلفية…|لإضافة تفصيل أو توضيح.",
-    "achievement|إنجاز|Completing the challenge was a real achievement.",
-    "lesson|درس / عِبرة|The experience taught me an important lesson.",
-    "unexpected|غير متوقع|An unexpected delay changed our plans.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"What made the difference was…\".",
-    "Write a short message or paragraph about: مشاركة إنجاز شخصي. Give reasons and one practical example.",
-    "What made the difference was…"
-  ],
-  [
-    50,
-    10,
-    "استخلاص درس من تجربة",
-    "تلخص ما تعلمته وكيف ستستفيد منه لاحقًا.",
-    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
-    "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"The experience taught me that…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «The experience taught me that…».",
-    "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
-    "Maya: I wanted to ask you about استخلاص درس من تجربة.|كنت أريد أن أسألك عن استخلاص درس من تجربة.",
-    "Omar: Of course. The most important thing is to explain the situation clearly and consider the available options.|بالطبع. أهم شيء هو شرح الموقف بوضوح ودراسة الخيارات المتاحة.",
-    "Lina: That makes sense. I will keep that in mind next time.|هذا منطقي. سأضع ذلك في اعتباري في المرة القادمة.",
-    "The experience taught me that…|علمتني التجربة أن…|لاستخلاص درس.",
-    "To give you some background, …|لأعطيك بعض الخلفية…|تعبير مرتبط بالموقف.",
-    "After weighing up the options, …|بعد موازنة الخيارات…|لإضافة تفصيل أو توضيح.",
-    "lesson|درس / عِبرة|The experience taught me an important lesson.",
-    "unexpected|غير متوقع|An unexpected delay changed our plans.",
-    "weigh up|يوازن بين|Weigh up the advantages before deciding.",
-    "What is the best approach in this situation?",
-    "Explain the situation clearly and consider the options.",
-    "Ignore the other person's point of view.",
-    "Make a quick decision without checking details.",
-    0,
-    "Describe a similar situation and explain what you would say using \"The experience taught me that…\".",
-    "Write a short message or paragraph about: استخلاص درس من تجربة. Give reasons and one practical example.",
-    "The experience taught me that…"
-  ]
+window.REAL_LIFE_LESSONS=[
+  {
+    "id": 1,
+    "topicId": 1,
+    "title": "التعارف في فعالية مهنية",
+    "scene": "تلتقي بمصممة تعمل في شركة ناشئة خلال استراحة مؤتمر، وتريد بدء حديث طبيعي.",
+    "story": [
+      {
+        "en": "I arrived at the conference early, so I joined a small group near the coffee table.",
+        "ar": "وصلت إلى المؤتمر مبكرًا، فانضممت إلى مجموعة صغيرة قرب طاولة القهوة."
+      },
+      {
+        "en": "I introduced myself and asked what kind of projects they were working on.",
+        "ar": "قدمت نفسي وسألتهم عن نوع المشروعات التي يعملون عليها."
+      },
+      {
+        "en": "We discovered a shared interest in accessible design and exchanged contact details.",
+        "ar": "اكتشفنا اهتمامًا مشتركًا بالتصميم الميسّر وتبادلنا بيانات التواصل."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Maya",
+        "en": "Is this your first time at this conference?",
+        "ar": "مايا: هل هذه أول مرة تحضرين فيها هذا المؤتمر؟"
+      },
+      {
+        "who": "Nadia",
+        "en": "Yes, I work in digital design. What brings you here?",
+        "ar": "نادية: نعم، أعمل في التصميم الرقمي. ما الذي جاء بك إلى هنا؟"
+      },
+      {
+        "who": "Maya",
+        "en": "I’m hoping to meet people who care about inclusive design.",
+        "ar": "مايا: آمل أن ألتقي بأشخاص يهتمون بالتصميم الشامل."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "It’s a pleasure to meet you.",
+        "ar": "يسعدني لقاؤك.",
+        "use": "لبداية تعارف مهني مهذب."
+      },
+      {
+        "en": "What line of work are you in?",
+        "ar": "ما مجال عملك؟",
+        "use": "للسؤال عن المهنة بطريقة طبيعية."
+      },
+      {
+        "en": "We seem to have a lot in common.",
+        "ar": "يبدو أن بيننا اهتمامات مشتركة كثيرة.",
+        "use": "للإشارة إلى اهتمام مشترك."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "conference",
+        "ar": "مؤتمر",
+        "example": "The conference brings together designers from different countries."
+      },
+      {
+        "en": "colleague",
+        "ar": "زميل",
+        "example": "A colleague introduced me to the event organiser."
+      },
+      {
+        "en": "in common",
+        "ar": "مشترك",
+        "example": "We have several interests in common."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What helped Maya start a natural conversation?",
+        "options": [
+          "She asked about Nadia’s work and interests.",
+          "She immediately asked for a job.",
+          "She complained about the conference."
+        ],
+        "answer": 0
+      }
+    ],
+    "speak": "Introduce yourself at a professional event and ask two follow-up questions.",
+    "write": "Write a short introduction for a networking event. Include your role, one interest, and why you came.",
+    "repeat": "It’s a pleasure to meet you."
+  },
+  {
+    "id": 2,
+    "topicId": 1,
+    "title": "الانضمام إلى محادثة جماعية",
+    "scene": "تجد زملاء يتحدثون عن كتاب قرأوه، وتريد المشاركة دون مقاطعتهم.",
+    "story": [
+      {
+        "en": "I listened for a moment to understand what the group was discussing.",
+        "ar": "استمعت لحظة حتى أفهم الموضوع الذي تناقشه المجموعة."
+      },
+      {
+        "en": "When there was a pause, I mentioned a similar book I had read last month.",
+        "ar": "عندما توقف الحديث قليلًا، ذكرت كتابًا مشابهًا قرأته الشهر الماضي."
+      },
+      {
+        "en": "The group welcomed my comment, and the conversation continued naturally.",
+        "ar": "رحبت المجموعة بتعليقي واستمر الحديث بصورة طبيعية."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Omar",
+        "en": "We were just talking about the ending. Have you read the book?",
+        "ar": "عمر: كنا نتحدث للتو عن النهاية. هل قرأت الكتاب؟"
+      },
+      {
+        "who": "Lina",
+        "en": "I have. I found the ending surprising, although I liked the characters.",
+        "ar": "لينا: نعم. وجدت النهاية مفاجئة، رغم أنني أحببت الشخصيات."
+      },
+      {
+        "who": "Omar",
+        "en": "What did you think of the main character’s decision?",
+        "ar": "عمر: ما رأيك في قرار الشخصية الرئيسية؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "Could I add something here?",
+        "ar": "هل يمكنني إضافة شيء هنا؟",
+        "use": "للمشاركة بعد انتظار فرصة مناسبة."
+      },
+      {
+        "en": "I see what you mean, although…",
+        "ar": "أفهم ما تقصده، رغم أن…",
+        "use": "لإبداء اختلاف مهذب."
+      },
+      {
+        "en": "That reminds me of…",
+        "ar": "هذا يذكرني بـ…",
+        "use": "لربط الحديث بتجربة أو فكرة أخرى."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "join in",
+        "ar": "يشارك في الحديث",
+        "example": "Everyone was invited to join in."
+      },
+      {
+        "en": "interruption",
+        "ar": "مقاطعة",
+        "example": "Try not to interrupt someone who is speaking."
+      },
+      {
+        "en": "point of view",
+        "ar": "وجهة نظر",
+        "example": "Her point of view changed my opinion."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Why did Lina wait before speaking?",
+        "options": [
+          "She wanted to understand the discussion and avoid interrupting.",
+          "She did not know anyone in the group.",
+          "She wanted the conversation to end."
+        ],
+        "answer": 0
+      }
+    ],
+    "speak": "Describe a polite way to join a group conversation.",
+    "write": "Write a short response agreeing or disagreeing with someone’s opinion about a book or film.",
+    "repeat": "Could I add something here?"
+  },
+  {
+    "id": 3,
+    "topicId": 1,
+    "title": "توضيح وجهة نظرك",
+    "scene": "تشارك في نقاش حول العمل عن بُعد، وتريد دعم رأيك بأسباب وأمثلة.",
+    "story": [
+      {
+        "en": "During our team discussion, people had different opinions about remote work.",
+        "ar": "خلال نقاش الفريق، كانت للناس آراء مختلفة بشأن العمل عن بُعد."
+      },
+      {
+        "en": "I explained that flexibility saves commuting time, but regular meetings are still important.",
+        "ar": "أوضحت أن المرونة توفر وقت التنقل، لكن الاجتماعات المنتظمة تظل مهمة."
+      },
+      {
+        "en": "A real example from our last project helped the team understand my point.",
+        "ar": "ساعد مثال واقعي من مشروعنا الأخير الفريق على فهم وجهة نظري."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Sara",
+        "en": "Do you think working from home makes teams less productive?",
+        "ar": "سارة: هل تعتقد أن العمل من المنزل يجعل الفرق أقل إنتاجية؟"
+      },
+      {
+        "who": "Hassan",
+        "en": "Not necessarily. It depends on communication and clear responsibilities.",
+        "ar": "حسن: ليس بالضرورة. فهذا يعتمد على التواصل ووضوح المسؤوليات."
+      },
+      {
+        "who": "Sara",
+        "en": "That’s a fair point. Could you give an example?",
+        "ar": "سارة: هذه وجهة نظر منطقية. هل يمكنك ذكر مثال؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "The main reason is that…",
+        "ar": "السبب الرئيسي هو أن…",
+        "use": "لتقديم سبب واضح."
+      },
+      {
+        "en": "For instance, …",
+        "ar": "على سبيل المثال…",
+        "use": "لدعم الرأي بمثال."
+      },
+      {
+        "en": "I partly agree, but…",
+        "ar": "أتفق جزئيًا، لكن…",
+        "use": "للتعبير عن اتفاق غير كامل."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "evidence",
+        "ar": "دليل",
+        "example": "The report provides evidence for the proposal."
+      },
+      {
+        "en": "flexibility",
+        "ar": "مرونة",
+        "example": "Flexible hours help parents manage their time."
+      },
+      {
+        "en": "productive",
+        "ar": "منتج",
+        "example": "The team was more productive after changing its schedule."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How did Hassan support his opinion?",
+        "options": [
+          "He explained a reason and referred to a real example.",
+          "He repeated the same opinion loudly.",
+          "He changed the subject."
+        ],
+        "answer": 0
+      }
+    ],
+    "speak": "Give your opinion about remote work and support it with two reasons.",
+    "write": "Write one paragraph about a change that could improve teamwork. Give an example.",
+    "repeat": "The main reason is that…"
+  },
+  {
+    "id": 4,
+    "topicId": 1,
+    "title": "التعامل مع سوء الفهم",
+    "scene": "يفهم صديق تعليقك على أنه نقد شخصي، فتحتاج إلى توضيح قصدك.",
+    "story": [
+      {
+        "en": "My friend looked upset after I commented on his presentation.",
+        "ar": "بدا صديقي منزعجًا بعد أن علّقت على عرضه التقديمي."
+      },
+      {
+        "en": "I realised that my words had sounded harsher than I intended, so I apologised and explained.",
+        "ar": "أدركت أن كلماتي بدت أقسى مما قصدت، فاعتذرت ووضحت ما أعنيه."
+      },
+      {
+        "en": "After we talked calmly, he understood that I was trying to help.",
+        "ar": "بعد أن تحدثنا بهدوء، فهم أنني كنت أحاول المساعدة."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Adam",
+        "en": "Your comment yesterday made me feel that you didn’t like my work.",
+        "ar": "آدم: جعلني تعليقك أمس أشعر بأنك لم تعجب بعملي."
+      },
+      {
+        "who": "Rami",
+        "en": "I’m sorry it came across that way. I meant the final slide could be clearer.",
+        "ar": "رامي: آسف لأن كلامي وصل إليك بهذا الشكل. كنت أقصد أن الشريحة الأخيرة يمكن أن تكون أوضح."
+      },
+      {
+        "who": "Adam",
+        "en": "Thanks for explaining. I can see what you meant now.",
+        "ar": "آدم: شكرًا على التوضيح. أفهم الآن ما كنت تقصده."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "That wasn’t what I meant.",
+        "ar": "لم يكن هذا ما قصدته.",
+        "use": "لتصحيح معنى فُهم بطريقة خاطئة."
+      },
+      {
+        "en": "I can see how it sounded.",
+        "ar": "أفهم كيف بدا الكلام.",
+        "use": "لإظهار تفهم أثر الكلمات."
+      },
+      {
+        "en": "Let me explain what I meant by…",
+        "ar": "دعني أوضح ما قصدته بـ…",
+        "use": "لتحديد العبارة التي سببت الالتباس."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "come across",
+        "ar": "يبدو أو يصل إلى الآخرين",
+        "example": "His message came across as rude."
+      },
+      {
+        "en": "intention",
+        "ar": "نية",
+        "example": "My intention was to offer support."
+      },
+      {
+        "en": "clarify",
+        "ar": "يوضح",
+        "example": "Could you clarify the last point?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What helped resolve the misunderstanding?",
+        "options": [
+          "Rami apologised and explained his intention calmly.",
+          "Rami insisted that Adam was wrong.",
+          "They stopped speaking to each other."
+        ],
+        "answer": 0
+      }
+    ],
+    "speak": "Role-play a misunderstanding and explain how you would clear it up.",
+    "write": "Write a short apology that explains your intention without blaming the other person.",
+    "repeat": "That wasn’t what I meant."
+  },
+  {
+    "id": 5,
+    "topicId": 1,
+    "title": "إنهاء الحديث بلباقة",
+    "scene": "تستمتع بمحادثة في مناسبة، لكن عليك المغادرة للحاق بموعد آخر.",
+    "story": [
+      {
+        "en": "I had enjoyed talking to a guest at the exhibition, but I needed to leave.",
+        "ar": "استمتعت بالحديث مع أحد ضيوف المعرض، لكن كان عليّ المغادرة."
+      },
+      {
+        "en": "I waited for a natural pause and mentioned that I had another appointment.",
+        "ar": "انتظرت توقفًا طبيعيًا في الحديث وذكرت أن لدي موعدًا آخر."
+      },
+      {
+        "en": "We thanked each other for the conversation and agreed to stay in touch.",
+        "ar": "شكر كل منا الآخر على الحديث واتفقنا على البقاء على تواصل."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Nour",
+        "en": "I’d love to hear more about your project sometime.",
+        "ar": "نور: أود أن أسمع المزيد عن مشروعك في وقت ما."
+      },
+      {
+        "who": "Kareem",
+        "en": "I’d like that too, but I’m afraid I have to leave now.",
+        "ar": "كريم: يسعدني ذلك أيضًا، لكن أخشى أن عليّ المغادرة الآن."
+      },
+      {
+        "who": "Nour",
+        "en": "No problem. Let’s exchange details and arrange a time.",
+        "ar": "نور: لا مشكلة. لنتبادل بيانات التواصل ونحدد موعدًا."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I should get going.",
+        "ar": "يجب أن أنطلق الآن.",
+        "use": "لإنهاء الحديث بلطف."
+      },
+      {
+        "en": "It was lovely talking to you.",
+        "ar": "كان الحديث معك ممتعًا.",
+        "use": "لإظهار التقدير قبل المغادرة."
+      },
+      {
+        "en": "Let’s keep in touch.",
+        "ar": "لنبقَ على تواصل.",
+        "use": "للاقتراح باستمرار العلاقة."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "appointment",
+        "ar": "موعد",
+        "example": "I have an appointment across town."
+      },
+      {
+        "en": "wrap up",
+        "ar": "ينهي",
+        "example": "We wrapped up the discussion after an hour."
+      },
+      {
+        "en": "stay in touch",
+        "ar": "يبقى على تواصل",
+        "example": "We promised to stay in touch after the course."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How did Kareem leave politely?",
+        "options": [
+          "He waited for a pause, gave a reason, and suggested keeping in touch.",
+          "He walked away without saying anything.",
+          "He said the conversation was boring."
+        ],
+        "answer": 0
+      }
+    ],
+    "speak": "Practise ending a conversation when you have another commitment.",
+    "write": "Write a friendly message thanking someone for a conversation and suggesting future contact.",
+    "repeat": "I should get going."
+  },
+  {
+    "id": 6,
+    "topicId": 2,
+    "title": "التخطيط لرحلة مستقلة",
+    "scene": "تخطط لرحلة قصيرة إلى مدينة ساحلية بميزانية محدودة.",
+    "story": [
+      {
+        "en": "I compared train fares with bus tickets before choosing how to travel.",
+        "ar": "قارنت أسعار القطار بتذاكر الحافلة قبل اختيار وسيلة السفر."
+      },
+      {
+        "en": "I booked a small guesthouse near the old town because it was within my budget.",
+        "ar": "حجزت نُزلًا صغيرًا قرب البلدة القديمة لأنه يناسب ميزانيتي."
+      },
+      {
+        "en": "I left one afternoon free so I could explore without following a strict schedule.",
+        "ar": "تركت فترة بعد الظهر خالية حتى أستكشف المكان دون جدول صارم."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Mona",
+        "en": "Have you decided how you’re getting to the coast?",
+        "ar": "منى: هل قررت كيف ستصل إلى الساحل؟"
+      },
+      {
+        "who": "Youssef",
+        "en": "Yes. The train is cheaper if I book it in advance.",
+        "ar": "يوسف: نعم. القطار أرخص إذا حجزت مبكرًا."
+      },
+      {
+        "who": "Mona",
+        "en": "Have you allowed anything for unexpected costs?",
+        "ar": "منى: هل خصصت مبلغًا للنفقات غير المتوقعة؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "book in advance",
+        "ar": "يحجز مسبقًا",
+        "use": "We booked in advance to get a lower fare."
+      },
+      {
+        "en": "travel budget",
+        "ar": "ميزانية السفر",
+        "use": "Our travel budget includes meals and transport."
+      },
+      {
+        "en": "itinerary",
+        "ar": "خطة الرحلة",
+        "use": "I sent the itinerary to my family."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did Youssef leave an afternoon free?",
+        "example": "Try using Why did Youssef leave an afternoon free? in a sentence."
+      },
+      {
+        "en": "He wanted time to explore without a strict schedule.",
+        "example": "Try using He wanted time to explore without a strict schedule. in a sentence."
+      },
+      {
+        "en": "The museums were closed all day.",
+        "example": "Try using The museums were closed all day. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "He had forgotten to book a hotel.",
+        "options": [
+          0,
+          "Plan a three-day trip and explain how you will manage your budget.",
+          "Write a simple itinerary with transport, accommodation, and one flexible activity."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "topicId": 2,
+    "title": "تغيير الحجز بسبب ظرف طارئ",
+    "scene": "تحتاج إلى تغيير موعد رحلتك بسبب تأجيل امتحان مهم.",
+    "story": [
+      {
+        "en": "The university moved my exam to the day before my flight.",
+        "ar": "نقلت الجامعة موعد امتحاني إلى اليوم السابق لرحلتي."
+      },
+      {
+        "en": "I checked the airline’s policy and found that changing the date would cost less than cancelling.",
+        "ar": "راجعت سياسة شركة الطيران واكتشفت أن تغيير التاريخ سيكلف أقل من الإلغاء."
+      },
+      {
+        "en": "I called customer service, explained the situation, and confirmed the new booking by email.",
+        "ar": "اتصلت بخدمة العملاء وشرحت الموقف وأكدت الحجز الجديد عبر البريد الإلكتروني."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Agent",
+        "en": "How can I help you with your booking?",
+        "ar": "الموظف: كيف يمكنني مساعدتك بشأن حجزك؟"
+      },
+      {
+        "who": "Mariam",
+        "en": "My exam date has changed, so I need to move my flight by two days.",
+        "ar": "مريم: تغير موعد امتحاني، لذلك أحتاج إلى تقديم رحلتي أو تأخيرها يومين."
+      },
+      {
+        "who": "Agent",
+        "en": "I can offer you a later flight. There is a small change fee.",
+        "ar": "الموظف: يمكنني عرض رحلة لاحقة عليك. توجد رسوم تعديل بسيطة."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "Would it be possible to change…?",
+        "ar": "هل من الممكن تغيير…؟",
+        "use": "لطلب تعديل الحجز بأدب."
+      },
+      {
+        "en": "change fee",
+        "ar": "رسوم التعديل",
+        "use": "The change fee was lower than the cancellation charge."
+      },
+      {
+        "en": "confirmation email",
+        "ar": "رسالة تأكيد",
+        "use": "Keep the confirmation email for your records."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did Mariam do before calling the airline?",
+        "example": "Try using What did Mariam do before calling the airline? in a sentence."
+      },
+      {
+        "en": "She checked the airline’s change policy.",
+        "example": "Try using She checked the airline’s change policy. in a sentence."
+      },
+      {
+        "en": "She cancelled the booking immediately.",
+        "example": "Try using She cancelled the booking immediately. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "She bought another ticket without checking.",
+        "options": [
+          0,
+          "Explain a travel change to a customer-service agent.",
+          "Write an email asking an airline to change a booking and confirm any extra cost."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "topicId": 2,
+    "title": "التعرف على عادات محلية",
+    "scene": "تزور قرية جديدة وتريد معرفة قواعد زيارة منزل إحدى العائلات.",
+    "story": [
+      {
+        "en": "Before visiting the family, I asked our local guide about common customs.",
+        "ar": "قبل زيارة العائلة، سألت مرشدنا المحلي عن العادات الشائعة."
+      },
+      {
+        "en": "He explained that guests usually remove their shoes and wait to be invited to sit.",
+        "ar": "شرح أن الضيوف عادة يخلعون أحذيتهم وينتظرون دعوتهم للجلوس."
+      },
+      {
+        "en": "Following his advice helped me show respect and feel more comfortable.",
+        "ar": "ساعدني اتباع نصيحته على إظهار الاحترام والشعور براحة أكبر."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Guide",
+        "en": "It’s polite to wait until the host invites you to sit.",
+        "ar": "المرشد: من الأدب أن تنتظر حتى يدعوك المضيف للجلوس."
+      },
+      {
+        "who": "Visitor",
+        "en": "Thank you. Is there anything else I should know?",
+        "ar": "الزائر: شكرًا لك. هل هناك شيء آخر ينبغي أن أعرفه؟"
+      },
+      {
+        "who": "Guide",
+        "en": "A small gift is appreciated, but it isn’t necessary.",
+        "ar": "المرشد: تُقدَّر الهدية الصغيرة، لكنها ليست ضرورية."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "Is it customary to…?",
+        "ar": "هل من المعتاد أن…؟",
+        "use": "للسؤال عن العادات المحلية."
+      },
+      {
+        "en": "show respect",
+        "ar": "يُظهر الاحترام",
+        "use": "Learning local customs helps visitors show respect."
+      },
+      {
+        "en": "host",
+        "ar": "مضيف",
+        "use": "Our host welcomed everyone warmly."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the guide advise the visitor to do?",
+        "example": "Try using What did the guide advise the visitor to do? in a sentence."
+      },
+      {
+        "en": "Wait until the host invites them to sit.",
+        "example": "Try using Wait until the host invites them to sit. in a sentence."
+      },
+      {
+        "en": "Start eating before everyone arrives.",
+        "example": "Try using Start eating before everyone arrives. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Bring an expensive gift.",
+        "options": [
+          0,
+          "Describe a custom visitors should know before entering a local home.",
+          "Write a short guide to two customs in your community."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "topicId": 2,
+    "title": "وصف تجربة سفر مميزة",
+    "scene": "تحكي لصديق عن زيارة متحف غيّرت نظرتك إلى تاريخ المدينة.",
+    "story": [
+      {
+        "en": "I almost skipped the history museum because the weather was sunny.",
+        "ar": "كدت أتجاوز زيارة متحف التاريخ لأن الطقس كان مشمسًا."
+      },
+      {
+        "en": "However, a local guide told us about an exhibition of personal letters from the past.",
+        "ar": "لكن مرشدًا محليًا أخبرنا عن معرض لرسائل شخصية من الماضي."
+      },
+      {
+        "en": "The stories made the city’s history feel real, and the visit became the highlight of my trip.",
+        "ar": "جعلت القصص تاريخ المدينة يبدو حيًا، وأصبحت الزيارة أبرز ما في رحلتي."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Hana",
+        "en": "What was the best part of your visit?",
+        "ar": "هناء: ما أفضل جزء في زيارتك؟"
+      },
+      {
+        "who": "Samir",
+        "en": "The museum. I didn’t expect old letters to be so moving.",
+        "ar": "سمير: المتحف. لم أتوقع أن تكون الرسائل القديمة مؤثرة إلى هذا الحد."
+      },
+      {
+        "who": "Hana",
+        "en": "Would you recommend it to someone with little time?",
+        "ar": "هناء: هل تنصح به شخصًا ليس لديه وقت طويل؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "What stood out was…",
+        "ar": "ما لفت الانتباه هو…",
+        "use": "لإبراز جزء مميز من التجربة."
+      },
+      {
+        "en": "highlight of the trip",
+        "ar": "أبرز ما في الرحلة",
+        "use": "The mountain walk was the highlight of the trip."
+      },
+      {
+        "en": "moving",
+        "ar": "مؤثر",
+        "use": "It was a moving story about the local community."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did the museum become the highlight of the trip?",
+        "example": "Try using Why did the museum become the highlight of the trip? in a sentence."
+      },
+      {
+        "en": "The personal stories made the city’s history feel real.",
+        "example": "Try using The personal stories made the city’s history feel real. in a sentence."
+      },
+      {
+        "en": "It was the cheapest place to visit.",
+        "example": "Try using It was the cheapest place to visit. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "It was the only building open.",
+        "options": [
+          0,
+          "Tell a friend about a place that surprised you during a trip.",
+          "Write a short travel review describing what made a visit memorable."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "topicId": 2,
+    "title": "حل مشكلة أثناء السفر",
+    "scene": "تصل إلى الفندق وتكتشف أن الغرفة المحجوزة غير متاحة.",
+    "story": [
+      {
+        "en": "When I arrived, the receptionist could not find the room type shown on my booking.",
+        "ar": "عندما وصلت، لم يتمكن موظف الاستقبال من العثور على نوع الغرفة المذكور في حجزي."
+      },
+      {
+        "en": "I showed him the confirmation and explained that I had paid for a larger room.",
+        "ar": "أريته التأكيد وشرحت أنني دفعت مقابل غرفة أكبر."
+      },
+      {
+        "en": "He checked the system and offered another room at no extra cost.",
+        "ar": "راجع النظام وعرض غرفة أخرى دون تكلفة إضافية."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Receptionist",
+        "en": "I’m sorry, but your room isn’t ready yet.",
+        "ar": "موظف الاستقبال: أعتذر، لكن غرفتك ليست جاهزة بعد."
+      },
+      {
+        "who": "Guest",
+        "en": "I understand, but my booking confirms a larger room. Could you check again?",
+        "ar": "النزيل: أتفهم ذلك، لكن تأكيدي يوضح أنني حجزت غرفة أكبر. هل يمكنك المراجعة مرة أخرى؟"
+      },
+      {
+        "who": "Receptionist",
+        "en": "You’re right. We can move you to another room now.",
+        "ar": "موظف الاستقبال: أنت محق. يمكننا نقلك إلى غرفة أخرى الآن."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "My booking confirmation says…",
+        "ar": "يذكر تأكيد حجزي أن…",
+        "use": "للإشارة إلى تفاصيل الحجز."
+      },
+      {
+        "en": "at no extra cost",
+        "ar": "دون تكلفة إضافية",
+        "use": "The hotel upgraded our room at no extra cost."
+      },
+      {
+        "en": "resolve an issue",
+        "ar": "يعالج مشكلة",
+        "use": "The manager helped resolve the issue."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What helped the guest solve the problem?",
+        "example": "Try using What helped the guest solve the problem? in a sentence."
+      },
+      {
+        "en": "Showing the confirmation and calmly asking for another check.",
+        "example": "Try using Showing the confirmation and calmly asking for another check. in a sentence."
+      },
+      {
+        "en": "Accepting the wrong room without asking.",
+        "example": "Try using Accepting the wrong room without asking. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Threatening the receptionist.",
+        "options": [
+          0,
+          "Explain a hotel booking problem and request a reasonable solution.",
+          "Write a polite complaint to a hotel about a room that did not match your booking."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "topicId": 3,
+    "title": "تقديم نفسك مهنيًا",
+    "scene": "تجري مقابلة أولية لوظيفة تتطلب التعامل مع العملاء.",
+    "story": [
+      {
+        "en": "I prepared a short summary of my experience before the online interview.",
+        "ar": "أعددت ملخصًا قصيرًا لخبرتي قبل المقابلة عبر الإنترنت."
+      },
+      {
+        "en": "I focused on examples of solving customer problems rather than listing every task I had done.",
+        "ar": "ركزت على أمثلة لحل مشكلات العملاء بدلًا من سرد كل مهمة قمت بها."
+      },
+      {
+        "en": "The interviewer asked follow-up questions, and I was able to explain my strengths clearly.",
+        "ar": "طرح المحاور أسئلة متابعة وتمكنت من شرح نقاط قوتي بوضوح."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Interviewer",
+        "en": "Could you tell me a little about your current role?",
+        "ar": "المحاور: هل يمكنك أن تخبرني قليلًا عن دورك الحالي؟"
+      },
+      {
+        "who": "Dina",
+        "en": "I support customers, investigate complaints, and work with the technical team to solve issues.",
+        "ar": "دينا: أقدم الدعم للعملاء، وأبحث الشكاوى، وأعمل مع الفريق التقني لحل المشكلات."
+      },
+      {
+        "who": "Interviewer",
+        "en": "Which part of the role do you find most rewarding?",
+        "ar": "المحاور: أي جزء من الدور تجده الأكثر إرضاءً؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "My main responsibility is…",
+        "ar": "مسؤوليتي الأساسية هي…",
+        "use": "لوصف الدور الوظيفي."
+      },
+      {
+        "en": "hands-on experience",
+        "ar": "خبرة عملية",
+        "use": "I have hands-on experience with customer support."
+      },
+      {
+        "en": "strength",
+        "ar": "نقطة قوة",
+        "use": "Problem-solving is one of my strengths."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What made Dina’s introduction effective?",
+        "example": "Try using What made Dina’s introduction effective? in a sentence."
+      },
+      {
+        "en": "She described responsibilities and gave relevant examples.",
+        "example": "Try using She described responsibilities and gave relevant examples. in a sentence."
+      },
+      {
+        "en": "She listed personal details unrelated to the job.",
+        "example": "Try using She listed personal details unrelated to the job. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "She avoided describing her work.",
+        "options": [
+          0,
+          "Introduce yourself for a job interview in about one minute.",
+          "Write a professional profile with your experience, strengths, and career goal."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "topicId": 3,
+    "title": "تحديث الفريق عن تقدم العمل",
+    "scene": "تقدم تحديثًا أسبوعيًا عن مشروع تصميم اقترب موعد تسليمه.",
+    "story": [
+      {
+        "en": "I completed the first version of the website and shared it with the team on Monday.",
+        "ar": "أنهيت النسخة الأولى من الموقع وشاركتها مع الفريق يوم الاثنين."
+      },
+      {
+        "en": "Two pages still need changes because the client requested a different layout.",
+        "ar": "لا تزال صفحتان تحتاجان إلى تعديلات لأن العميل طلب تخطيطًا مختلفًا."
+      },
+      {
+        "en": "I suggested moving the review meeting to Thursday so we can check the revised version together.",
+        "ar": "اقترحت نقل اجتماع المراجعة إلى الخميس حتى نراجع النسخة المعدلة معًا."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Manager",
+        "en": "Are we still on track for Friday’s delivery?",
+        "ar": "المدير: هل ما زلنا ملتزمين بتسليم يوم الجمعة؟"
+      },
+      {
+        "who": "Amr",
+        "en": "Mostly. The main pages are ready, but I’m updating two sections after the client’s feedback.",
+        "ar": "عمرو: إلى حد كبير. الصفحات الرئيسية جاهزة، لكنني أعدّل قسمين بعد ملاحظات العميل."
+      },
+      {
+        "who": "Manager",
+        "en": "What support would help you finish on time?",
+        "ar": "المدير: ما الدعم الذي سيساعدك على الانتهاء في الموعد؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "So far, we have…",
+        "ar": "حتى الآن، قمنا بـ…",
+        "use": "لتلخيص ما تم إنجازه."
+      },
+      {
+        "en": "ahead of schedule",
+        "ar": "قبل الموعد المحدد",
+        "use": "We finished the testing ahead of schedule."
+      },
+      {
+        "en": "pending",
+        "ar": "قيد الانتظار",
+        "use": "One approval is still pending."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What remains before delivery?",
+        "example": "Try using What remains before delivery? in a sentence."
+      },
+      {
+        "en": "Two sections need changes based on the client’s feedback.",
+        "example": "Try using Two sections need changes based on the client’s feedback. in a sentence."
+      },
+      {
+        "en": "The whole website must be started again.",
+        "example": "Try using The whole website must be started again. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The team has not received the client’s comments.",
+        "options": [
+          0,
+          "Give a brief progress update about a task you are working on.",
+          "Write a weekly project update with completed work, remaining tasks, and one risk."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "topicId": 3,
+    "title": "المشاركة في اجتماع",
+    "scene": "تقترح طريقة لتقليل وقت الاجتماعات الطويلة في فريقك.",
+    "story": [
+      {
+        "en": "Our weekly meetings often lasted more than an hour because every detail was discussed.",
+        "ar": "كانت اجتماعاتنا الأسبوعية تستمر غالبًا أكثر من ساعة لأننا نناقش كل التفاصيل."
+      },
+      {
+        "en": "I suggested sharing routine updates in a document and using meeting time for decisions.",
+        "ar": "اقترحت مشاركة التحديثات الروتينية في مستند واستخدام وقت الاجتماع لاتخاذ القرارات."
+      },
+      {
+        "en": "The team agreed to try the new format for a month and review the results.",
+        "ar": "وافق الفريق على تجربة التنسيق الجديد لمدة شهر ومراجعة النتائج."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Laila",
+        "en": "We seem to spend a lot of time reading updates aloud.",
+        "ar": "ليلى: يبدو أننا نقضي وقتًا طويلًا في قراءة التحديثات بصوت عالٍ."
+      },
+      {
+        "who": "Fadi",
+        "en": "What if we shared them before the meeting and focused on decisions?",
+        "ar": "فادي: ماذا لو شاركناها قبل الاجتماع وركزنا على القرارات؟"
+      },
+      {
+        "who": "Laila",
+        "en": "That could work. Let’s test it next week.",
+        "ar": "ليلى: قد ينجح ذلك. لنجربه الأسبوع المقبل."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "May I suggest…?",
+        "ar": "هل يمكنني اقتراح…؟",
+        "use": "لتقديم فكرة في اجتماع."
+      },
+      {
+        "en": "agenda",
+        "ar": "جدول الأعمال",
+        "use": "The agenda was sent to everyone yesterday."
+      },
+      {
+        "en": "action point",
+        "ar": "إجراء مطلوب",
+        "use": "Each action point has an owner and a deadline."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What change did Fadi suggest?",
+        "example": "Try using What change did Fadi suggest? in a sentence."
+      },
+      {
+        "en": "Sharing routine updates before the meeting.",
+        "example": "Try using Sharing routine updates before the meeting. in a sentence."
+      },
+      {
+        "en": "Holding meetings every day.",
+        "example": "Try using Holding meetings every day. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Removing all team discussions.",
+        "options": [
+          0,
+          "Suggest one improvement during a team meeting.",
+          "Write a short meeting note with a proposal and the next action."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "topicId": 3,
+    "title": "طلب توضيح مهمة",
+    "scene": "تتلقى تكليفًا مختصرًا لا يحدد الجمهور المستهدف ولا الموعد النهائي.",
+    "story": [
+      {
+        "en": "The project brief asked me to prepare a report, but it did not explain who would read it.",
+        "ar": "طلب مني وصف المشروع إعداد تقرير، لكنه لم يوضح من سيقرأه."
+      },
+      {
+        "en": "Rather than making assumptions, I asked my manager about the audience, length, and deadline.",
+        "ar": "بدلًا من الافتراض، سألت مديري عن الجمهور والطول والموعد النهائي."
+      },
+      {
+        "en": "The answers helped me plan the work and avoid preparing the wrong type of report.",
+        "ar": "ساعدتني الإجابات على تخطيط العمل وتجنب إعداد نوع غير مناسب من التقارير."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Employee",
+        "en": "Should the report focus on technical details or business results?",
+        "ar": "الموظف: هل ينبغي أن يركز التقرير على التفاصيل التقنية أم نتائج العمل؟"
+      },
+      {
+        "who": "Manager",
+        "en": "Focus on business results. The readers are senior managers.",
+        "ar": "المدير: ركز على نتائج العمل. القراء هم المديرون الكبار."
+      },
+      {
+        "who": "Employee",
+        "en": "Understood. I’ll send a draft by Wednesday for your review.",
+        "ar": "الموظف: فهمت. سأرسل مسودة يوم الأربعاء لمراجعتك."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "Could you clarify what you mean by…?",
+        "ar": "هل يمكنك توضيح ما تقصده بـ…؟",
+        "use": "لطلب تحديد معنى أو نطاق مهمة."
+      },
+      {
+        "en": "deadline",
+        "ar": "موعد نهائي",
+        "use": "The deadline is Thursday afternoon."
+      },
+      {
+        "en": "target audience",
+        "ar": "الجمهور المستهدف",
+        "use": "The target audience has limited technical knowledge."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did the employee ask questions first?",
+        "example": "Try using Why did the employee ask questions first? in a sentence."
+      },
+      {
+        "en": "To understand the audience and requirements before starting.",
+        "example": "Try using To understand the audience and requirements before starting. in a sentence."
+      },
+      {
+        "en": "To delay the task.",
+        "example": "Try using To delay the task. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Because the manager had cancelled the project.",
+        "options": [
+          0,
+          "Ask a manager three questions to clarify an unclear task.",
+          "Write a message requesting clarification about a new assignment."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "topicId": 3,
+    "title": "تقديم ملاحظات بناءة",
+    "scene": "تراجع عرض زميل وتريد الإشارة إلى مشكلة دون إحباطه.",
+    "story": [
+      {
+        "en": "My colleague asked me to review his presentation before the client meeting.",
+        "ar": "طلب مني زميلي مراجعة عرضه قبل اجتماع العميل."
+      },
+      {
+        "en": "The content was strong, but some slides contained too much text.",
+        "ar": "كان المحتوى قويًا، لكن بعض الشرائح احتوت على نصوص كثيرة جدًا."
+      },
+      {
+        "en": "I praised the clear examples and suggested splitting the crowded slides into smaller sections.",
+        "ar": "أثنيت على الأمثلة الواضحة واقترحت تقسيم الشرائح المزدحمة إلى أقسام أصغر."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Nabil",
+        "en": "Do you think the presentation is ready?",
+        "ar": "نبيل: هل تعتقد أن العرض جاهز؟"
+      },
+      {
+        "who": "Huda",
+        "en": "The examples are very clear. I think slides four and five would be easier to follow with less text.",
+        "ar": "هدى: الأمثلة واضحة جدًا. أعتقد أن متابعة الشريحتين الرابعة والخامسة ستكون أسهل إذا قلّ النص."
+      },
+      {
+        "who": "Nabil",
+        "en": "Good point. I’ll simplify them this afternoon.",
+        "ar": "نبيل: ملاحظة جيدة. سأبسطهما بعد ظهر اليوم."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "One thing that works well is…",
+        "ar": "أحد الأمور الناجحة هو…",
+        "use": "لبدء الملاحظات بنقطة إيجابية."
+      },
+      {
+        "en": "You might consider…",
+        "ar": "قد تفكر في…",
+        "use": "لاقتراح تحسين دون فرضه."
+      },
+      {
+        "en": "constructive feedback",
+        "ar": "ملاحظات بناءة",
+        "use": "Constructive feedback should be specific and respectful."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What made Huda’s feedback constructive?",
+        "example": "Try using What made Huda’s feedback constructive? in a sentence."
+      },
+      {
+        "en": "She recognised a strength and suggested a specific improvement.",
+        "example": "Try using She recognised a strength and suggested a specific improvement. in a sentence."
+      },
+      {
+        "en": "She criticised the whole presentation.",
+        "example": "Try using She criticised the whole presentation. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "She rewrote the slides without asking.",
+        "options": [
+          0,
+          "Give a colleague one positive comment and one useful suggestion.",
+          "Write feedback on a short presentation using respectful language."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "topicId": 4,
+    "title": "اختيار هدف تعليمي",
+    "scene": "تريد تحسين قدرتك على التحدث بالإنجليزية خلال ثلاثة أشهر.",
+    "story": [
+      {
+        "en": "I used to study whenever I had free time, so my progress was difficult to measure.",
+        "ar": "كنت أدرس كلما توفر لدي وقت فراغ، لذلك كان من الصعب قياس تقدمي."
+      },
+      {
+        "en": "I decided to practise speaking for fifteen minutes each day and record one short response every week.",
+        "ar": "قررت التدرب على التحدث خمس عشرة دقيقة يوميًا وتسجيل إجابة قصيرة كل أسبوع."
+      },
+      {
+        "en": "After a month, I could compare my recordings and notice where I had improved.",
+        "ar": "بعد شهر، استطعت مقارنة تسجيلاتي وملاحظة الجوانب التي تحسنت فيها."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Tutor",
+        "en": "What would you like to achieve by the end of the course?",
+        "ar": "المعلم: ما الذي تود تحقيقه بنهاية الدورة؟"
+      },
+      {
+        "who": "Learner",
+        "en": "I want to speak more confidently in everyday conversations.",
+        "ar": "المتعلم: أريد التحدث بثقة أكبر في المحادثات اليومية."
+      },
+      {
+        "who": "Tutor",
+        "en": "How will you know that you’re making progress?",
+        "ar": "المعلم: كيف ستعرف أنك تحرز تقدمًا؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "set a realistic goal",
+        "ar": "يضع هدفًا واقعيًا",
+        "use": "Set a realistic goal that fits your schedule."
+      },
+      {
+        "en": "track your progress",
+        "ar": "يتابع تقدمه",
+        "use": "I track my progress in a weekly journal."
+      },
+      {
+        "en": "consistent practice",
+        "ar": "تدريب منتظم",
+        "use": "Consistent practice is more useful than occasional long sessions."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "How did the learner measure progress?",
+        "example": "Try using How did the learner measure progress? in a sentence."
+      },
+      {
+        "en": "By comparing weekly speaking recordings.",
+        "example": "Try using By comparing weekly speaking recordings. in a sentence."
+      },
+      {
+        "en": "By counting the number of grammar books bought.",
+        "example": "Try using By counting the number of grammar books bought. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "By studying only before the final test.",
+        "options": [
+          0,
+          "Set a language-learning goal and explain how you will measure it.",
+          "Write a three-month learning plan with a weekly routine and a way to track progress."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "topicId": 4,
+    "title": "التعلم من الأخطاء",
+    "scene": "تجيب عن سؤال في دورة تدريبية إجابة غير صحيحة ثم تراجع سبب الخطأ.",
+    "story": [
+      {
+        "en": "I chose the wrong answer during an online course because I had misunderstood the instruction.",
+        "ar": "اخترت إجابة خاطئة في دورة عبر الإنترنت لأنني أسأت فهم التعليمات."
+      },
+      {
+        "en": "Instead of moving on, I read the explanation and tried a similar question again.",
+        "ar": "بدلًا من الانتقال، قرأت الشرح وحاولت حل سؤال مشابه مرة أخرى."
+      },
+      {
+        "en": "I realised that checking the key words in a question could prevent the same mistake.",
+        "ar": "أدركت أن التحقق من الكلمات الأساسية في السؤال قد يمنع تكرار الخطأ نفسه."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Tutor",
+        "en": "What did you learn from that question?",
+        "ar": "المعلم: ماذا تعلمت من ذلك السؤال؟"
+      },
+      {
+        "who": "Learner",
+        "en": "I noticed that I answered too quickly and missed the word ‘except’.",
+        "ar": "المتعلم: لاحظت أنني أجبت بسرعة كبيرة ولم أنتبه إلى كلمة «باستثناء»."
+      },
+      {
+        "who": "Tutor",
+        "en": "That’s useful. What will you do differently next time?",
+        "ar": "المعلم: هذا مفيد. ماذا ستفعل بشكل مختلف في المرة القادمة؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I overlooked…",
+        "ar": "أغفلت…",
+        "use": "لشرح تفصيل لم تنتبه إليه."
+      },
+      {
+        "en": "learn from a mistake",
+        "ar": "يتعلم من خطأ",
+        "use": "We can learn from a mistake if we review it."
+      },
+      {
+        "en": "pay attention to",
+        "ar": "ينتبه إلى",
+        "use": "Pay attention to words that change the meaning."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What caused the learner’s mistake?",
+        "example": "Try using What caused the learner’s mistake? in a sentence."
+      },
+      {
+        "en": "They missed an important word in the instruction.",
+        "example": "Try using They missed an important word in the instruction. in a sentence."
+      },
+      {
+        "en": "The course did not include any questions.",
+        "example": "Try using The course did not include any questions. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "They had already completed the course.",
+        "options": [
+          0,
+          "Describe a mistake that taught you a useful lesson.",
+          "Write about one mistake, its cause, and what you will do differently."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "topicId": 4,
+    "title": "تنظيم وقت الدراسة",
+    "scene": "توازن بين وظيفة بدوام جزئي ودراسة مسائية.",
+    "story": [
+      {
+        "en": "My work shifts changed every week, which made it difficult to follow a fixed study plan.",
+        "ar": "كانت نوبات عملي تتغير كل أسبوع، مما جعل اتباع خطة دراسة ثابتة أمرًا صعبًا."
+      },
+      {
+        "en": "I started choosing three priority tasks each Sunday and placing short study sessions around my shifts.",
+        "ar": "بدأت أختار ثلاث مهام ذات أولوية كل يوم أحد وأوزع جلسات دراسة قصيرة حول نوبات عملي."
+      },
+      {
+        "en": "The plan was flexible enough to survive busy days without making me feel that I had failed.",
+        "ar": "كانت الخطة مرنة بما يكفي لتناسب الأيام المزدحمة دون أن أشعر بالفشل."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "How do you manage work and study together?",
+        "ar": "الصديق: كيف تدير العمل والدراسة معًا؟"
+      },
+      {
+        "who": "Rana",
+        "en": "I plan the week in advance, but I leave some space for unexpected changes.",
+        "ar": "رنا: أخطط للأسبوع مسبقًا، لكنني أترك مساحة لبعض التغييرات غير المتوقعة."
+      },
+      {
+        "who": "Friend",
+        "en": "That sounds more realistic than filling every hour.",
+        "ar": "الصديق: يبدو ذلك أكثر واقعية من ملء كل ساعة."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "prioritise tasks",
+        "ar": "يرتب المهام حسب الأولوية",
+        "use": "I prioritise tasks that have close deadlines."
+      },
+      {
+        "en": "study session",
+        "ar": "جلسة دراسة",
+        "use": "A short study session can be very effective."
+      },
+      {
+        "en": "leave room for",
+        "ar": "يترك مجالًا لـ",
+        "use": "Leave room for breaks and unexpected events."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did Rana keep her plan flexible?",
+        "example": "Try using Why did Rana keep her plan flexible? in a sentence."
+      },
+      {
+        "en": "Her work shifts changed and unexpected events could happen.",
+        "example": "Try using Her work shifts changed and unexpected events could happen. in a sentence."
+      },
+      {
+        "en": "She did not have any study goals.",
+        "example": "Try using She did not have any study goals. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "She wanted to study only at weekends.",
+        "options": [
+          0,
+          "Explain how you organise a busy week.",
+          "Write a weekly timetable that includes study, work, and rest."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "topicId": 4,
+    "title": "طلب المساعدة الأكاديمية",
+    "scene": "لا تفهم الفرق بين فكرتين في محاضرة، وتريد سؤال المحاضر بوضوح.",
+    "story": [
+      {
+        "en": "I understood most of the lecture, but I was confused about the difference between two research methods.",
+        "ar": "فهمت معظم المحاضرة، لكنني ارتبكت بشأن الفرق بين طريقتين بحثيتين."
+      },
+      {
+        "en": "I wrote down the exact point I did not understand and visited the tutor after class.",
+        "ar": "دونت النقطة المحددة التي لم أفهمها وزرت المحاضر بعد الدرس."
+      },
+      {
+        "en": "The tutor used a simple example, which made the difference much easier to remember.",
+        "ar": "استخدم المحاضر مثالًا بسيطًا، مما جعل تذكر الفرق أسهل بكثير."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Student",
+        "en": "Could you explain how these two methods differ in practice?",
+        "ar": "الطالب: هل يمكنك شرح اختلاف هاتين الطريقتين من الناحية العملية؟"
+      },
+      {
+        "who": "Tutor",
+        "en": "Certainly. One measures patterns, while the other explores people’s experiences.",
+        "ar": "المحاضر: بالتأكيد. إحداهما تقيس الأنماط، بينما تستكشف الأخرى تجارب الناس."
+      },
+      {
+        "who": "Student",
+        "en": "That example makes it much clearer. Thank you.",
+        "ar": "الطالب: هذا المثال يجعل الأمر أوضح بكثير. شكرًا لك."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I’m not quite sure what… means.",
+        "ar": "لست متأكدًا تمامًا مما يعنيه…",
+        "use": "للتعبير عن نقطة غير واضحة."
+      },
+      {
+        "en": "Could you give an example?",
+        "ar": "هل يمكنك إعطاء مثال؟",
+        "use": "لطلب توضيح عملي."
+      },
+      {
+        "en": "in practice",
+        "ar": "من الناحية العملية",
+        "use": "The idea is simple, but difficult to apply in practice."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did the student write down the confusing point?",
+        "example": "Try using Why did the student write down the confusing point? in a sentence."
+      },
+      {
+        "en": "To ask a specific question after the lecture.",
+        "example": "Try using To ask a specific question after the lecture. in a sentence."
+      },
+      {
+        "en": "To avoid listening to the lecture.",
+        "example": "Try using To avoid listening to the lecture. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "To copy the tutor’s notes.",
+        "options": [
+          0,
+          "Ask a teacher to explain a difficult idea and request an example.",
+          "Write a polite email asking for help with one topic from a course."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "topicId": 4,
+    "title": "تقييم التقدم",
+    "scene": "تراجع نتائجك بعد ستة أسابيع من تعلم مهارة جديدة.",
+    "story": [
+      {
+        "en": "At the beginning, I struggled to understand short podcasts without subtitles.",
+        "ar": "في البداية، كنت أجد صعوبة في فهم المقاطع الصوتية القصيرة دون ترجمة."
+      },
+      {
+        "en": "After six weeks of daily listening, I could follow the main ideas and recognise more expressions.",
+        "ar": "بعد ستة أسابيع من الاستماع اليومي، أصبحت أتابع الأفكار الرئيسية وأتعرف على تعبيرات أكثر."
+      },
+      {
+        "en": "I still need to improve my listening speed, so I chose material that is slightly more challenging.",
+        "ar": "ما زلت بحاجة إلى تحسين سرعة الاستماع، لذلك اخترت مواد أكثر صعوبة قليلًا."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Coach",
+        "en": "What has improved since you started?",
+        "ar": "المدرب: ما الذي تحسن منذ أن بدأت؟"
+      },
+      {
+        "who": "Learner",
+        "en": "I understand the main message more easily, even when I miss a few words.",
+        "ar": "المتعلم: أفهم الرسالة الرئيسية بسهولة أكبر، حتى عندما تفوتني بعض الكلمات."
+      },
+      {
+        "who": "Coach",
+        "en": "What will you focus on next?",
+        "ar": "المدرب: على ماذا ستركز بعد ذلك؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "make progress",
+        "ar": "يحرز تقدمًا",
+        "use": "Small daily efforts help you make progress."
+      },
+      {
+        "en": "area for improvement",
+        "ar": "مجال للتحسين",
+        "use": "Listening speed is my main area for improvement."
+      },
+      {
+        "en": "measure results",
+        "ar": "يقيس النتائج",
+        "use": "Use a short test to measure your results."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the learner choose to improve next?",
+        "example": "Try using What did the learner choose to improve next? in a sentence."
+      },
+      {
+        "en": "Listening speed through slightly more challenging material.",
+        "example": "Try using Listening speed through slightly more challenging material. in a sentence."
+      },
+      {
+        "en": "Pronunciation by stopping all listening practice.",
+        "example": "Try using Pronunciation by stopping all listening practice. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Vocabulary by memorising unrelated word lists.",
+        "options": [
+          0,
+          "Describe your progress in a skill and identify one next step.",
+          "Write a short progress review with one achievement and one area to improve."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "topicId": 5,
+    "title": "شرح تغير في العادات الصحية",
+    "scene": "تبدأ المشي يوميًا بعد أن لاحظت أن الجلوس الطويل يؤثر في نشاطك.",
+    "story": [
+      {
+        "en": "I often felt tired after spending most of the day at my desk.",
+        "ar": "كنت أشعر بالتعب كثيرًا بعد قضاء معظم اليوم جالسًا إلى مكتبي."
+      },
+      {
+        "en": "I began taking a twenty-minute walk after lunch instead of checking my phone during the break.",
+        "ar": "بدأت أمشي عشرين دقيقة بعد الغداء بدلًا من تفقد هاتفي أثناء الاستراحة."
+      },
+      {
+        "en": "After a few weeks, I felt more energetic and found it easier to concentrate in the afternoon.",
+        "ar": "بعد بضعة أسابيع، شعرت بنشاط أكبر ووجدت أن التركيز بعد الظهر أصبح أسهل."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "Have you changed anything in your daily routine?",
+        "ar": "الصديق: هل غيرت شيئًا في روتينك اليومي؟"
+      },
+      {
+        "who": "Salma",
+        "en": "I’ve started walking after lunch. It helps me clear my head.",
+        "ar": "سلمى: بدأت أمشي بعد الغداء. هذا يساعدني على تصفية ذهني."
+      },
+      {
+        "who": "Friend",
+        "en": "Do you manage to do it every day?",
+        "ar": "الصديق: هل تنجحين في فعل ذلك كل يوم؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "build a habit",
+        "ar": "يبني عادة",
+        "use": "It takes time to build a healthy habit."
+      },
+      {
+        "en": "feel more energetic",
+        "ar": "يشعر بنشاط أكبر",
+        "use": "I feel more energetic after a short walk."
+      },
+      {
+        "en": "daily routine",
+        "ar": "روتين يومي",
+        "use": "A simple daily routine can support wellbeing."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What change did Salma make?",
+        "example": "Try using What change did Salma make? in a sentence."
+      },
+      {
+        "en": "She started taking a walk after lunch.",
+        "example": "Try using She started taking a walk after lunch. in a sentence."
+      },
+      {
+        "en": "She stopped taking breaks at work.",
+        "example": "Try using She stopped taking breaks at work. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "She began checking her phone more often.",
+        "options": [
+          0,
+          "Describe one healthy habit and how it affects your day.",
+          "Write about a small lifestyle change you would like to maintain."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "topicId": 5,
+    "title": "التعامل مع ضغط الحياة",
+    "scene": "تشعر بالضغط بسبب تداخل مواعيد العمل والأسرة.",
+    "story": [
+      {
+        "en": "Several deadlines arrived in the same week, and I began to feel overwhelmed.",
+        "ar": "جاءت عدة مواعيد نهائية في الأسبوع نفسه، وبدأت أشعر بالإرهاق."
+      },
+      {
+        "en": "I spoke to my manager, listed the urgent tasks, and asked whether one deadline could be moved.",
+        "ar": "تحدثت إلى مديري، وكتبت المهام العاجلة، وسألت إن كان من الممكن تأجيل أحد المواعيد."
+      },
+      {
+        "en": "Having a clear plan did not remove every problem, but it made the situation easier to manage.",
+        "ar": "لم تزل الخطة الواضحة كل المشكلات، لكنها جعلت التعامل مع الموقف أسهل."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Nour",
+        "en": "You seem to have a lot on your plate this week.",
+        "ar": "نور: يبدو أن لديك الكثير من الأعباء هذا الأسبوع."
+      },
+      {
+        "who": "Tarek",
+        "en": "I do. I’m trying to decide what needs attention first.",
+        "ar": "طارق: بالفعل. أحاول تحديد ما يحتاج إلى الاهتمام أولًا."
+      },
+      {
+        "who": "Nour",
+        "en": "Would it help to talk through the priorities together?",
+        "ar": "نور: هل سيساعدك أن نراجع الأولويات معًا؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "feel overwhelmed",
+        "ar": "يشعر بأنه مثقل بالضغوط",
+        "use": "I feel overwhelmed when every task seems urgent."
+      },
+      {
+        "en": "manage pressure",
+        "ar": "يدير الضغط",
+        "use": "Taking breaks can help manage pressure."
+      },
+      {
+        "en": "priority",
+        "ar": "أولوية",
+        "use": "Let’s agree on the top priority."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What helped Tarek manage the pressure?",
+        "example": "Try using What helped Tarek manage the pressure? in a sentence."
+      },
+      {
+        "en": "He organised urgent tasks and discussed a possible deadline change.",
+        "example": "Try using He organised urgent tasks and discussed a possible deadline change. in a sentence."
+      },
+      {
+        "en": "He ignored every deadline.",
+        "example": "Try using He ignored every deadline. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "He accepted extra work without discussion.",
+        "options": [
+          0,
+          "Explain a practical way to manage a busy or stressful week.",
+          "Write a message asking for help when your workload becomes difficult to manage."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "topicId": 5,
+    "title": "مناقشة خيارات نمط الحياة",
+    "scene": "تقارن بين الذهاب إلى العمل بالسيارة واستخدام المواصلات العامة.",
+    "story": [
+      {
+        "en": "Driving gives me more control over my journey, especially when I finish late.",
+        "ar": "يمنحني الذهاب بالسيارة تحكمًا أكبر في رحلتي، خاصة عندما أنتهي متأخرًا."
+      },
+      {
+        "en": "However, public transport is cheaper and allows me to read instead of concentrating on traffic.",
+        "ar": "لكن المواصلات العامة أقل تكلفة وتسمح لي بالقراءة بدلًا من التركيز على الطريق."
+      },
+      {
+        "en": "I decided to use the bus on most days and keep the car for days when I really need it.",
+        "ar": "قررت استخدام الحافلة في معظم الأيام والاحتفاظ بالسيارة للأيام التي أحتاج إليها فعلًا."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Maha",
+        "en": "Have you considered taking the bus to work?",
+        "ar": "مها: هل فكرت في ركوب الحافلة إلى العمل؟"
+      },
+      {
+        "who": "Ola",
+        "en": "Yes. It takes a little longer, but I can use the time to read.",
+        "ar": "علا: نعم. يستغرق وقتًا أطول قليلًا، لكن يمكنني استغلال الوقت في القراءة."
+      },
+      {
+        "who": "Maha",
+        "en": "That sounds like a reasonable compromise.",
+        "ar": "مها: يبدو ذلك حلًا وسطًا معقولًا."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "the main advantage is…",
+        "ar": "الميزة الرئيسية هي…",
+        "use": "لمقارنة خيارين."
+      },
+      {
+        "en": "a reasonable compromise",
+        "ar": "حل وسط معقول",
+        "use": "Sharing the cost was a reasonable compromise."
+      },
+      {
+        "en": "on balance",
+        "ar": "بعد الموازنة",
+        "use": "On balance, the bus suits me better."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What was Ola’s decision?",
+        "example": "Try using What was Ola’s decision? in a sentence."
+      },
+      {
+        "en": "Use the bus most days and the car when necessary.",
+        "example": "Try using Use the bus most days and the car when necessary. in a sentence."
+      },
+      {
+        "en": "Sell the car and stop travelling.",
+        "example": "Try using Sell the car and stop travelling. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Drive every day to save money.",
+        "options": [
+          0,
+          "Compare two ways of travelling to work and explain your choice.",
+          "Write a paragraph comparing two lifestyle options using advantages and disadvantages."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "topicId": 5,
+    "title": "التواصل مع مختص صحي",
+    "scene": "تستعد لموعد طبي وتريد وصف أعراض متقطعة بدقة.",
+    "story": [
+      {
+        "en": "I had been getting headaches in the afternoon, but they did not happen every day.",
+        "ar": "كنت أعاني صداعًا في فترة بعد الظهر، لكنه لم يكن يحدث كل يوم."
+      },
+      {
+        "en": "Before the appointment, I noted when the headaches started and what I had eaten or done.",
+        "ar": "قبل الموعد، سجلت متى بدأ الصداع وما كنت قد أكلته أو فعلته."
+      },
+      {
+        "en": "The doctor asked several questions and explained what information would be useful to monitor.",
+        "ar": "طرح الطبيب عدة أسئلة وشرح المعلومات المفيدة لمتابعتها."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Doctor",
+        "en": "How often have you been experiencing the headaches?",
+        "ar": "الطبيب: كم مرة كنت تعاني هذا الصداع؟"
+      },
+      {
+        "who": "Patient",
+        "en": "About three times a week, usually after lunch.",
+        "ar": "المريض: نحو ثلاث مرات أسبوعيًا، عادة بعد الغداء."
+      },
+      {
+        "who": "Doctor",
+        "en": "Please keep a record and contact us if the symptoms become worse.",
+        "ar": "الطبيب: يرجى الاحتفاظ بسجل والتواصل معنا إذا ازدادت الأعراض سوءًا."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I’ve been experiencing…",
+        "ar": "أعاني… منذ فترة",
+        "use": "لوصف عرض مستمر أو متكرر."
+      },
+      {
+        "en": "how often",
+        "ar": "كم مرة",
+        "use": "How often does the pain occur?"
+      },
+      {
+        "en": "keep a record",
+        "ar": "يحتفظ بسجل",
+        "use": "Keep a record of when the symptoms appear."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did the patient keep notes before the appointment?",
+        "example": "Try using Why did the patient keep notes before the appointment? in a sentence."
+      },
+      {
+        "en": "To describe the timing and pattern of the symptoms accurately.",
+        "example": "Try using To describe the timing and pattern of the symptoms accurately. in a sentence."
+      },
+      {
+        "en": "To decide on a treatment without advice.",
+        "example": "Try using To decide on a treatment without advice. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "To avoid answering the doctor’s questions.",
+        "options": [
+          0,
+          "Practise describing when a symptom occurs and how often.",
+          "Write a short list of neutral questions to ask during a health appointment."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "topicId": 5,
+    "title": "تشجيع صديق على التغيير",
+    "scene": "يريد صديقك ممارسة الرياضة لكنه يشعر أن البدء صعب.",
+    "story": [
+      {
+        "en": "My friend wanted to become more active but felt uncomfortable joining a gym.",
+        "ar": "أراد صديقي أن يصبح أكثر نشاطًا، لكنه لم يشعر بالراحة تجاه الانضمام إلى نادٍ رياضي."
+      },
+      {
+        "en": "I suggested starting with short walks together rather than making a demanding plan.",
+        "ar": "اقترحت أن نبدأ بمشي قصير معًا بدلًا من وضع خطة مرهقة."
+      },
+      {
+        "en": "After two weeks, he felt ready to try a beginner’s class on his own.",
+        "ar": "بعد أسبوعين، شعر بأنه مستعد لتجربة حصة للمبتدئين بمفرده."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "I keep saying I’ll exercise, but I never know where to start.",
+        "ar": "الصديق: أكرر أنني سأمارس الرياضة، لكنني لا أعرف من أين أبدأ."
+      },
+      {
+        "who": "You",
+        "en": "Why don’t we take a short walk after work twice this week?",
+        "ar": "أنت: ما رأيك أن نتمشى قليلًا بعد العمل مرتين هذا الأسبوع؟"
+      },
+      {
+        "who": "Friend",
+        "en": "That feels manageable. Let’s give it a try.",
+        "ar": "الصديق: يبدو ذلك قابلًا للتنفيذ. لنجربه."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "start small",
+        "ar": "يبدأ بخطوات صغيرة",
+        "use": "Start small and increase the effort gradually."
+      },
+      {
+        "en": "manageable",
+        "ar": "قابل للتنفيذ",
+        "use": "A short walk feels manageable after work."
+      },
+      {
+        "en": "encourage",
+        "ar": "يشجع",
+        "use": "Her friends encouraged her to keep going."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did the suggestion work for the friend?",
+        "example": "Try using Why did the suggestion work for the friend? in a sentence."
+      },
+      {
+        "en": "It was a small and realistic first step.",
+        "example": "Try using It was a small and realistic first step. in a sentence."
+      },
+      {
+        "en": "It required joining an expensive gym immediately.",
+        "example": "Try using It required joining an expensive gym immediately. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "It involved exercising for several hours each day.",
+        "options": [
+          0,
+          "Encourage someone to make a small positive change without pressuring them.",
+          "Write a supportive message suggesting one realistic first step."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "topicId": 6,
+    "title": "تقديم شكوى لخدمة",
+    "scene": "تتأخر شركة توصيل عن الموعد المتفق عليه ولا تقدم تحديثًا واضحًا.",
+    "story": [
+      {
+        "en": "My parcel was due on Tuesday, but the tracking page had not changed for three days.",
+        "ar": "كان من المفترض وصول طردي يوم الثلاثاء، لكن صفحة التتبع لم تتغير منذ ثلاثة أيام."
+      },
+      {
+        "en": "I contacted the delivery company with my reference number and explained the delay.",
+        "ar": "تواصلت مع شركة التوصيل باستخدام الرقم المرجعي وشرحت التأخير."
+      },
+      {
+        "en": "The agent apologised, checked the parcel’s location, and arranged a new delivery date.",
+        "ar": "اعتذر الموظف، وتحقق من مكان الطرد، وحدد موعد توصيل جديدًا."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Agent",
+        "en": "Thank you for contacting us. Could I have your reference number?",
+        "ar": "الموظف: شكرًا لتواصلك معنا. هل يمكنني الحصول على الرقم المرجعي؟"
+      },
+      {
+        "who": "Customer",
+        "en": "Certainly. I’m calling because the parcel is three days late.",
+        "ar": "العميل: بالتأكيد. أتصل لأن الطرد متأخر ثلاثة أيام."
+      },
+      {
+        "who": "Agent",
+        "en": "I’m sorry about that. I’ll check the latest scan and update you.",
+        "ar": "الموظف: أعتذر عن ذلك. سأراجع آخر تحديث وأبلغك."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I’m contacting you about…",
+        "ar": "أتواصل معكم بشأن…",
+        "use": "لبدء شكوى محددة."
+      },
+      {
+        "en": "reference number",
+        "ar": "رقم مرجعي",
+        "use": "Please include your reference number in the email."
+      },
+      {
+        "en": "delivery update",
+        "ar": "تحديث التوصيل",
+        "use": "I haven’t received a delivery update."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What information did the customer provide?",
+        "example": "Try using What information did the customer provide? in a sentence."
+      },
+      {
+        "en": "The reference number and a clear description of the delay.",
+        "example": "Try using The reference number and a clear description of the delay. in a sentence."
+      },
+      {
+        "en": "A password for the tracking website.",
+        "example": "Try using A password for the tracking website. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "An unrelated order number.",
+        "options": [
+          0,
+          "Explain a delayed service and ask what will happen next.",
+          "Write a polite complaint about a delivery that has not arrived."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "topicId": 6,
+    "title": "مناقشة فاتورة غير صحيحة",
+    "scene": "تلاحظ رسومًا إضافية في فاتورة الإنترنت لا تتفق مع عقدك.",
+    "story": [
+      {
+        "en": "My internet bill was higher than usual, although I had not changed my package.",
+        "ar": "كانت فاتورة الإنترنت أعلى من المعتاد، رغم أنني لم أغير باقتي."
+      },
+      {
+        "en": "I compared the bill with last month’s statement and noticed a charge for a service I had never requested.",
+        "ar": "قارنت الفاتورة بكشف الشهر الماضي ولاحظت رسومًا مقابل خدمة لم أطلبها قط."
+      },
+      {
+        "en": "I asked the company to explain the charge and review it before the payment date.",
+        "ar": "طلبت من الشركة توضيح الرسوم ومراجعتها قبل موعد الدفع."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Representative",
+        "en": "I can see an additional service charge on your account.",
+        "ar": "الموظف: أرى رسوم خدمة إضافية على حسابك."
+      },
+      {
+        "who": "Customer",
+        "en": "I didn’t request that service. Could you explain when it was added?",
+        "ar": "العميل: لم أطلب هذه الخدمة. هل يمكنك توضيح متى أضيفت؟"
+      },
+      {
+        "who": "Representative",
+        "en": "I’ll review the account and send you an updated bill if it was added by mistake.",
+        "ar": "الموظف: سأراجع الحساب وأرسل فاتورة معدلة إذا أضيفت بالخطأ."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "Could you explain this charge?",
+        "ar": "هل يمكنك توضيح هذه الرسوم؟",
+        "use": "للاستفسار عن بند في الفاتورة."
+      },
+      {
+        "en": "additional charge",
+        "ar": "رسوم إضافية",
+        "use": "The additional charge was not listed in the agreement."
+      },
+      {
+        "en": "billing statement",
+        "ar": "كشف الفاتورة",
+        "use": "Check your billing statement each month."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the customer ask the company to do?",
+        "example": "Try using What did the customer ask the company to do? in a sentence."
+      },
+      {
+        "en": "Explain the charge and review whether it was added by mistake.",
+        "example": "Try using Explain the charge and review whether it was added by mistake. in a sentence."
+      },
+      {
+        "en": "Cancel the internet service immediately.",
+        "example": "Try using Cancel the internet service immediately. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Pay the bill without checking it.",
+        "options": [
+          0,
+          "Ask a service provider to explain an unexpected charge.",
+          "Write a message disputing a charge and requesting a corrected bill."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "topicId": 6,
+    "title": "التفاوض على سعر",
+    "scene": "تشتري مكتبًا مستعملًا وتريد الاتفاق على سعر يناسب ميزانيتك.",
+    "story": [
+      {
+        "en": "The desk was in good condition, but the seller’s price was above my budget.",
+        "ar": "كان المكتب بحالة جيدة، لكن سعر البائع تجاوز ميزانيتي."
+      },
+      {
+        "en": "I pointed out that I would need to arrange transport and asked whether the price was flexible.",
+        "ar": "أوضحت أنني سأحتاج إلى ترتيب النقل وسألت إن كان السعر قابلًا للتفاوض."
+      },
+      {
+        "en": "We agreed on a lower price because I could collect it the same afternoon.",
+        "ar": "اتفقنا على سعر أقل لأنني استطعت استلامه بعد ظهر اليوم نفسه."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Seller",
+        "en": "I’m asking 1,500 for the desk because it’s hardly been used.",
+        "ar": "البائع: أطلب 1500 مقابل المكتب لأنه لم يُستخدم إلا قليلًا."
+      },
+      {
+        "who": "Buyer",
+        "en": "It looks good, but I’ll also have to pay for transport. Would you accept 1,300?",
+        "ar": "المشتري: يبدو جيدًا، لكنني سأدفع أيضًا تكلفة النقل. هل تقبل 1300؟"
+      },
+      {
+        "who": "Seller",
+        "en": "If you collect it today, we can agree on that.",
+        "ar": "البائع: إذا استلمته اليوم، يمكننا الاتفاق على ذلك."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "Would you consider…?",
+        "ar": "هل يمكن أن تفكر في…؟",
+        "use": "لتقديم عرض تفاوضي مهذب."
+      },
+      {
+        "en": "flexible price",
+        "ar": "سعر قابل للتفاوض",
+        "use": "The seller said the price was flexible."
+      },
+      {
+        "en": "collect in person",
+        "ar": "يستلم بنفسه",
+        "use": "I can collect the item in person."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What helped the buyer negotiate a lower price?",
+        "example": "Try using What helped the buyer negotiate a lower price? in a sentence."
+      },
+      {
+        "en": "They made a reasonable offer and offered to collect the desk that day.",
+        "example": "Try using They made a reasonable offer and offered to collect the desk that day. in a sentence."
+      },
+      {
+        "en": "They criticised the seller personally.",
+        "example": "Try using They criticised the seller personally. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "They refused to discuss any price.",
+        "options": [
+          0,
+          "Role-play negotiating a price for a second-hand item.",
+          "Write a short dialogue in which a buyer makes a polite counter-offer."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "topicId": 6,
+    "title": "اتخاذ قرار شراء مدروس",
+    "scene": "تختار حاسوبًا للدراسة بين جهازين مختلفين في السعر والضمان.",
+    "story": [
+      {
+        "en": "One laptop was cheaper, but it had less memory and only a short warranty.",
+        "ar": "كان أحد الحاسوبين المحمولين أرخص، لكنه يملك ذاكرة أقل وضمانًا قصيرًا فقط."
+      },
+      {
+        "en": "I compared the specifications and checked whether the more expensive model could handle the software I needed.",
+        "ar": "قارنت المواصفات وتحققت مما إذا كان الطراز الأغلى يستطيع تشغيل البرامج التي أحتاج إليها."
+      },
+      {
+        "en": "I chose the second laptop because the longer warranty and better performance justified the extra cost.",
+        "ar": "اخترت الحاسوب الثاني لأن الضمان الأطول والأداء الأفضل يبرران التكلفة الإضافية."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "The first laptop is much cheaper. Why not buy that one?",
+        "ar": "الصديق: الحاسوب الأول أرخص بكثير. لماذا لا تشتريه؟"
+      },
+      {
+        "who": "Buyer",
+        "en": "I considered it, but its memory may not be enough for my course.",
+        "ar": "المشتري: فكرت في ذلك، لكن ذاكرته قد لا تكفي لدورتي."
+      },
+      {
+        "who": "Friend",
+        "en": "So the warranty and performance mattered more to you?",
+        "ar": "الصديق: إذن كان الضمان والأداء أهم بالنسبة إليك؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "value for money",
+        "ar": "قيمة مقابل المال",
+        "use": "The second model offers better value for money."
+      },
+      {
+        "en": "warranty",
+        "ar": "ضمان",
+        "use": "The warranty covers repairs for two years."
+      },
+      {
+        "en": "specifications",
+        "ar": "مواصفات",
+        "use": "Compare the specifications before buying."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did the buyer choose the more expensive laptop?",
+        "example": "Try using Why did the buyer choose the more expensive laptop? in a sentence."
+      },
+      {
+        "en": "Its performance and longer warranty suited their needs.",
+        "example": "Try using Its performance and longer warranty suited their needs. in a sentence."
+      },
+      {
+        "en": "It had the most attractive colour.",
+        "example": "Try using It had the most attractive colour. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The shop assistant insisted on it.",
+        "options": [
+          0,
+          "Compare two products and explain which offers better value.",
+          "Write a short product comparison using price, features, and warranty."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "topicId": 6,
+    "title": "إرجاع منتج أو استبداله",
+    "scene": "تشتري سماعات لا تعمل بصورة صحيحة وتطلب استبدالها.",
+    "story": [
+      {
+        "en": "The headphones connected to my phone, but the sound kept cutting out.",
+        "ar": "اتصلت سماعات الرأس بهاتفي، لكن الصوت كان ينقطع باستمرار."
+      },
+      {
+        "en": "I tested them with another device and checked the return policy before visiting the shop.",
+        "ar": "اختبرتها مع جهاز آخر وراجعت سياسة الإرجاع قبل زيارة المتجر."
+      },
+      {
+        "en": "The shop assistant confirmed the fault and offered a replacement rather than a refund.",
+        "ar": "أكد موظف المتجر وجود العطل وعرض الاستبدال بدلًا من استرداد المال."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Assistant",
+        "en": "Is there a particular problem with the headphones?",
+        "ar": "الموظف: هل توجد مشكلة محددة في سماعات الرأس؟"
+      },
+      {
+        "who": "Customer",
+        "en": "The sound cuts out even when I’m close to the phone.",
+        "ar": "العميل: ينقطع الصوت حتى عندما أكون قريبًا من الهاتف."
+      },
+      {
+        "who": "Assistant",
+        "en": "We can replace them today. Please keep the receipt for your records.",
+        "ar": "الموظف: يمكننا استبدالهما اليوم. يرجى الاحتفاظ بالإيصال لسجلاتك."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I’d like to request a replacement.",
+        "ar": "أود طلب الاستبدال.",
+        "use": "لطلب منتج بديل."
+      },
+      {
+        "en": "proof of purchase",
+        "ar": "إثبات الشراء",
+        "use": "You may need proof of purchase to return the item."
+      },
+      {
+        "en": "faulty",
+        "ar": "معيب",
+        "use": "The shop replaced the faulty charger."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the customer do before visiting the shop?",
+        "example": "Try using What did the customer do before visiting the shop? in a sentence."
+      },
+      {
+        "en": "Tested the headphones with another device and checked the return policy.",
+        "example": "Try using Tested the headphones with another device and checked the return policy. in a sentence."
+      },
+      {
+        "en": "Threw away the receipt.",
+        "example": "Try using Threw away the receipt. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Bought another pair without checking the problem.",
+        "options": [
+          0,
+          "Explain why you want to return or replace a product.",
+          "Write a short message requesting a replacement for a faulty item."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "topicId": 7,
+    "title": "التحقق من خبر متداول",
+    "scene": "يرسل صديق خبرًا مثيرًا في مجموعة عائلية وتريد التأكد منه قبل مشاركته.",
+    "story": [
+      {
+        "en": "A message in our family group claimed that schools would close the next day.",
+        "ar": "زعم منشور في مجموعة العائلة أن المدارس ستغلق في اليوم التالي."
+      },
+      {
+        "en": "Before forwarding it, I checked the education ministry’s website and two reliable news sources.",
+        "ar": "قبل إعادة إرساله، راجعت موقع وزارة التعليم ومصدرين إخباريين موثوقين."
+      },
+      {
+        "en": "The announcement turned out to be old, so I shared the official update instead.",
+        "ar": "اتضح أن الإعلان قديم، لذلك شاركت التحديث الرسمي بدلًا منه."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "Have you seen this announcement? Everyone is sharing it.",
+        "ar": "الصديق: هل رأيت هذا الإعلان؟ الجميع يشاركه."
+      },
+      {
+        "who": "You",
+        "en": "I checked the official website. It was posted last year, not today.",
+        "ar": "أنت: راجعت الموقع الرسمي. نُشر العام الماضي وليس اليوم."
+      },
+      {
+        "who": "Friend",
+        "en": "Thanks for checking. I’ll delete my message.",
+        "ar": "الصديق: شكرًا للتحقق. سأحذف رسالتي."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "check the source",
+        "ar": "يتحقق من المصدر",
+        "use": "Always check the source before sharing a claim."
+      },
+      {
+        "en": "out of date",
+        "ar": "قديم وغير محدث",
+        "use": "The information is out of date."
+      },
+      {
+        "en": "official statement",
+        "ar": "بيان رسمي",
+        "use": "The ministry published an official statement."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "How did the writer discover the announcement was old?",
+        "example": "Try using How did the writer discover the announcement was old? in a sentence."
+      },
+      {
+        "en": "By checking the official website and reliable news sources.",
+        "example": "Try using By checking the official website and reliable news sources. in a sentence."
+      },
+      {
+        "en": "By asking how many people had shared it.",
+        "example": "Try using By asking how many people had shared it. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "By trusting the message’s headline.",
+        "options": [
+          0,
+          "Explain how you would verify a surprising online claim.",
+          "Write a short reply telling a friend why a source should be checked."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "topicId": 7,
+    "title": "مناقشة الخصوصية الرقمية",
+    "scene": "يريد تطبيق جديد الوصول إلى جهات الاتصال والموقع دون حاجة واضحة.",
+    "story": [
+      {
+        "en": "A new photo app asked for access to my contacts and location.",
+        "ar": "طلب تطبيق صور جديد الوصول إلى جهات اتصالي وموقعي."
+      },
+      {
+        "en": "I checked the permissions and realised that neither was necessary for editing pictures.",
+        "ar": "راجعت الأذونات وأدركت أن أيًا منهما ليس ضروريًا لتعديل الصور."
+      },
+      {
+        "en": "I denied those permissions and chose an app that collected less personal information.",
+        "ar": "رفضت تلك الأذونات واخترت تطبيقًا يجمع معلومات شخصية أقل."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "Why didn’t you allow the app to access your contacts?",
+        "ar": "الصديق: لماذا لم تسمح للتطبيق بالوصول إلى جهات اتصالك؟"
+      },
+      {
+        "who": "User",
+        "en": "It doesn’t need them to edit photos, so I prefer to keep that information private.",
+        "ar": "المستخدم: لا يحتاج إليها لتعديل الصور، لذلك أفضل إبقاء تلك المعلومات خاصة."
+      },
+      {
+        "who": "Friend",
+        "en": "That makes sense. I should review my app permissions too.",
+        "ar": "الصديق: هذا منطقي. ينبغي أن أراجع أذونات تطبيقاتي أيضًا."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "grant access",
+        "ar": "يمنح حق الوصول",
+        "use": "Only grant access when it is necessary."
+      },
+      {
+        "en": "privacy settings",
+        "ar": "إعدادات الخصوصية",
+        "use": "Review your privacy settings regularly."
+      },
+      {
+        "en": "personal data",
+        "ar": "بيانات شخصية",
+        "use": "Avoid sharing personal data with unknown services."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did the user deny access?",
+        "example": "Try using Why did the user deny access? in a sentence."
+      },
+      {
+        "en": "The requested information was not needed for the app’s main function.",
+        "example": "Try using The requested information was not needed for the app’s main function. in a sentence."
+      },
+      {
+        "en": "The app was too expensive.",
+        "example": "Try using The app was too expensive. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The user wanted to stop editing photos.",
+        "options": [
+          0,
+          "Explain which permissions an app should have and why.",
+          "Write three practical tips for protecting personal information online."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "topicId": 7,
+    "title": "حل مشكلة تقنية",
+    "scene": "يتوقف برنامج الاجتماع عن التقاط صوتك قبل عرض مهم.",
+    "story": [
+      {
+        "en": "My microphone worked during the test, but it stopped responding when the meeting began.",
+        "ar": "عمل الميكروفون أثناء الاختبار، لكنه توقف عن الاستجابة عندما بدأ الاجتماع."
+      },
+      {
+        "en": "I checked the cable, selected the correct input device, and restarted the application.",
+        "ar": "تحققت من الكابل، واخترت جهاز الإدخال الصحيح، وأعدت تشغيل التطبيق."
+      },
+      {
+        "en": "The sound returned after I allowed the browser to use the microphone again.",
+        "ar": "عاد الصوت بعد أن سمحت للمتصفح باستخدام الميكروفون مرة أخرى."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Colleague",
+        "en": "We can’t hear you. Can you check your microphone?",
+        "ar": "الزميل: لا نستطيع سماعك. هل يمكنك فحص الميكروفون؟"
+      },
+      {
+        "who": "You",
+        "en": "I’m checking the input settings now. Give me a moment.",
+        "ar": "أنت: أراجع إعدادات الإدخال الآن. أمهلني لحظة."
+      },
+      {
+        "who": "Colleague",
+        "en": "No problem. We’ll wait before starting the presentation.",
+        "ar": "الزميل: لا مشكلة. سننتظر قبل بدء العرض."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "troubleshoot a problem",
+        "ar": "يستكشف سبب مشكلة",
+        "use": "We tried to troubleshoot the connection problem."
+      },
+      {
+        "en": "input device",
+        "ar": "جهاز إدخال",
+        "use": "Choose the correct input device."
+      },
+      {
+        "en": "restart the application",
+        "ar": "يعيد تشغيل التطبيق",
+        "use": "Restart the application after changing its settings."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What solved the microphone problem?",
+        "example": "Try using What solved the microphone problem? in a sentence."
+      },
+      {
+        "en": "Allowing the browser to use the microphone again.",
+        "example": "Try using Allowing the browser to use the microphone again. in a sentence."
+      },
+      {
+        "en": "Buying a new computer immediately.",
+        "example": "Try using Buying a new computer immediately. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Turning off the meeting.",
+        "options": [
+          0,
+          "Describe a technical problem and the steps you would take to solve it.",
+          "Write clear instructions for fixing a common audio problem."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "topicId": 7,
+    "title": "مراجعة تطبيق أو خدمة",
+    "scene": "تكتب مراجعة لتطبيق يساعد على تنظيم المهام اليومية.",
+    "story": [
+      {
+        "en": "The app has a simple design and makes it easy to organise tasks by project.",
+        "ar": "للتطبيق تصميم بسيط ويسهّل تنظيم المهام حسب المشروع."
+      },
+      {
+        "en": "However, notifications arrive too frequently, and the free version has limited storage.",
+        "ar": "لكن الإشعارات تصل كثيرًا، كما أن النسخة المجانية ذات مساحة تخزين محدودة."
+      },
+      {
+        "en": "I would recommend it to students who need a basic planner, but not to teams managing large projects.",
+        "ar": "أنصح به الطلاب الذين يحتاجون إلى مخطط بسيط، لكن ليس للفرق التي تدير مشروعات كبيرة."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Reader",
+        "en": "Would you recommend this app for a small team?",
+        "ar": "القارئ: هل تنصح بهذا التطبيق لفريق صغير؟"
+      },
+      {
+        "who": "Reviewer",
+        "en": "Yes, if the team only needs simple task lists and reminders.",
+        "ar": "المراجع: نعم، إذا كان الفريق يحتاج فقط إلى قوائم مهام وتذكيرات بسيطة."
+      },
+      {
+        "who": "Reader",
+        "en": "What is its biggest weakness?",
+        "ar": "القارئ: ما أكبر نقطة ضعف فيه؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "easy to navigate",
+        "ar": "سهل الاستخدام والتنقل",
+        "use": "The menus are easy to navigate."
+      },
+      {
+        "en": "drawback",
+        "ar": "عيب",
+        "use": "The main drawback is the limited storage."
+      },
+      {
+        "en": "overall rating",
+        "ar": "التقييم العام",
+        "use": "My overall rating is four stars."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Who would benefit most from the app?",
+        "example": "Try using Who would benefit most from the app? in a sentence."
+      },
+      {
+        "en": "Students who need a basic planner.",
+        "example": "Try using Students who need a basic planner. in a sentence."
+      },
+      {
+        "en": "Large teams managing complex projects.",
+        "example": "Try using Large teams managing complex projects. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "People who need unlimited storage for free.",
+        "options": [
+          0,
+          "Review a digital service by describing its strengths and weaknesses.",
+          "Write a balanced review of an app you have used."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "topicId": 7,
+    "title": "التعامل مع اختلاف الآراء عبر الإنترنت",
+    "scene": "تختلف مع تعليق في منتدى دون تحويل النقاش إلى هجوم شخصي.",
+    "story": [
+      {
+        "en": "A user posted that online courses were always less effective than classroom lessons.",
+        "ar": "نشر أحد المستخدمين أن الدورات عبر الإنترنت أقل فاعلية دائمًا من الدروس الحضورية."
+      },
+      {
+        "en": "I disagreed because I had learned practical skills online, but I recognised that some learners need face-to-face support.",
+        "ar": "اختلفت معه لأنني تعلمت مهارات عملية عبر الإنترنت، لكنني أدركت أن بعض المتعلمين يحتاجون إلى دعم مباشر."
+      },
+      {
+        "en": "I explained my experience and asked what had made online learning difficult for them.",
+        "ar": "شرحت تجربتي وسألت ما الذي جعل التعلم عبر الإنترنت صعبًا بالنسبة إليهم."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "User A",
+        "en": "Online courses can never replace a real classroom.",
+        "ar": "المستخدم أ: لا يمكن للدورات عبر الإنترنت أن تحل محل الفصل الحقيقي أبدًا."
+      },
+      {
+        "who": "User B",
+        "en": "I see your point, but online courses worked well for me when I needed flexibility.",
+        "ar": "المستخدم ب: أفهم وجهة نظرك، لكن الدورات عبر الإنترنت نجحت معي عندما احتجت إلى المرونة."
+      },
+      {
+        "who": "User A",
+        "en": "Perhaps it depends on the subject and the learner.",
+        "ar": "المستخدم أ: ربما يعتمد الأمر على المادة والمتعلم."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I see your point, but…",
+        "ar": "أفهم وجهة نظرك، لكن…",
+        "use": "للاختلاف باحترام."
+      },
+      {
+        "en": "from my experience",
+        "ar": "من واقع تجربتي",
+        "use": "From my experience, short lessons are easier to follow."
+      },
+      {
+        "en": "respectful discussion",
+        "ar": "نقاش محترم",
+        "use": "A respectful discussion can change opinions."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "How did User B disagree respectfully?",
+        "example": "Try using How did User B disagree respectfully? in a sentence."
+      },
+      {
+        "en": "They shared personal experience and recognised another point of view.",
+        "example": "Try using They shared personal experience and recognised another point of view. in a sentence."
+      },
+      {
+        "en": "They insulted the other user.",
+        "example": "Try using They insulted the other user. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "They repeated the same claim without reasons.",
+        "options": [
+          0,
+          "Respond politely to an opinion you disagree with online.",
+          "Write a short balanced comment about the advantages and limits of online learning."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "topicId": 8,
+    "title": "تنظيم مناسبة مشتركة",
+    "scene": "تنظم مجموعة أصدقاء حفلًا صغيرًا وتحتاج إلى توزيع المهام والميزانية.",
+    "story": [
+      {
+        "en": "We wanted to organise a farewell dinner without asking one person to do everything.",
+        "ar": "أردنا تنظيم عشاء وداع دون أن نطلب من شخص واحد القيام بكل شيء."
+      },
+      {
+        "en": "We agreed on a budget, chose a restaurant, and divided tasks such as invitations and transport.",
+        "ar": "اتفقنا على ميزانية، واخترنا مطعمًا، ووزعنا المهام مثل الدعوات والمواصلات."
+      },
+      {
+        "en": "Because everyone knew their responsibility, the evening went smoothly.",
+        "ar": "لأن الجميع عرف مسؤوليته، سارت الأمسية بسلاسة."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Mariam",
+        "en": "Who can contact the restaurant and confirm the number of guests?",
+        "ar": "مريم: من يستطيع التواصل مع المطعم وتأكيد عدد الضيوف؟"
+      },
+      {
+        "who": "Hany",
+        "en": "I can do that. Could someone else organise the invitations?",
+        "ar": "هاني: يمكنني ذلك. هل يستطيع شخص آخر تنظيم الدعوات؟"
+      },
+      {
+        "who": "Mariam",
+        "en": "I’ll prepare the list and share it with everyone tonight.",
+        "ar": "مريم: سأعد القائمة وأشاركها مع الجميع الليلة."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "take responsibility for",
+        "ar": "يتولى مسؤولية",
+        "use": "I’ll take responsibility for the invitations."
+      },
+      {
+        "en": "split the cost",
+        "ar": "يقسم التكلفة",
+        "use": "We agreed to split the cost equally."
+      },
+      {
+        "en": "make arrangements",
+        "ar": "يرتب",
+        "use": "She made arrangements with the restaurant."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did the evening go smoothly?",
+        "example": "Try using Why did the evening go smoothly? in a sentence."
+      },
+      {
+        "en": "The group agreed on a budget and divided the tasks.",
+        "example": "Try using The group agreed on a budget and divided the tasks. in a sentence."
+      },
+      {
+        "en": "One person organised everything alone.",
+        "example": "Try using One person organised everything alone. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "They changed the plan at the last minute.",
+        "options": [
+          0,
+          "Plan a small event and assign responsibilities to three people.",
+          "Write a message confirming an event plan, budget, and tasks."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "topicId": 8,
+    "title": "الاعتذار عن موقف محرج",
+    "scene": "تنسى الرد على دعوة صديق وتحتاج إلى الاعتذار دون اختلاق أعذار.",
+    "story": [
+      {
+        "en": "I promised to reply to my friend’s invitation, but a busy week made me forget.",
+        "ar": "وعدت بالرد على دعوة صديقي، لكن أسبوعًا مزدحمًا جعلني أنسى."
+      },
+      {
+        "en": "When I noticed the message, I apologised directly instead of pretending I had not seen it.",
+        "ar": "عندما لاحظت الرسالة، اعتذرت مباشرة بدلًا من التظاهر بأنني لم أرها."
+      },
+      {
+        "en": "My friend appreciated the honest apology, and we arranged another date.",
+        "ar": "قدّر صديقي الاعتذار الصادق وحددنا موعدًا آخر."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "I wasn’t sure whether you were coming on Saturday.",
+        "ar": "الصديق: لم أكن متأكدًا مما إذا كنت ستأتي يوم السبت."
+      },
+      {
+        "who": "You",
+        "en": "I’m sorry I didn’t reply. I should have let you know earlier.",
+        "ar": "أنت: أعتذر لأنني لم أرد. كان ينبغي أن أخبرك مبكرًا."
+      },
+      {
+        "who": "Friend",
+        "en": "It’s okay. Are you free next weekend?",
+        "ar": "الصديق: لا بأس. هل أنت متفرغ في عطلة الأسبوع القادمة؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I should have…",
+        "ar": "كان ينبغي أن…",
+        "use": "لتحمل مسؤولية ما لم تفعله."
+      },
+      {
+        "en": "I apologise for…",
+        "ar": "أعتذر عن…",
+        "use": "لصياغة اعتذار واضح."
+      },
+      {
+        "en": "make it up to someone",
+        "ar": "يعوض شخصًا",
+        "use": "I’d like to make it up to you."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What made the apology effective?",
+        "example": "Try using What made the apology effective? in a sentence."
+      },
+      {
+        "en": "It was direct and accepted responsibility without inventing an excuse.",
+        "example": "Try using It was direct and accepted responsibility without inventing an excuse. in a sentence."
+      },
+      {
+        "en": "It blamed the friend for sending a message.",
+        "example": "Try using It blamed the friend for sending a message. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "It ignored the missed invitation.",
+        "options": [
+          0,
+          "Apologise for forgetting an arrangement and suggest a way forward.",
+          "Write a sincere apology message for a delayed reply."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "topicId": 8,
+    "title": "التعبير عن الامتنان",
+    "scene": "يشكرك زميل على مساعدتك له خلال فترة تدريب صعبة.",
+    "story": [
+      {
+        "en": "My colleague was struggling with a new reporting system, so I showed her how I used it.",
+        "ar": "كانت زميلتي تواجه صعوبة مع نظام التقارير الجديد، فأريتها كيف أستخدمه."
+      },
+      {
+        "en": "A few weeks later, she told me that the guidance had saved her time and reduced her stress.",
+        "ar": "بعد بضعة أسابيع، أخبرتني أن الإرشادات وفرت وقتها وقللت توترها."
+      },
+      {
+        "en": "Her message reminded me that small acts of support can make a real difference.",
+        "ar": "ذكرتني رسالتها بأن أعمال الدعم الصغيرة يمكن أن تحدث فرقًا حقيقيًا."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Colleague",
+        "en": "I wanted to thank you for helping me with the system.",
+        "ar": "الزميلة: أردت أن أشكرك على مساعدتي في استخدام النظام."
+      },
+      {
+        "who": "You",
+        "en": "You’re very welcome. I’m glad the steps were useful.",
+        "ar": "أنت: على الرحب والسعة. يسعدني أن الخطوات كانت مفيدة."
+      },
+      {
+        "who": "Colleague",
+        "en": "They made the whole process much easier.",
+        "ar": "الزميلة: لقد جعلت العملية كلها أسهل بكثير."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I really appreciate…",
+        "ar": "أقدّر حقًا…",
+        "use": "للتعبير عن امتنان محدد."
+      },
+      {
+        "en": "make a difference",
+        "ar": "يُحدث فرقًا",
+        "use": "Your advice made a difference."
+      },
+      {
+        "en": "support",
+        "ar": "دعم",
+        "use": "The team offered support during the change."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the colleague say the help had done?",
+        "example": "Try using What did the colleague say the help had done? in a sentence."
+      },
+      {
+        "en": "It saved time and reduced stress.",
+        "example": "Try using It saved time and reduced stress. in a sentence."
+      },
+      {
+        "en": "It made the system more expensive.",
+        "example": "Try using It made the system more expensive. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "It removed the need for training.",
+        "options": [
+          0,
+          "Thank someone for a specific action and explain its effect.",
+          "Write a short thank-you note to someone who supported you."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "topicId": 8,
+    "title": "التطوع في المجتمع",
+    "scene": "تشارك في حملة محلية لتعليم الأطفال أساسيات استخدام الحاسوب.",
+    "story": [
+      {
+        "en": "Our community centre needed volunteers for a weekend digital-skills programme.",
+        "ar": "احتاج مركزنا المجتمعي إلى متطوعين لبرنامج مهارات رقمية في عطلة الأسبوع."
+      },
+      {
+        "en": "I helped children practise typing and showed them how to search for information safely.",
+        "ar": "ساعدت الأطفال على التدرب على الكتابة ووضحت لهم كيفية البحث عن المعلومات بأمان."
+      },
+      {
+        "en": "The children became more confident, and the organisers asked us to run another session.",
+        "ar": "أصبح الأطفال أكثر ثقة، وطلب منا المنظمون إقامة جلسة أخرى."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Organiser",
+        "en": "Would you be able to help with the next workshop?",
+        "ar": "المنظم: هل يمكنك المساعدة في ورشة العمل القادمة؟"
+      },
+      {
+        "who": "Volunteer",
+        "en": "Yes. I can prepare a short activity about safe searching.",
+        "ar": "المتطوع: نعم. يمكنني إعداد نشاط قصير عن البحث الآمن."
+      },
+      {
+        "who": "Organiser",
+        "en": "That would be very useful. Thank you for giving your time.",
+        "ar": "المنظم: سيكون ذلك مفيدًا جدًا. شكرًا لتخصيص وقتك."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "give your time",
+        "ar": "يخصص وقته",
+        "use": "Many residents give their time to local projects."
+      },
+      {
+        "en": "community centre",
+        "ar": "مركز مجتمعي",
+        "use": "The community centre offers free classes."
+      },
+      {
+        "en": "volunteer",
+        "ar": "متطوع",
+        "use": "Each volunteer supported a small group."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the volunteer teach the children?",
+        "example": "Try using What did the volunteer teach the children? in a sentence."
+      },
+      {
+        "en": "Typing skills and safe ways to search for information.",
+        "example": "Try using Typing skills and safe ways to search for information. in a sentence."
+      },
+      {
+        "en": "How to buy a new computer.",
+        "example": "Try using How to buy a new computer. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How to create social media accounts.",
+        "options": [
+          0,
+          "Describe a volunteer activity that could help your community.",
+          "Write a short invitation encouraging people to volunteer."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "topicId": 8,
+    "title": "مناقشة حدود شخصية",
+    "scene": "تطلب منك مجموعة زملاء مشاركة رقمك الشخصي في مجموعة عامة، لكنك تفضل الفصل بين العمل والحياة الخاصة.",
+    "story": [
+      {
+        "en": "My colleagues created a social group and asked everyone to share personal phone numbers.",
+        "ar": "أنشأ زملائي مجموعة اجتماعية وطلبوا من الجميع مشاركة أرقام هواتفهم الشخصية."
+      },
+      {
+        "en": "I wanted to stay friendly, but I preferred to keep my private number separate from work groups.",
+        "ar": "أردت الحفاظ على الود، لكنني فضلت إبقاء رقمي الخاص منفصلًا عن مجموعات العمل."
+      },
+      {
+        "en": "I explained my preference and suggested using the company chat for work messages.",
+        "ar": "شرحت تفضيلي واقترحت استخدام محادثة الشركة للرسائل المتعلقة بالعمل."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Colleague",
+        "en": "Could you add your personal number to the group?",
+        "ar": "الزميل: هل يمكنك إضافة رقمك الشخصي إلى المجموعة؟"
+      },
+      {
+        "who": "You",
+        "en": "I’d rather keep my personal number private, but I’m happy to use the work chat.",
+        "ar": "أنت: أفضل إبقاء رقمي الشخصي خاصًا، لكن يسعدني استخدام محادثة العمل."
+      },
+      {
+        "who": "Colleague",
+        "en": "That’s completely fine. I’ll send the work updates there.",
+        "ar": "الزميل: لا مشكلة إطلاقًا. سأرسل تحديثات العمل هناك."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I’d prefer to…",
+        "ar": "أفضل أن…",
+        "use": "للتعبير عن تفضيل شخصي بهدوء."
+      },
+      {
+        "en": "personal boundary",
+        "ar": "حد شخصي",
+        "use": "It is healthy to communicate a personal boundary."
+      },
+      {
+        "en": "private information",
+        "ar": "معلومات خاصة",
+        "use": "Do not share private information without a reason."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "How did the speaker respond?",
+        "example": "Try using How did the speaker respond? in a sentence."
+      },
+      {
+        "en": "They stated a preference and offered a practical alternative.",
+        "example": "Try using They stated a preference and offered a practical alternative. in a sentence."
+      },
+      {
+        "en": "They criticised the group members.",
+        "example": "Try using They criticised the group members. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "They left the workplace chat.",
+        "options": [
+          0,
+          "Practise politely saying no while offering another option.",
+          "Write a short message explaining a personal boundary respectfully."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "topicId": 9,
+    "title": "مناقشة تقليل النفايات",
+    "scene": "تقترح على سكان الحي تقليل استخدام الأكواب البلاستيكية في الفعاليات.",
+    "story": [
+      {
+        "en": "Our neighbourhood events produced large bags of disposable cups after each weekend.",
+        "ar": "كانت فعاليات حيّنا تنتج أكياسًا كبيرة من الأكواب التي تستخدم لمرة واحدة بعد كل عطلة أسبوع."
+      },
+      {
+        "en": "I suggested providing reusable cups and placing clearly labelled recycling bins near the serving area.",
+        "ar": "اقترحت توفير أكواب قابلة لإعادة الاستخدام ووضع صناديق إعادة تدوير واضحة قرب مكان التقديم."
+      },
+      {
+        "en": "The organisers agreed to test the idea at the next event and compare the amount of waste.",
+        "ar": "وافق المنظمون على تجربة الفكرة في الفعالية القادمة ومقارنة كمية النفايات."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Resident",
+        "en": "How can we reduce the rubbish after community events?",
+        "ar": "أحد السكان: كيف يمكننا تقليل القمامة بعد الفعاليات المجتمعية؟"
+      },
+      {
+        "who": "You",
+        "en": "We could use reusable cups and make recycling points easier to find.",
+        "ar": "أنت: يمكننا استخدام أكواب قابلة لإعادة الاستخدام وجعل نقاط إعادة التدوير أسهل في العثور عليها."
+      },
+      {
+        "who": "Resident",
+        "en": "Let’s try it next weekend and see whether it works.",
+        "ar": "أحد السكان: لنجرب ذلك في عطلة الأسبوع القادمة ونرى إن كان سينجح."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "single-use",
+        "ar": "يستخدم لمرة واحدة",
+        "use": "Single-use cups create unnecessary waste."
+      },
+      {
+        "en": "reusable",
+        "ar": "قابل لإعادة الاستخدام",
+        "use": "Reusable bottles reduce plastic waste."
+      },
+      {
+        "en": "recycling point",
+        "ar": "نقطة إعادة تدوير",
+        "use": "Put the bins near the recycling point."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the organisers agree to do?",
+        "example": "Try using What did the organisers agree to do? in a sentence."
+      },
+      {
+        "en": "Test reusable cups and recycling bins at the next event.",
+        "example": "Try using Test reusable cups and recycling bins at the next event. in a sentence."
+      },
+      {
+        "en": "Cancel all neighbourhood events.",
+        "example": "Try using Cancel all neighbourhood events. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ask visitors to bring disposable cups.",
+        "options": [
+          0,
+          "Suggest two ways to reduce waste at a local event.",
+          "Write a short proposal for a cleaner community event."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "topicId": 9,
+    "title": "اقتراح تحسين للمواصلات",
+    "scene": "تلاحظ أن محطة الحافلات القريبة تفتقر إلى مظلة ومعلومات المواعيد.",
+    "story": [
+      {
+        "en": "People often waited in the sun because the bus stop had no shelter or timetable.",
+        "ar": "كان الناس ينتظرون غالبًا تحت الشمس لأن موقف الحافلات لا يحتوي على مظلة أو جدول مواعيد."
+      },
+      {
+        "en": "I collected comments from regular passengers and sent a short proposal to the local council.",
+        "ar": "جمعت آراء الركاب المعتادين وأرسلت مقترحًا قصيرًا إلى المجلس المحلي."
+      },
+      {
+        "en": "The council replied that it would review the location during its next transport inspection.",
+        "ar": "رد المجلس بأنه سيراجع الموقع خلال فحص النقل القادم."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Passenger",
+        "en": "Do you think the council will improve this stop?",
+        "ar": "الراكب: هل تعتقد أن المجلس سيحسن هذا الموقف؟"
+      },
+      {
+        "who": "You",
+        "en": "I hope so. Several passengers have asked for a shelter and a clear timetable.",
+        "ar": "أنت: آمل ذلك. طلب عدة ركاب مظلة وجدولًا واضحًا."
+      },
+      {
+        "who": "Passenger",
+        "en": "It would make waiting much easier, especially for older people.",
+        "ar": "الراكب: سيجعل ذلك الانتظار أسهل بكثير، خاصة لكبار السن."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "public transport",
+        "ar": "مواصلات عامة",
+        "use": "Reliable public transport benefits the whole area."
+      },
+      {
+        "en": "shelter",
+        "ar": "مظلة انتظار",
+        "use": "The shelter protects passengers from the rain."
+      },
+      {
+        "en": "raise an issue",
+        "ar": "يثير مشكلة",
+        "use": "Residents raised the issue at a meeting."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the proposal request?",
+        "example": "Try using What did the proposal request? in a sentence."
+      },
+      {
+        "en": "A shelter and a clear timetable at the bus stop.",
+        "example": "Try using A shelter and a clear timetable at the bus stop. in a sentence."
+      },
+      {
+        "en": "A new road through the neighbourhood.",
+        "example": "Try using A new road through the neighbourhood. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Free taxis for every passenger.",
+        "options": [
+          0,
+          "Describe a transport problem and suggest a realistic improvement.",
+          "Write a short proposal to your local council about a bus stop."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "topicId": 9,
+    "title": "التحدث عن استهلاك الطاقة",
+    "scene": "تشرح لأسرتك كيف خفضتم فاتورة الكهرباء دون التأثير في الراحة.",
+    "story": [
+      {
+        "en": "Our electricity bill increased during the summer, so we looked for simple changes.",
+        "ar": "ارتفعت فاتورة الكهرباء خلال الصيف، لذلك بحثنا عن تغييرات بسيطة."
+      },
+      {
+        "en": "We adjusted the air conditioner, switched off unused lights, and washed clothes at cooler times.",
+        "ar": "ضبطنا المكيف، وأطفأنا الأضواء غير المستخدمة، وغسلنا الملابس في أوقات أكثر اعتدالًا."
+      },
+      {
+        "en": "The next bill was lower, and the house remained comfortable.",
+        "ar": "كانت الفاتورة التالية أقل، وظل المنزل مريحًا."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Brother",
+        "en": "Have the changes made any difference to the electricity bill?",
+        "ar": "الأخ: هل أحدثت التغييرات فرقًا في فاتورة الكهرباء؟"
+      },
+      {
+        "who": "You",
+        "en": "Yes. We use the air conditioner more carefully and switch off devices we aren’t using.",
+        "ar": "أنت: نعم. نستخدم المكيف بحرص أكبر ونطفئ الأجهزة التي لا نستخدمها."
+      },
+      {
+        "who": "Brother",
+        "en": "We should keep checking the bill each month.",
+        "ar": "الأخ: ينبغي أن نستمر في مراجعة الفاتورة كل شهر."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "energy consumption",
+        "ar": "استهلاك الطاقة",
+        "use": "Energy consumption often rises in hot weather."
+      },
+      {
+        "en": "switch off",
+        "ar": "يطفئ",
+        "use": "Switch off lights when you leave a room."
+      },
+      {
+        "en": "energy-efficient",
+        "ar": "موفر للطاقة",
+        "use": "Energy-efficient bulbs use less electricity."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What happened after the family changed its habits?",
+        "example": "Try using What happened after the family changed its habits? in a sentence."
+      },
+      {
+        "en": "The bill became lower while the home stayed comfortable.",
+        "example": "Try using The bill became lower while the home stayed comfortable. in a sentence."
+      },
+      {
+        "en": "The family stopped using electricity completely.",
+        "example": "Try using The family stopped using electricity completely. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The bill increased because they used more devices.",
+        "options": [
+          0,
+          "Explain three ways a household can save energy.",
+          "Write a short set of energy-saving tips for your family."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "topicId": 9,
+    "title": "المشاركة في مبادرة محلية",
+    "scene": "تدعو الجيران إلى يوم لتنظيف مساحة خضراء مهملة.",
+    "story": [
+      {
+        "en": "A small park near our building had become full of litter and broken branches.",
+        "ar": "أصبحت حديقة صغيرة قرب مبنانا مليئة بالقمامة والأغصان المكسورة."
+      },
+      {
+        "en": "I spoke to neighbours and arranged a Saturday clean-up with gloves and rubbish bags.",
+        "ar": "تحدثت إلى الجيران ورتبت حملة تنظيف يوم السبت باستخدام القفازات وأكياس القمامة."
+      },
+      {
+        "en": "More people joined than we expected, and the local shop donated drinking water.",
+        "ar": "انضم عدد أكبر مما توقعنا، وتبرع المتجر المحلي بمياه الشرب."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Neighbour",
+        "en": "Do we need to bring our own cleaning equipment?",
+        "ar": "أحد الجيران: هل نحتاج إلى إحضار أدوات التنظيف الخاصة بنا؟"
+      },
+      {
+        "who": "You",
+        "en": "Bring gloves if you have them. We’ll provide bags and basic tools.",
+        "ar": "أنت: أحضر قفازات إن كانت لديك. سنوفر الأكياس والأدوات الأساسية."
+      },
+      {
+        "who": "Neighbour",
+        "en": "Great. I’ll invite two people from my building.",
+        "ar": "أحد الجيران: رائع. سأدعو شخصين من مبناي."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "take part in",
+        "ar": "يشارك في",
+        "use": "Many families took part in the clean-up."
+      },
+      {
+        "en": "local initiative",
+        "ar": "مبادرة محلية",
+        "use": "The local initiative improved the park."
+      },
+      {
+        "en": "donate supplies",
+        "ar": "يتبرع بمستلزمات",
+        "use": "The shop agreed to donate supplies."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What made the clean-up successful?",
+        "example": "Try using What made the clean-up successful? in a sentence."
+      },
+      {
+        "en": "Neighbours joined in and local businesses offered support.",
+        "example": "Try using Neighbours joined in and local businesses offered support. in a sentence."
+      },
+      {
+        "en": "The organisers worked without telling anyone.",
+        "example": "Try using The organisers worked without telling anyone. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The park was closed to the public.",
+        "options": [
+          0,
+          "Invite people to join a local community activity.",
+          "Write an announcement with the purpose, date, and items participants should bring."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "topicId": 9,
+    "title": "مقارنة حلول لمشكلة عامة",
+    "scene": "تناقش طريقتين لتخفيف الازدحام أمام مدرسة وقت الانصراف.",
+    "story": [
+      {
+        "en": "Traffic became very heavy outside the school because most parents arrived by car at the same time.",
+        "ar": "أصبحت حركة المرور كثيفة جدًا أمام المدرسة لأن معظم أولياء الأمور وصلوا بالسيارات في الوقت نفسه."
+      },
+      {
+        "en": "Some parents suggested widening the road, while others proposed a walking bus for nearby students.",
+        "ar": "اقترح بعض أولياء الأمور توسيع الطريق، بينما اقترح آخرون مجموعة مشي منظمة للطلاب القريبين."
+      },
+      {
+        "en": "We compared cost, safety, and likely results before recommending a small pilot scheme.",
+        "ar": "قارنّا التكلفة والسلامة والنتائج المتوقعة قبل التوصية بتجربة محدودة."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Parent A",
+        "en": "Widening the road would give cars more space.",
+        "ar": "ولي الأمر أ: توسيع الطريق سيمنح السيارات مساحة أكبر."
+      },
+      {
+        "who": "Parent B",
+        "en": "True, but it may be expensive. A supervised walking group could reduce the number of cars.",
+        "ar": "ولي الأمر ب: صحيح، لكنه قد يكون مكلفًا. يمكن لمجموعة مشي بإشراف أن تقلل عدد السيارات."
+      },
+      {
+        "who": "Parent A",
+        "en": "We could test the walking group for a month before making a bigger decision.",
+        "ar": "ولي الأمر أ: يمكننا تجربة مجموعة المشي لمدة شهر قبل اتخاذ قرار أكبر."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "one possible solution",
+        "ar": "أحد الحلول الممكنة",
+        "use": "One possible solution is to change the drop-off area."
+      },
+      {
+        "en": "long-term effect",
+        "ar": "أثر طويل الأمد",
+        "use": "Consider the long-term effect of each option."
+      },
+      {
+        "en": "pilot scheme",
+        "ar": "تجربة أولية",
+        "use": "The school launched a pilot scheme."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "Why did the group compare the options?",
+        "example": "Try using Why did the group compare the options? in a sentence."
+      },
+      {
+        "en": "To consider cost, safety, and likely results before deciding.",
+        "example": "Try using To consider cost, safety, and likely results before deciding. in a sentence."
+      },
+      {
+        "en": "To choose the most expensive option.",
+        "example": "Try using To choose the most expensive option. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "To avoid involving parents.",
+        "options": [
+          0,
+          "Compare two solutions to a local problem and recommend one.",
+          "Write a short comparison that includes benefits and possible disadvantages."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "topicId": 10,
+    "title": "رواية موقف غير متوقع",
+    "scene": "يتغير مسار رحلتك بسبب إغلاق مفاجئ للطريق، وتبحث عن بديل.",
+    "story": [
+      {
+        "en": "We were halfway to the airport when the driver received news of a road closure.",
+        "ar": "كنا في منتصف الطريق إلى المطار عندما تلقى السائق خبر إغلاق الطريق."
+      },
+      {
+        "en": "At first, we worried that we would miss the flight, but he checked a traffic app and found another route.",
+        "ar": "في البداية، خشينا أن تفوتنا الرحلة، لكنه راجع تطبيق المرور ووجد طريقًا بديلًا."
+      },
+      {
+        "en": "We arrived with enough time to check in, although the journey took longer than expected.",
+        "ar": "وصلنا مع وقت كافٍ لإنهاء إجراءات السفر، رغم أن الرحلة استغرقت وقتًا أطول من المتوقع."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "What happened on your way to the airport?",
+        "ar": "الصديق: ماذا حدث في طريقك إلى المطار؟"
+      },
+      {
+        "who": "You",
+        "en": "The main road was closed, so we had to take a longer route.",
+        "ar": "أنت: كان الطريق الرئيسي مغلقًا، لذلك اضطررنا إلى سلوك طريق أطول."
+      },
+      {
+        "who": "Friend",
+        "en": "Did you make it in time?",
+        "ar": "الصديق: هل وصلت في الوقت المناسب؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "all of a sudden",
+        "ar": "فجأة",
+        "use": "All of a sudden, the lights went out."
+      },
+      {
+        "en": "find an alternative",
+        "ar": "يجد بديلًا",
+        "use": "We found an alternative route."
+      },
+      {
+        "en": "in the end",
+        "ar": "في النهاية",
+        "use": "In the end, everything worked out."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "How did they deal with the road closure?",
+        "example": "Try using How did they deal with the road closure? in a sentence."
+      },
+      {
+        "en": "They checked traffic information and chose another route.",
+        "example": "Try using They checked traffic information and chose another route. in a sentence."
+      },
+      {
+        "en": "They waited for the road to reopen without checking.",
+        "example": "Try using They waited for the road to reopen without checking. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "They cancelled the flight immediately.",
+        "options": [
+          0,
+          "Tell a short story about an unexpected change and your response.",
+          "Write a story using first, then, however, and in the end."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "topicId": 10,
+    "title": "وصف قرار صعب",
+    "scene": "تختار بين قبول وظيفة أفضل أجرًا تتطلب الانتقال أو البقاء قرب الأسرة.",
+    "story": [
+      {
+        "en": "I received a job offer with a higher salary, but it was in another city.",
+        "ar": "تلقيت عرض عمل براتب أعلى، لكنه كان في مدينة أخرى."
+      },
+      {
+        "en": "I considered the cost of moving, the career opportunities, and the support I had near home.",
+        "ar": "فكرت في تكلفة الانتقال والفرص المهنية والدعم الذي أحصل عليه قرب منزلي."
+      },
+      {
+        "en": "After discussing it with my family, I decided to ask whether remote work was possible before accepting.",
+        "ar": "بعد مناقشة الأمر مع أسرتي، قررت السؤال عما إذا كان العمل عن بُعد ممكنًا قبل القبول."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "Have you decided whether to take the new job?",
+        "ar": "الصديق: هل قررت قبول الوظيفة الجديدة؟"
+      },
+      {
+        "who": "You",
+        "en": "Not yet. The opportunity is attractive, but moving would affect my family.",
+        "ar": "أنت: ليس بعد. الفرصة جذابة، لكن الانتقال سيؤثر في أسرتي."
+      },
+      {
+        "who": "Friend",
+        "en": "Perhaps you could negotiate a hybrid arrangement.",
+        "ar": "الصديق: ربما يمكنك التفاوض على نظام عمل هجين."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "weigh the options",
+        "ar": "يوازن بين الخيارات",
+        "use": "I need time to weigh the options."
+      },
+      {
+        "en": "career opportunity",
+        "ar": "فرصة مهنية",
+        "use": "The role offers a valuable career opportunity."
+      },
+      {
+        "en": "reach a decision",
+        "ar": "يتوصل إلى قرار",
+        "use": "We reached a decision after discussing the costs."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the speaker decide to do first?",
+        "example": "Try using What did the speaker decide to do first? in a sentence."
+      },
+      {
+        "en": "Ask whether remote work could be arranged before accepting.",
+        "example": "Try using Ask whether remote work could be arranged before accepting. in a sentence."
+      },
+      {
+        "en": "Reject the offer without asking questions.",
+        "example": "Try using Reject the offer without asking questions. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Move immediately without planning.",
+        "options": [
+          0,
+          "Describe a difficult decision and explain the factors you considered.",
+          "Write a paragraph comparing two choices and explaining your decision."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "topicId": 10,
+    "title": "التعبير عن خيبة أمل",
+    "scene": "لا يتم اختيارك لبرنامج تدريبي كنت تستعد له منذ أشهر.",
+    "story": [
+      {
+        "en": "I had prepared carefully for the training programme, but I was not selected.",
+        "ar": "استعددت بعناية للبرنامج التدريبي، لكن لم يتم اختياري."
+      },
+      {
+        "en": "I felt disappointed at first, especially because I had spent weeks preparing my application.",
+        "ar": "شعرت بخيبة أمل في البداية، خاصة أنني قضيت أسابيع في إعداد طلبي."
+      },
+      {
+        "en": "After reading the feedback, I noticed two areas I could improve before applying again.",
+        "ar": "بعد قراءة الملاحظات، لاحظت مجالين يمكنني تحسينهما قبل التقديم مرة أخرى."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Friend",
+        "en": "I heard back from the programme. How did it go?",
+        "ar": "الصديق: وصلني رد البرنامج. كيف سار الأمر؟"
+      },
+      {
+        "who": "You",
+        "en": "I wasn’t accepted this time. I’m disappointed, but the feedback was useful.",
+        "ar": "أنت: لم يتم قبولي هذه المرة. أشعر بخيبة أمل، لكن الملاحظات كانت مفيدة."
+      },
+      {
+        "who": "Friend",
+        "en": "I’m sorry. Are you thinking of applying again?",
+        "ar": "الصديق: يؤسفني ذلك. هل تفكر في التقديم مرة أخرى؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "I was hoping to…",
+        "ar": "كنت آمل أن…",
+        "use": "للتعبير عن توقع لم يتحقق."
+      },
+      {
+        "en": "feel disappointed",
+        "ar": "يشعر بخيبة أمل",
+        "use": "It is normal to feel disappointed after a setback."
+      },
+      {
+        "en": "constructive feedback",
+        "ar": "ملاحظات بناءة",
+        "use": "The feedback gave me a clear next step."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What did the speaker do after feeling disappointed?",
+        "example": "Try using What did the speaker do after feeling disappointed? in a sentence."
+      },
+      {
+        "en": "Read the feedback and identified areas to improve.",
+        "example": "Try using Read the feedback and identified areas to improve. in a sentence."
+      },
+      {
+        "en": "Stopped trying to develop the application.",
+        "example": "Try using Stopped trying to develop the application. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Blamed the selection team without evidence.",
+        "options": [
+          0,
+          "Describe a disappointment and explain how you responded to it.",
+          "Write a reflective paragraph about a setback and what you learned."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "topicId": 10,
+    "title": "مشاركة إنجاز شخصي",
+    "scene": "تتحدث عن إكمال أول مشروع مستقل بعد عدة محاولات.",
+    "story": [
+      {
+        "en": "My first attempts at freelance design did not attract many clients.",
+        "ar": "لم تجذب محاولاتي الأولى في التصميم المستقل كثيرًا من العملاء."
+      },
+      {
+        "en": "I improved my portfolio, asked former clients for feedback, and began describing my services more clearly.",
+        "ar": "حسنت معرض أعمالي، وطلبت ملاحظات من عملاء سابقين، وبدأت وصف خدماتي بوضوح أكبر."
+      },
+      {
+        "en": "A local business eventually hired me for a small project, which gave me confidence to continue.",
+        "ar": "استعانت بي شركة محلية في النهاية لتنفيذ مشروع صغير، مما منحني الثقة للاستمرار."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Colleague",
+        "en": "I saw your post about finishing your first independent project. Congratulations!",
+        "ar": "الزميل: رأيت منشورك عن إنهاء أول مشروع مستقل لك. تهانينا!"
+      },
+      {
+        "who": "You",
+        "en": "Thank you. It took a few attempts to find the right clients and explain my services.",
+        "ar": "أنت: شكرًا لك. احتجت إلى عدة محاولات للعثور على العملاء المناسبين وشرح خدماتي."
+      },
+      {
+        "who": "Colleague",
+        "en": "What helped you make progress?",
+        "ar": "الزميل: ما الذي ساعدك على إحراز تقدم؟"
+      }
+    ],
+    "expressions": [
+      {
+        "en": "reach a milestone",
+        "ar": "يحقق إنجازًا مرحليًا",
+        "use": "Finishing the course was an important milestone."
+      },
+      {
+        "en": "portfolio",
+        "ar": "معرض الأعمال",
+        "use": "My portfolio includes recent design projects."
+      },
+      {
+        "en": "build confidence",
+        "ar": "يبني الثقة",
+        "use": "Practice helped me build confidence."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What helped the speaker find clients?",
+        "example": "Try using What helped the speaker find clients? in a sentence."
+      },
+      {
+        "en": "Improving the portfolio and explaining the services more clearly.",
+        "example": "Try using Improving the portfolio and explaining the services more clearly. in a sentence."
+      },
+      {
+        "en": "Reducing the quality of the work.",
+        "example": "Try using Reducing the quality of the work. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Waiting without making changes.",
+        "options": [
+          0,
+          "Talk about a personal achievement and the effort behind it.",
+          "Write about a goal you achieved, the challenge, and what helped you succeed."
+        ],
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "topicId": 10,
+    "title": "استخلاص درس من تجربة",
+    "scene": "تراجع تجربة مشروع جماعي لم ينجح بسبب ضعف التواصل.",
+    "story": [
+      {
+        "en": "Our group project started well, but we did not agree on responsibilities at the beginning.",
+        "ar": "بدأ مشروع مجموعتنا بصورة جيدة، لكننا لم نتفق على المسؤوليات في البداية."
+      },
+      {
+        "en": "As the deadline approached, two people completed the same task while another important section was unfinished.",
+        "ar": "مع اقتراب الموعد النهائي، أنجز شخصان المهمة نفسها بينما ظل قسم مهم آخر غير مكتمل."
+      },
+      {
+        "en": "We finished the project, but I learned that clear roles and regular updates should be agreed on from day one.",
+        "ar": "أنهينا المشروع، لكنني تعلمت ضرورة الاتفاق على الأدوار الواضحة والتحديثات المنتظمة منذ اليوم الأول."
+      }
+    ],
+    "dialogue": [
+      {
+        "who": "Teacher",
+        "en": "What would you change if you worked on the project again?",
+        "ar": "المعلم: ما الذي ستغيره إذا عملت على المشروع مرة أخرى؟"
+      },
+      {
+        "who": "Student",
+        "en": "I’d agree on each person’s role and set short weekly check-ins.",
+        "ar": "الطالب: سأتفق على دور كل شخص وأحدد اجتماعات متابعة أسبوعية قصيرة."
+      },
+      {
+        "who": "Teacher",
+        "en": "That sounds like a useful lesson for future teamwork.",
+        "ar": "المعلم: يبدو هذا درسًا مفيدًا للعمل الجماعي مستقبلًا."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "looking back",
+        "ar": "عند النظر إلى الماضي",
+        "use": "Looking back, we should have planned better."
+      },
+      {
+        "en": "take responsibility",
+        "ar": "يتحمل المسؤولية",
+        "use": "Each member should take responsibility for a task."
+      },
+      {
+        "en": "lesson learned",
+        "ar": "درس مستفاد",
+        "use": "The main lesson learned was to communicate early."
+      }
+    ],
+    "vocab": [
+      {
+        "en": "What was the main lesson from the project?",
+        "example": "Try using What was the main lesson from the project? in a sentence."
+      },
+      {
+        "en": "Agree on clear roles and regular updates from the beginning.",
+        "example": "Try using Agree on clear roles and regular updates from the beginning. in a sentence."
+      },
+      {
+        "en": "Let everyone choose the same task.",
+        "example": "Try using Let everyone choose the same task. in a sentence."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Wait until the deadline to discuss progress.",
+        "options": [
+          0,
+          "Explain a lesson you learned from a group experience.",
+          "Write a reflection describing what went wrong, what you learned, and what you would change."
+        ],
+        "answer": null
+      }
+    ]
+  }
 ];
-const pair=x=>{const p=x.split("|");return {en:p[0],ar:p[1]};};
-const triple=x=>{const p=x.split("|");return {en:p[0],ar:p[1],use:p[2]};};
-const vocab=x=>{const p=x.split("|");return {en:p[0],ar:p[1],example:p[2]};};
-window.REAL_LIFE_LESSONS=raw.map(r=>{const [id,topicId,title,scene,s1,s2,s3,d1,d2,d3,e1,e2,e3,v1,v2,v3,q,o1,o2,o3,answer,speak,write,repeat]=r;const dialogue=[d1,d2,d3].map(x=>{const p=x.split("|"),c=p[0].split(":");return {who:c[0],en:c.slice(1).join(":").trim(),ar:p[1]};});return {id,topicId,title,scene,story:[s1,s2,s3].map(pair),dialogue,expressions:[e1,e2,e3].map(triple),vocab:[v1,v2,v3].map(vocab),quiz:[{q,options:[o1,o2,o3],answer:Number(answer)}],speak,write,repeat};});
