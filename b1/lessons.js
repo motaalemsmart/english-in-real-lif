@@ -57,7 +57,7 @@ const raw = [
     1,
     "التعارف في فعالية مهنية",
     "تلتقي بأشخاص جدد في فعالية وتقدم نفسك وتتحدث عن اهتماماتك.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (التعارف في فعالية مهنية).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"It was great meeting you.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «It was great meeting you.».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about التعارف في فعالية مهنية.|كنت أريد أن أسألك عن التعارف في فعالية مهنية.",
@@ -79,11 +79,11 @@ const raw = [
     "It was great meeting you."
   ],
   [
-    1,
+    2,
     1,
     "الانضمام إلى محادثة جماعية",
     "تنضم إلى نقاش قائم وتجد طريقة طبيعية للمشاركة.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (الانضمام إلى محادثة جماعية).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Would you mind if I joined you?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Would you mind if I joined you?».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about الانضمام إلى محادثة جماعية.|كنت أريد أن أسألك عن الانضمام إلى محادثة جماعية.",
@@ -105,11 +105,11 @@ const raw = [
     "Would you mind if I joined you?"
   ],
   [
-    1,
+    3,
     1,
     "توضيح وجهة نظرك",
     "تعرض رأيك وتدعمه بأسباب وأمثلة واضحة.",
-    "I recently had to deal with a situation that required patience and clear communication. (توضيح وجهة نظرك).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"From my point of view, …\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «From my point of view, …».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about توضيح وجهة نظرك.|كنت أريد أن أسألك عن توضيح وجهة نظرك.",
@@ -131,11 +131,11 @@ const raw = [
     "From my point of view, …"
   ],
   [
-    1,
+    4,
     1,
     "التعامل مع سوء الفهم",
     "تشرح ما قصدته وتتحقق من فهم الطرف الآخر.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (التعامل مع سوء الفهم).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"What I meant was…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «What I meant was…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about التعامل مع سوء الفهم.|كنت أريد أن أسألك عن التعامل مع سوء الفهم.",
@@ -157,11 +157,11 @@ const raw = [
     "What I meant was…"
   ],
   [
-    1,
+    5,
     1,
     "إنهاء الحديث بلباقة",
     "تنهي محادثة ممتعة وتبادل بيانات التواصل.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (إنهاء الحديث بلباقة).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I should let you get back to it.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I should let you get back to it.».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about إنهاء الحديث بلباقة.|كنت أريد أن أسألك عن إنهاء الحديث بلباقة.",
@@ -183,11 +183,11 @@ const raw = [
     "I should let you get back to it."
   ],
   [
-    1,
+    6,
     2,
     "التخطيط لرحلة مستقلة",
     "توازن بين الميزانية والوقت والأنشطة قبل حجز الرحلة.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (التخطيط لرحلة مستقلة).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I have allowed some extra time for delays.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I have allowed some extra time for delays.».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about التخطيط لرحلة مستقلة.|كنت أريد أن أسألك عن التخطيط لرحلة مستقلة.",
@@ -209,11 +209,11 @@ const raw = [
     "I have allowed some extra time for delays."
   ],
   [
-    1,
+    7,
     2,
     "تغيير الحجز بسبب ظرف طارئ",
     "تتواصل مع شركة السفر وتشرح سبب تعديل الحجز.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (تغيير الحجز بسبب ظرف طارئ).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Could you confirm the changes in writing?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Could you confirm the changes in writing?».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about تغيير الحجز بسبب ظرف طارئ.|كنت أريد أن أسألك عن تغيير الحجز بسبب ظرف طارئ.",
@@ -235,11 +235,11 @@ const raw = [
     "Could you confirm the changes in writing?"
   ],
   [
-    1,
+    8,
     2,
     "التعرف على عادات محلية",
     "تسأل عن قواعد المكان وتحترم اختلاف العادات.",
-    "I recently had to deal with a situation that required patience and clear communication. (التعرف على عادات محلية).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"Is there anything I should be aware of?\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «Is there anything I should be aware of?».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about التعرف على عادات محلية.|كنت أريد أن أسألك عن التعرف على عادات محلية.",
@@ -261,11 +261,11 @@ const raw = [
     "Is there anything I should be aware of?"
   ],
   [
-    1,
+    9,
     2,
     "وصف تجربة سفر مميزة",
     "تحكي قصة رحلة وتوضح ما تعلمته منها.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (وصف تجربة سفر مميزة).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"One of the highlights was…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «One of the highlights was…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about وصف تجربة سفر مميزة.|كنت أريد أن أسألك عن وصف تجربة سفر مميزة.",
@@ -287,11 +287,11 @@ const raw = [
     "One of the highlights was…"
   ],
   [
-    1,
+    10,
     2,
     "حل مشكلة أثناء السفر",
     "تشرح مشكلة في الإقامة وتقترح حلًا مناسبًا.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (حل مشكلة أثناء السفر).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Would you be able to look into this?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Would you be able to look into this?».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about حل مشكلة أثناء السفر.|كنت أريد أن أسألك عن حل مشكلة أثناء السفر.",
@@ -313,11 +313,11 @@ const raw = [
     "Would you be able to look into this?"
   ],
   [
-    1,
+    11,
     3,
     "تقديم نفسك مهنيًا",
     "تشرح خبراتك ومهاراتك وما تبحث عنه في عمل جديد.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (تقديم نفسك مهنيًا).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"My background is mainly in…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «My background is mainly in…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about تقديم نفسك مهنيًا.|كنت أريد أن أسألك عن تقديم نفسك مهنيًا.",
@@ -339,11 +339,11 @@ const raw = [
     "My background is mainly in…"
   ],
   [
-    1,
+    12,
     3,
     "تحديث الفريق عن تقدم العمل",
     "تقدم ملخصًا لما أنجزته وما يحتاج إلى متابعة.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (تحديث الفريق عن تقدم العمل).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"So far, I have completed…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «So far, I have completed…».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about تحديث الفريق عن تقدم العمل.|كنت أريد أن أسألك عن تحديث الفريق عن تقدم العمل.",
@@ -365,11 +365,11 @@ const raw = [
     "So far, I have completed…"
   ],
   [
-    1,
+    13,
     3,
     "المشاركة في اجتماع",
     "تعرض اقتراحًا وتستجيب لآراء الزملاء.",
-    "I recently had to deal with a situation that required patience and clear communication. (المشاركة في اجتماع).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I would like to build on that idea.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I would like to build on that idea.».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about المشاركة في اجتماع.|كنت أريد أن أسألك عن المشاركة في اجتماع.",
@@ -391,11 +391,11 @@ const raw = [
     "I would like to build on that idea."
   ],
   [
-    1,
+    14,
     3,
     "طلب توضيح مهمة",
     "تتحقق من الأولويات والموعد النهائي قبل البدء.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (طلب توضيح مهمة).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Could you clarify what you mean by…?\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Could you clarify what you mean by…?».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about طلب توضيح مهمة.|كنت أريد أن أسألك عن طلب توضيح مهمة.",
@@ -417,11 +417,11 @@ const raw = [
     "Could you clarify what you mean by…?"
   ],
   [
-    1,
+    15,
     3,
     "تقديم ملاحظات بناءة",
     "تقدم ملاحظة باحترام وتقترح تحسينًا عمليًا.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (تقديم ملاحظات بناءة).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"One suggestion would be to…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «One suggestion would be to…».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about تقديم ملاحظات بناءة.|كنت أريد أن أسألك عن تقديم ملاحظات بناءة.",
@@ -443,11 +443,11 @@ const raw = [
     "One suggestion would be to…"
   ],
   [
-    1,
+    16,
     4,
     "اختيار هدف تعليمي",
     "تحدد مهارة تريد تطويرها وتضع خطة قابلة للتنفيذ.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (اختيار هدف تعليمي).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"My main goal is to become more confident in…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «My main goal is to become more confident in…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about اختيار هدف تعليمي.|كنت أريد أن أسألك عن اختيار هدف تعليمي.",
@@ -469,11 +469,11 @@ const raw = [
     "My main goal is to become more confident in…"
   ],
   [
-    1,
+    17,
     4,
     "التعلم من الأخطاء",
     "تراجع خطأً سابقًا وتشرح كيف ستتجنبه مستقبلًا.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (التعلم من الأخطاء).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Looking back, I can see that…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Looking back, I can see that…».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about التعلم من الأخطاء.|كنت أريد أن أسألك عن التعلم من الأخطاء.",
@@ -495,11 +495,11 @@ const raw = [
     "Looking back, I can see that…"
   ],
   [
-    1,
+    18,
     4,
     "تنظيم وقت الدراسة",
     "توازن بين الدراسة والعمل والراحة.",
-    "I recently had to deal with a situation that required patience and clear communication. (تنظيم وقت الدراسة).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I tend to study better when…\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I tend to study better when…».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about تنظيم وقت الدراسة.|كنت أريد أن أسألك عن تنظيم وقت الدراسة.",
@@ -521,11 +521,11 @@ const raw = [
     "I tend to study better when…"
   ],
   [
-    1,
+    19,
     4,
     "طلب المساعدة الأكاديمية",
     "تشرح نقطة غير واضحة وتطلب مثالًا إضافيًا.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (طلب المساعدة الأكاديمية).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Could you walk me through this example?\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Could you walk me through this example?».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about طلب المساعدة الأكاديمية.|كنت أريد أن أسألك عن طلب المساعدة الأكاديمية.",
@@ -547,11 +547,11 @@ const raw = [
     "Could you walk me through this example?"
   ],
   [
-    1,
+    20,
     4,
     "تقييم التقدم",
     "تقارن مستواك الحالي بهدفك وتحدد الخطوة التالية.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (تقييم التقدم).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I have made steady progress in…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I have made steady progress in…».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about تقييم التقدم.|كنت أريد أن أسألك عن تقييم التقدم.",
@@ -573,11 +573,11 @@ const raw = [
     "I have made steady progress in…"
   ],
   [
-    1,
+    21,
     5,
     "شرح تغير في العادات الصحية",
     "توضح عادة جديدة وتأثيرها في يومك.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (شرح تغير في العادات الصحية).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I have been trying to cut down on…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I have been trying to cut down on…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about شرح تغير في العادات الصحية.|كنت أريد أن أسألك عن شرح تغير في العادات الصحية.",
@@ -599,11 +599,11 @@ const raw = [
     "I have been trying to cut down on…"
   ],
   [
-    1,
+    22,
     5,
     "التعامل مع ضغط الحياة",
     "تشرح أسباب الضغط وتناقش طرقًا عملية للتخفيف منه.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (التعامل مع ضغط الحياة).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"What usually helps me is…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «What usually helps me is…».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about التعامل مع ضغط الحياة.|كنت أريد أن أسألك عن التعامل مع ضغط الحياة.",
@@ -625,11 +625,11 @@ const raw = [
     "What usually helps me is…"
   ],
   [
-    1,
+    23,
     5,
     "مناقشة خيارات نمط الحياة",
     "تقارن بين عادات مختلفة وتوضح ما يناسبك.",
-    "I recently had to deal with a situation that required patience and clear communication. (مناقشة خيارات نمط الحياة).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"It depends on what works for you.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «It depends on what works for you.».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about مناقشة خيارات نمط الحياة.|كنت أريد أن أسألك عن مناقشة خيارات نمط الحياة.",
@@ -651,11 +651,11 @@ const raw = [
     "It depends on what works for you."
   ],
   [
-    1,
+    24,
     5,
     "التواصل مع مختص صحي",
     "تصف الأعراض وتسأل عن التعليمات والمتابعة.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (التواصل مع مختص صحي).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Could you explain the next steps?\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Could you explain the next steps?».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about التواصل مع مختص صحي.|كنت أريد أن أسألك عن التواصل مع مختص صحي.",
@@ -677,11 +677,11 @@ const raw = [
     "Could you explain the next steps?"
   ],
   [
-    1,
+    25,
     5,
     "تشجيع صديق على التغيير",
     "تدعم صديقًا وتقدم اقتراحات واقعية دون إصدار أحكام.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (تشجيع صديق على التغيير).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"You might find it helpful to…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «You might find it helpful to…».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about تشجيع صديق على التغيير.|كنت أريد أن أسألك عن تشجيع صديق على التغيير.",
@@ -703,11 +703,11 @@ const raw = [
     "You might find it helpful to…"
   ],
   [
-    1,
+    26,
     6,
     "تقديم شكوى لخدمة",
     "تشرح المشكلة وتوضح ما تتوقعه من مقدم الخدمة.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (تقديم شكوى لخدمة).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I am not satisfied with the service because…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I am not satisfied with the service because…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about تقديم شكوى لخدمة.|كنت أريد أن أسألك عن تقديم شكوى لخدمة.",
@@ -729,11 +729,11 @@ const raw = [
     "I am not satisfied with the service because…"
   ],
   [
-    1,
+    27,
     6,
     "مناقشة فاتورة غير صحيحة",
     "تطلب مراجعة الرسوم وتستفسر عن تفاصيلها.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (مناقشة فاتورة غير صحيحة).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Could you break down the charges for me?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Could you break down the charges for me?».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about مناقشة فاتورة غير صحيحة.|كنت أريد أن أسألك عن مناقشة فاتورة غير صحيحة.",
@@ -755,11 +755,11 @@ const raw = [
     "Could you break down the charges for me?"
   ],
   [
-    1,
+    28,
     6,
     "التفاوض على سعر",
     "توضح ميزانيتك وتقترح سعرًا مناسبًا.",
-    "I recently had to deal with a situation that required patience and clear communication. (التفاوض على سعر).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"Would you consider a slightly lower price?\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «Would you consider a slightly lower price?».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about التفاوض على سعر.|كنت أريد أن أسألك عن التفاوض على سعر.",
@@ -781,11 +781,11 @@ const raw = [
     "Would you consider a slightly lower price?"
   ],
   [
-    1,
+    29,
     6,
     "اتخاذ قرار شراء مدروس",
     "تقارن الجودة والتكلفة والضمان قبل الاختيار.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (اتخاذ قرار شراء مدروس).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"The main difference seems to be…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «The main difference seems to be…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about اتخاذ قرار شراء مدروس.|كنت أريد أن أسألك عن اتخاذ قرار شراء مدروس.",
@@ -807,11 +807,11 @@ const raw = [
     "The main difference seems to be…"
   ],
   [
-    1,
+    30,
     6,
     "إرجاع منتج أو استبداله",
     "تشرح سبب الإرجاع وتستفسر عن الخيارات المتاحة.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (إرجاع منتج أو استبداله).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"What are my options in this case?\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «What are my options in this case?».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about إرجاع منتج أو استبداله.|كنت أريد أن أسألك عن إرجاع منتج أو استبداله.",
@@ -833,11 +833,11 @@ const raw = [
     "What are my options in this case?"
   ],
   [
-    1,
+    31,
     7,
     "التحقق من خبر متداول",
     "تتأكد من مصدر الخبر قبل مشاركته.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (التحقق من خبر متداول).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I checked the original source before sharing it.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I checked the original source before sharing it.».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about التحقق من خبر متداول.|كنت أريد أن أسألك عن التحقق من خبر متداول.",
@@ -859,11 +859,11 @@ const raw = [
     "I checked the original source before sharing it."
   ],
   [
-    1,
+    32,
     7,
     "مناقشة الخصوصية الرقمية",
     "تشرح إعدادات الخصوصية وما تفضّل مشاركته.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (مناقشة الخصوصية الرقمية).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I prefer not to share that information publicly.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I prefer not to share that information publicly.».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about مناقشة الخصوصية الرقمية.|كنت أريد أن أسألك عن مناقشة الخصوصية الرقمية.",
@@ -885,11 +885,11 @@ const raw = [
     "I prefer not to share that information publicly."
   ],
   [
-    1,
+    33,
     7,
     "حل مشكلة تقنية",
     "تصف العطل والخطوات التي جربتها بالفعل.",
-    "I recently had to deal with a situation that required patience and clear communication. (حل مشكلة تقنية).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I have already tried restarting the device.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I have already tried restarting the device.».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about حل مشكلة تقنية.|كنت أريد أن أسألك عن حل مشكلة تقنية.",
@@ -911,11 +911,11 @@ const raw = [
     "I have already tried restarting the device."
   ],
   [
-    1,
+    34,
     7,
     "مراجعة تطبيق أو خدمة",
     "توازن بين المزايا والعيوب وتقدم توصية.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (مراجعة تطبيق أو خدمة).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Overall, I would say the app is worth trying.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Overall, I would say the app is worth trying.».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about مراجعة تطبيق أو خدمة.|كنت أريد أن أسألك عن مراجعة تطبيق أو خدمة.",
@@ -937,11 +937,11 @@ const raw = [
     "Overall, I would say the app is worth trying."
   ],
   [
-    1,
+    35,
     7,
     "التعامل مع اختلاف الآراء عبر الإنترنت",
     "ترد باحترام وتوضح سبب اختلافك.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (التعامل مع اختلاف الآراء عبر الإنترنت).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I see your point, although I look at it differently.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I see your point, although I look at it differently.».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about التعامل مع اختلاف الآراء عبر الإنترنت.|كنت أريد أن أسألك عن التعامل مع اختلاف الآراء عبر الإنترنت.",
@@ -963,11 +963,11 @@ const raw = [
     "I see your point, although I look at it differently."
   ],
   [
-    1,
+    36,
     8,
     "تنظيم مناسبة مشتركة",
     "تنسق المهام والميزانية مع مجموعة من الأصدقاء.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (تنظيم مناسبة مشتركة).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"Shall we divide the tasks between us?\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «Shall we divide the tasks between us?».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about تنظيم مناسبة مشتركة.|كنت أريد أن أسألك عن تنظيم مناسبة مشتركة.",
@@ -989,11 +989,11 @@ const raw = [
     "Shall we divide the tasks between us?"
   ],
   [
-    1,
+    37,
     8,
     "الاعتذار عن موقف محرج",
     "تتحمل مسؤولية تصرفك وتشرح نيتك دون تبرير زائد.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (الاعتذار عن موقف محرج).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I should have handled that differently.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I should have handled that differently.».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about الاعتذار عن موقف محرج.|كنت أريد أن أسألك عن الاعتذار عن موقف محرج.",
@@ -1015,11 +1015,11 @@ const raw = [
     "I should have handled that differently."
   ],
   [
-    1,
+    38,
     8,
     "التعبير عن الامتنان",
     "توضح أثر مساعدة شخص في حياتك.",
-    "I recently had to deal with a situation that required patience and clear communication. (التعبير عن الامتنان).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I really appreciate the time you gave me.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I really appreciate the time you gave me.».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about التعبير عن الامتنان.|كنت أريد أن أسألك عن التعبير عن الامتنان.",
@@ -1041,11 +1041,11 @@ const raw = [
     "I really appreciate the time you gave me."
   ],
   [
-    1,
+    39,
     8,
     "التطوع في المجتمع",
     "تشرح دورك في مبادرة محلية وما حققته.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (التطوع في المجتمع).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"I would be happy to help with…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «I would be happy to help with…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about التطوع في المجتمع.|كنت أريد أن أسألك عن التطوع في المجتمع.",
@@ -1067,11 +1067,11 @@ const raw = [
     "I would be happy to help with…"
   ],
   [
-    1,
+    40,
     8,
     "مناقشة حدود شخصية",
     "توضح ما يريحك بطريقة محترمة وواضحة.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (مناقشة حدود شخصية).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"I would rather be clear about my limits.\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «I would rather be clear about my limits.».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about مناقشة حدود شخصية.|كنت أريد أن أسألك عن مناقشة حدود شخصية.",
@@ -1093,11 +1093,11 @@ const raw = [
     "I would rather be clear about my limits."
   ],
   [
-    1,
+    41,
     9,
     "مناقشة تقليل النفايات",
     "تقترح خطوات بسيطة لتقليل المخلفات في الحي.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (مناقشة تقليل النفايات).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"A practical first step would be to…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «A practical first step would be to…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about مناقشة تقليل النفايات.|كنت أريد أن أسألك عن مناقشة تقليل النفايات.",
@@ -1119,11 +1119,11 @@ const raw = [
     "A practical first step would be to…"
   ],
   [
-    1,
+    42,
     9,
     "اقتراح تحسين للمواصلات",
     "تصف مشكلة يومية وتقترح تعديلًا قابلًا للتطبيق.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (اقتراح تحسين للمواصلات).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"One possible solution is to improve…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «One possible solution is to improve…».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about اقتراح تحسين للمواصلات.|كنت أريد أن أسألك عن اقتراح تحسين للمواصلات.",
@@ -1145,11 +1145,11 @@ const raw = [
     "One possible solution is to improve…"
   ],
   [
-    1,
+    43,
     9,
     "التحدث عن استهلاك الطاقة",
     "تشرح كيف يمكن للأسرة توفير الطاقة.",
-    "I recently had to deal with a situation that required patience and clear communication. (التحدث عن استهلاك الطاقة).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"This could make a noticeable difference.\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «This could make a noticeable difference.».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about التحدث عن استهلاك الطاقة.|كنت أريد أن أسألك عن التحدث عن استهلاك الطاقة.",
@@ -1171,11 +1171,11 @@ const raw = [
     "This could make a noticeable difference."
   ],
   [
-    1,
+    44,
     9,
     "المشاركة في مبادرة محلية",
     "تدعو الآخرين للمشاركة وتشرح الفائدة المشتركة.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (المشاركة في مبادرة محلية).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"The project would benefit the whole neighbourhood.\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «The project would benefit the whole neighbourhood.».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about المشاركة في مبادرة محلية.|كنت أريد أن أسألك عن المشاركة في مبادرة محلية.",
@@ -1197,11 +1197,11 @@ const raw = [
     "The project would benefit the whole neighbourhood."
   ],
   [
-    1,
+    45,
     9,
     "مقارنة حلول لمشكلة عامة",
     "تقارن بين بدائل وتحدد نقاط القوة والضعف.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (مقارنة حلول لمشكلة عامة).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"Compared with the other option, this is…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «Compared with the other option, this is…».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about مقارنة حلول لمشكلة عامة.|كنت أريد أن أسألك عن مقارنة حلول لمشكلة عامة.",
@@ -1223,11 +1223,11 @@ const raw = [
     "Compared with the other option, this is…"
   ],
   [
-    1,
+    46,
     10,
     "رواية موقف غير متوقع",
     "تحكي ما حدث بالترتيب وتوضح كيف تصرفت.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (رواية موقف غير متوقع).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"To give you some background, …\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «To give you some background, …».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about رواية موقف غير متوقع.|كنت أريد أن أسألك عن رواية موقف غير متوقع.",
@@ -1249,11 +1249,11 @@ const raw = [
     "To give you some background, …"
   ],
   [
-    1,
+    47,
     10,
     "وصف قرار صعب",
     "تشرح الخيارات التي درستها وسبب اختيارك.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (وصف قرار صعب).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"After weighing up the options, …\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «After weighing up the options, …».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about وصف قرار صعب.|كنت أريد أن أسألك عن وصف قرار صعب.",
@@ -1275,11 +1275,11 @@ const raw = [
     "After weighing up the options, …"
   ],
   [
-    1,
+    48,
     10,
     "التعبير عن خيبة أمل",
     "تصف ما كنت تتوقعه وكيف تعاملت مع النتيجة.",
-    "I recently had to deal with a situation that required patience and clear communication. (التعبير عن خيبة أمل).|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
+    "I recently had to deal with a situation that required patience and clear communication.|اضطررت مؤخرًا إلى التعامل مع موقف تطلب الصبر والتواصل الواضح.",
     "I explained what I needed and asked a few questions before making a decision. I also used the phrase \"I was disappointed at first, but…\".|شرحت ما أحتاج إليه وطرحت بعض الأسئلة قبل اتخاذ القرار. واستخدمت أيضًا التعبير «I was disappointed at first, but…».",
     "The experience reminded me that being polite and specific is often more effective.|ذكرتني التجربة بأن اللباقة والوضوح غالبًا ما يكونان أكثر فاعلية.",
     "Maya: I wanted to ask you about التعبير عن خيبة أمل.|كنت أريد أن أسألك عن التعبير عن خيبة أمل.",
@@ -1301,11 +1301,11 @@ const raw = [
     "I was disappointed at first, but…"
   ],
   [
-    1,
+    49,
     10,
     "مشاركة إنجاز شخصي",
     "تشرح التحدي الذي واجهته وما ساعدك على النجاح.",
-    "Last week, I found myself in a situation where I had to communicate clearly. (مشاركة إنجاز شخصي).|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
+    "Last week, I found myself in a situation where I had to communicate clearly.|الأسبوع الماضي وجدت نفسي في موقف احتجت فيه إلى التواصل بوضوح.",
     "I took a moment to explain the situation and listen to the other person. I also used the phrase \"What made the difference was…\".|توقفت لحظة لشرح الموقف والاستماع إلى الطرف الآخر. واستخدمت أيضًا التعبير «What made the difference was…».",
     "In the end, we reached an understanding and agreed on a practical next step.|في النهاية توصلنا إلى تفاهم واتفقنا على خطوة عملية تالية.",
     "Maya: I wanted to ask you about مشاركة إنجاز شخصي.|كنت أريد أن أسألك عن مشاركة إنجاز شخصي.",
@@ -1327,11 +1327,11 @@ const raw = [
     "What made the difference was…"
   ],
   [
-    1,
+    50,
     10,
     "استخلاص درس من تجربة",
     "تلخص ما تعلمته وكيف ستستفيد منه لاحقًا.",
-    "At first, the plan seemed straightforward, but one detail changed everything. (استخلاص درس من تجربة).|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
+    "At first, the plan seemed straightforward, but one detail changed everything.|في البداية بدت الخطة بسيطة، لكن تفصيلًا واحدًا غيّر كل شيء.",
     "Instead of rushing, I checked the information and considered the alternatives. I also used the phrase \"The experience taught me that…\".|بدلًا من التسرع، تحققت من المعلومات ودرست البدائل. واستخدمت أيضًا التعبير «The experience taught me that…».",
     "That decision helped me avoid a bigger problem later on.|ساعدني ذلك القرار على تجنب مشكلة أكبر لاحقًا.",
     "Maya: I wanted to ask you about استخلاص درس من تجربة.|كنت أريد أن أسألك عن استخلاص درس من تجربة.",
