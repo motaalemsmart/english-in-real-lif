@@ -18,6 +18,11 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Check JavaScript syntax and lesson data
+        run: |
+          node --check app.js
+          node --check lessons.js
+          node scripts/validate.js
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
