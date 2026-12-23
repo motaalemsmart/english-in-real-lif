@@ -12,6 +12,13 @@
 - حفظ التقدم محليًا في متصفح الطالب.
 - نطق الجمل عبر Web Speech API عند دعم المتصفح لذلك.
 
+## الروابط
+- الموقع التفاعلي: https://motaalemsmart.github.io/english-in-real-lif/
+- صفحة المدونة: https://motaalemsmart.wordpress.com/english/english-in-real-life-a1/
+
+## التحقق الآلي
+يشغّل GitHub Actions فحوصات `node --check` ويتحقق من 10 موضوعات و50 درسًا فريدًا، ومن اكتمال القصص والحوارات ثنائية اللغة والمفردات والأسئلة.
+
 ## التشغيل
 المشروع موقع ثابت (HTML/CSS/JavaScript) ولا يحتاج إلى خادم أو تثبيت حزم. افتح `index.html` أو انشر المستودع باستخدام GitHub Pages.
 
