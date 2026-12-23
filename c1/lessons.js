@@ -78,12 +78,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I asked each colleague to state what they were taking for granted.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider we identified the real point of disagreement and reframed the decision.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -125,11 +125,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: تفكيك خلاف قائم على افتراضات مختلفة?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: في نقاش فريق، يتضح أن الخلاف الظاهر حول الحل يخفي افتراضات مختلفة لم يصرّح بها أي طرف. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -163,12 +163,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I acknowledged how my wording had landed before clarifying my intention.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the conversation became more candid without turning defensive.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -210,11 +210,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: توضيح موقف ملتبس دون تصعيد?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تُفهم ملاحظتك على أنها انتقاد شخصي، رغم أن قصدك كان مناقشة أثر القرار. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -248,12 +248,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I pointed out that one example could not support such a sweeping claim.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the group considered a broader range of evidence.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -296,8 +296,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: الرد على تعميم غير دقيق?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -333,12 +333,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I acknowledged its merits while explaining the risk that had not been addressed.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the team agreed to test the proposal against additional criteria.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -380,11 +380,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: التعبير عن تحفظ مهني?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: تحتاج إلى إبداء تحفظ واضح على مقترح يحظى بتأييد واسع داخل الفريق. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -418,12 +418,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I summarised the points of agreement and separated them from unresolved questions.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the participants returned to the issue with a clearer structure.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -465,11 +465,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: إعادة صياغة نقاش متوتر?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: يتحول اجتماع مهم إلى تبادل للمواقف، وتحتاج إلى إعادة النقاش نحو الهدف المشترك. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -503,12 +503,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I treated the response as a request for clarification rather than consent.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider we avoided a premature commitment and explored the concern.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -551,8 +551,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: فهم رفض غير مباشر?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -588,12 +588,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I explained my constraints without dismissing the other person's needs.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider we agreed on an arrangement that respected both sides.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -635,11 +635,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: التفاوض حول حدود شخصية?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يطلب منك صديق التزامًا متكررًا يتعارض مع وقتك ومسؤولياتك. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -673,12 +673,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I asked how the comment had been interpreted instead of assuming offence.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider we agreed on a communication style that felt respectful to everyone.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -720,11 +720,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: معالجة سوء فهم ثقافي?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: يُفسَّر أسلوب مباشر في الحديث على أنه جفاء في بيئة عمل متعددة الثقافات. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -758,12 +758,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I acknowledged the error, explained its impact, and offered a concrete correction.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider trust began to recover because the apology was followed by action.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -806,8 +806,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: الاعتذار عن خطأ مؤثر?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -843,12 +843,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I invited both sides to describe what mattered most to them.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider they identified a shared priority and designed a compromise.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -890,11 +890,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: الوساطة بين وجهتي نظر?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يطلب منك طرفان متقاربان العمل معًا رغم اختلافهما حول طريقة التنفيذ. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -928,12 +928,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I circulated the intended outcomes and invited concise evidence-based contributions.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the group reached a decision with explicit owners and deadlines.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -975,11 +975,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: إدارة اجتماع متعدد الأطراف?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تدير اجتماعًا يضم خبراء تختلف أولوياتهم ومستوياتهم من الصلاحية. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -1013,12 +1013,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I separated essential requirements from negotiable preferences.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider we agreed on phased delivery without compromising the core outcome.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1061,8 +1061,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: التفاوض على شروط قابلة للتنفيذ?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -1098,12 +1098,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I described observable behaviour and its consequences rather than judging character.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the colleague understood the issue and agreed on measurable improvements.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1145,11 +1145,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: تقديم ملاحظة صعبة باحترام?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يحتاج أحد أعضاء الفريق إلى ملاحظة صريحة بشأن جودة عمله المتكررة. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -1183,12 +1183,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I verified what was known, distinguished it from speculation, and set a time for the next update.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider customers received reliable information while the team worked on recovery.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1230,11 +1230,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: احتواء أزمة تشغيلية?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: يؤثر خلل مفاجئ في خدمة أساسية، ويتوقع العملاء تحديثًا واضحًا. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -1268,12 +1268,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I linked the strategic objective to near-term indicators and foreseeable risks.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the proposal gained support for a controlled pilot.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1316,8 +1316,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: الدفاع عن مقترح استراتيجي?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -1353,12 +1353,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I examined alternative explanations and asked how the data had been collected.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the conclusion was rewritten to reflect the limits of the evidence.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1400,11 +1400,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: التمييز بين الارتباط والسببية?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يعرض تقرير علاقة إحصائية وكأنها دليل قاطع على أن عاملًا واحدًا تسبب في النتيجة. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -1438,12 +1438,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I traced the original research and checked its methods and conflicts of interest.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider I used the article cautiously and cited the primary study instead.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1485,11 +1485,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: تقييم موثوقية مصدر?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تجد مقالًا جذابًا يستشهد بدراسة لا يوضح منهجيتها أو تمويلها. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -1523,12 +1523,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I distinguished the central claim from supporting evidence and unresolved objections.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the summary preserved the nuance without reproducing every detail.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1571,8 +1571,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: تلخيص حجة معقدة?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -1608,12 +1608,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I explained why the example did not address the broader body of evidence.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the discussion returned to the strength of the overall argument.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1655,11 +1655,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: كشف مغالطة في نقاش?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يستخدم متحدث مثالًا استثنائيًا لتقويض نتيجة تدعمها أدلة متعددة. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -1693,12 +1693,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I stated what the data suggested and what remained unknown.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the team agreed to gather further evidence before scaling the intervention.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1740,11 +1740,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: عرض نتيجة بحث غير حاسمة?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تشير النتائج إلى اتجاه واعد لكنها لا تسمح بتوصية نهائية. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -1778,12 +1778,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I checked the study design and explained why replication mattered.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the discussion became more balanced and less alarmist.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1826,8 +1826,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: مناقشة دراسة صحية بحذر?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -1863,12 +1863,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I explained the population studied and avoided extending the findings beyond it.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the person understood why individual context matters.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1910,11 +1910,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: شرح حدود نصيحة علمية?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يسألك شخص عن توصية عامة رغم أن ظروفه تختلف عن المشاركين في الدراسة. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -1948,12 +1948,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I separated what was known from what was plausible and what required confirmation.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider we chose a cautious option and agreed to revisit it.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -1995,11 +1995,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: التعامل مع عدم اليقين?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تحتاج إلى اتخاذ قرار يومي بينما لا تزال بعض المعلومات الأساسية غير مكتملة. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -2033,12 +2033,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I acknowledged the general principle while noting the importance of context.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider we focused on sustainable habits rather than rigid rules.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2081,8 +2081,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: موازنة العادات وجودة الحياة?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -2118,12 +2118,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I described both dimensions and outlined proportionate precautions.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the audience understood the risk without exaggerating it.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2165,11 +2165,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: تفسير مخاطر محتملة?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: تحتاج إلى شرح خطر منخفض الاحتمال لكنه مرتفع الأثر دون إثارة الذعر. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -2203,12 +2203,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I asked for a written definition and checked how the clause affected both parties.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the revised wording reduced the scope for dispute.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2250,11 +2250,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: مراجعة بند تعاقدي غامض?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تلاحظ أن صياغة بند في عقد خدمة تسمح بأكثر من تفسير. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -2288,12 +2288,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I organised dates, reference numbers, and previous attempts to resolve the issue.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the provider could investigate the complaint without relying on assumptions.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2336,8 +2336,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: تقديم شكوى موثقة?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -2373,12 +2373,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I compared recurring fees, exclusions, cancellation terms, and likely usage.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the apparently cheaper option proved less economical over time.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2420,11 +2420,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: مقارنة عرضين ماليين?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يبدو عرض منخفض التكلفة جذابًا لكنه يتضمن رسومًا وشروطًا إضافية. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -2458,12 +2458,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I referred to the agreed terms and asked for the decision to be reviewed.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the case was escalated with the relevant evidence attached.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2505,11 +2505,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: التفاوض على استرداد حق?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: ترفض جهة خدمة طلبك الأولي للاسترداد رغم وجود مستندات تدعم موقفك. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -2543,12 +2543,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I considered the time horizon, downside exposure, and emergency needs.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider I chose an option consistent with the actual constraints.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2591,8 +2591,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: اتخاذ قرار مالي متوازن?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -2628,12 +2628,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I compared the headline with the original findings and identified what had been omitted.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider I shared a more accurate summary with the relevant context.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2675,11 +2675,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: تحليل عنوان إعلامي مضلل?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يعرض عنوان خبر جانبًا واحدًا من دراسة ويغفل القيود الأساسية. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -2713,12 +2713,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I checked each reference and separated verifiable claims from unsupported details.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the final response was corrected before it was circulated.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2760,11 +2760,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: تقييم محتوى مولّد بالذكاء الاصطناعي?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: ينتج نظام آلي إجابة واثقة تتضمن مصادر لا يمكن التحقق منها. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -2798,12 +2798,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I reviewed the permissions and declined access that was not necessary.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider I reduced the amount of personal information exposed.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2846,8 +2846,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: حماية الخصوصية الرقمية?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -2883,12 +2883,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I acknowledged the uncertainty and proposed retraining alongside a transparent impact review.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the conversation shifted from speculation to practical safeguards.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -2930,11 +2930,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: مناقشة أثر الأتمتة?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يخشى زملاء أن تؤدي أداة جديدة إلى إلغاء مهامهم بدلًا من تطويرها. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -2968,12 +2968,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I checked authoritative sources and corrected the claim without humiliating its author.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the correction was more likely to be accepted and shared.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3015,11 +3015,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: الرد على انتشار معلومة خاطئة?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تنتشر معلومة غير دقيقة في مجموعة واسعة ويطلب منك أحدهم تأكيدها. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -3053,12 +3053,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I mapped the concerns and looked for safeguards that addressed the most significant impacts.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the group identified conditions under which the project could proceed.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3101,8 +3101,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: بناء توافق حول قضية خلافية?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -3138,12 +3138,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I avoided treating the community as homogeneous and invited individual perspectives.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the discussion made room for experiences that had previously been overlooked.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3185,11 +3185,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: مناقشة الهوية والانتماء?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يختلف المشاركون حول معنى الانتماء في مجتمع تتعدد فيه التجارب والهويات. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -3223,12 +3223,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I suggested defining outcomes before expanding the programme.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the organisers agreed to collect meaningful feedback.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3270,11 +3270,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: تقييم مبادرة تطوعية?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تبدو مبادرة محلية ناجحة، لكن أثرها الفعلي لم يُقَس بعد. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -3308,12 +3308,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I acknowledged the contribution and set clear expectations for respectful discussion.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider participants could disagree without dismissing personal experience.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3356,8 +3356,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: إدارة نقاش عام حساس?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -3393,12 +3393,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I compared outcomes across groups and proposed adjustments based on evidence.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the revised approach became more responsive to different needs.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3440,11 +3440,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: اقتراح سياسة أكثر إنصافًا?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: تظهر بيانات محلية أن إجراءً موحدًا لا يخدم جميع الفئات بالقدر نفسه. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -3478,12 +3478,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I compared immediate costs with resource use and long-term consequences.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the preferred option reflected a broader assessment than its purchase price.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3525,11 +3525,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: مقارنة حلول بيئية متنافسة?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تختلف الأطراف حول حل بيئي بسبب تباين التكلفة والأثر على المدى الطويل. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -3563,12 +3563,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I outlined who would bear the costs and which measures could ease the transition.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the proposal became more credible because its trade-offs were explicit.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3611,8 +3611,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: شرح مفاضلة في سياسة عامة?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -3648,12 +3648,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I looked for measurable targets and independent verification.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the claim was treated cautiously until supporting data were published.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3695,11 +3695,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: تقييم ادعاء عن الاستدامة?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: تستخدم شركة وصفًا بيئيًا واسعًا دون تقديم بيانات قابلة للفحص. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -3733,12 +3733,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I recommended measures that could be adjusted as local evidence developed.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the plan became more resilient to changing conditions.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3780,11 +3780,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: مناقشة التكيف مع تغير المناخ?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تحتاج منطقة محلية إلى خطة تراعي المخاطر الحالية والسيناريوهات المستقبلية. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -3818,12 +3818,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I ranked the options against transparent criteria and stated the remaining uncertainties.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the committee received a defensible recommendation rather than an unrealistic promise.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3866,8 +3866,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: تقديم توصية بيئية متوازنة?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -3903,12 +3903,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I reconstructed the sequence and explained what changed my interpretation.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the account showed not only what happened but why it mattered.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -3950,11 +3950,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: سرد تجربة غيّرت وجهة نظرك?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: تستعيد تجربة مهنية جعلتك تعيد النظر في اعتقاد كنت تتمسك به. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -3988,12 +3988,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I opened with the problem, presented evidence, and addressed the strongest objection.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the audience could evaluate the proposal on its merits.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -4035,11 +4035,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: تقديم عرض يقنع جمهورًا متشككًا?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تعرض مبادرة على جمهور يريد معرفة المخاطر قبل سماع الفوائد. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -4073,12 +4073,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I distilled the evidence into options, implications, and a clear recommendation.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the brief enabled decision-makers to act without losing sight of the caveats.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -4121,8 +4121,8 @@ window.REAL_LIFE_LESSONS = [
         "q": "Which response best demonstrates a C1-level approach to this situation: صياغة توصية تنفيذية?",
         "options": [
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required"
         ],
         "answer": 0
       }
@@ -4158,12 +4158,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I answered the part I could substantiate and committed to checking the remainder.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider the response maintained credibility without pretending to know everything.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -4205,11 +4205,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: إدارة سؤال صعب أثناء عرض?",
         "options": [
-          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations",
+          "Avoid making a judgement, even when a reasoned response is required",
+          "Acknowledge the complexity, examine the evidence, and explain the relevant qualification"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "speak": "Discuss this situation: يطرح أحد الحضور سؤالًا خارج نطاق البيانات المتاحة لديك. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
@@ -4243,12 +4243,12 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "You",
-        "en": "That is a legitimate concern. I would suggest that we I identified the reversible elements and set a trigger for reviewing the decision.",
+        "en": "Perhaps we should examine the underlying issue before reaching a conclusion.",
         "ar": "أنت: هذا تحفظ وجيه. أقترح أن نتعامل مع الأمر بصورة منهجية قبل الحسم."
       },
       {
         "who": "Colleague",
-        "en": "That sounds reasonable, provided that we also consider we acted promptly while preserving room to adjust.",
+        "en": "That sounds reasonable, provided that we also consider the practical implications.",
         "ar": "الزميل: يبدو ذلك منطقيًا، بشرط أن نراعي النتيجة المتوقعة أيضًا."
       }
     ],
@@ -4290,11 +4290,11 @@ window.REAL_LIFE_LESSONS = [
       {
         "q": "Which response best demonstrates a C1-level approach to this situation: اتخاذ قرار تحت ضغط الوقت?",
         "options": [
+          "Avoid making a judgement, even when a reasoned response is required",
           "Acknowledge the complexity, examine the evidence, and explain the relevant qualification",
-          "Insist that the first interpretation must be correct",
-          "Avoid the issue so that no one has to reconsider their position"
+          "Treat the first impression as conclusive and dismiss competing interpretations"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "speak": "Discuss this situation: تواجه اختيارًا عاجلًا مع معلومات ناقصة وعواقب محتملة متعددة. Explain your position with precision, acknowledge a credible alternative, and justify the most proportionate response.",
