@@ -84,7 +84,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إدارة خلاف دقيق دون تبسيط الموقف?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -169,7 +169,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in كشف الافتراضات غير المعلنة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -254,7 +254,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in الاعتراض دون إهانة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -339,7 +339,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التعامل مع تناقض في شهادة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -424,7 +424,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إعادة صياغة موقف متشدد?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -509,7 +509,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التفاوض على شروط غير متكافئة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -594,7 +594,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in صياغة تنازل ذكي?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -679,7 +679,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إدارة مفاوضات متعددة الأطراف?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -764,7 +764,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in الرد على مناورة تفاوضية?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -849,7 +849,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إنهاء تفاوض متعثر باحتراف?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -934,7 +934,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التمييز بين الارتباط والسببية?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1019,7 +1019,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in تقييم قوة عينة بحثية?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1104,7 +1104,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in كشف تحيز في عرض البيانات?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1189,7 +1189,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in تلخيص حجة معقدة بأمانة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1274,7 +1274,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in الاعتراف بحدود المعرفة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1359,7 +1359,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in كتابة تقرير تنفيذي بالغ الدقة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1444,7 +1444,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إعادة صياغة رسالة شديدة اللهجة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1529,7 +1529,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in اختيار السجل اللغوي المناسب?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1614,7 +1614,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in استخدام السخرية بحذر?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1699,7 +1699,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إدارة معنى ضمني في الحوار?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1784,7 +1784,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إعادة بناء الثقة بعد إخفاق?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1869,7 +1869,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in الاعتذار دون تهرب من المسؤولية?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -1954,7 +1954,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التعامل مع نقد غير منصف?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2039,7 +2039,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in وضع حدود مهنية واضحة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2124,7 +2124,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إدارة خلاف عائلي حساس?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2209,7 +2209,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in تحليل خطاب إعلامي مؤثر?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2294,7 +2294,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التمييز بين الخبر والرأي?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2379,7 +2379,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in شرح مخاطر الذكاء الاصطناعي بدقة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2464,7 +2464,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in مناقشة الخصوصية والموافقة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2549,7 +2549,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التعامل مع معلومة مضللة واسعة الانتشار?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2634,7 +2634,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in صياغة موقف أخلاقي متوازن?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2719,7 +2719,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التواصل عبر اختلاف ثقافي?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2804,7 +2804,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التفكير في عواقب غير مقصودة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2889,7 +2889,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in صياغة رأي قابل للمراجعة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -2974,7 +2974,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إدارة نقاش حول قضية خلافية?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3059,7 +3059,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إدارة أزمة بعبارات محسوبة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3144,7 +3144,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in صياغة بيان اعتذار مؤسسي?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3229,7 +3229,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التعامل مع تضارب المصالح?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3314,7 +3314,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إدارة مقابلة رفيعة المستوى?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3399,7 +3399,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in الدفاع عن قرار أمام لجنة مستقلة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3484,7 +3484,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in مراجعة عقد ملتبس?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3569,7 +3569,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in تقديم شكوى رسمية مدعومة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3654,7 +3654,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in اتخاذ قرار في ظل معلومات ناقصة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3739,7 +3739,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التفاوض على ملكية فكرة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3824,7 +3824,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in التعامل مع مفاوضة نهائية عالية المخاطر?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3909,7 +3909,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in تقديم عرض أمام جمهور خبير?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -3994,7 +3994,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in الإجابة عن سؤال عدائي?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -4079,7 +4079,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in بناء قصة مهنية مقنعة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -4164,7 +4164,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in إنهاء خطاب مؤثر دون مبالغة?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
@@ -4249,7 +4249,7 @@ window.REAL_LIFE_LESSONS = [
       },
       {
         "who": "Colleague",
-        "en": "That is more persuasive. What would you suggest as the next step?",
+        "en": "That is more persuasive. How would you take the next step in صياغة خلاصة دقيقة لنقاش معقد?",
         "ar": "الزميل: هذا طرح أكثر إقناعًا. ما الخطوة التالية التي تقترحها؟"
       }
     ],
