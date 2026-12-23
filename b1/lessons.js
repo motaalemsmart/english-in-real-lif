@@ -532,29 +532,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did Youssef leave an afternoon free?",
-        "example": "Try using Why did Youssef leave an afternoon free? in a sentence."
+        "en": "fare",
+        "ar": "أجرة",
+        "example": "The train fare was cheaper online."
       },
       {
-        "en": "He wanted time to explore without a strict schedule.",
-        "example": "Try using He wanted time to explore without a strict schedule. in a sentence."
+        "en": "accommodation",
+        "ar": "إقامة",
+        "example": "We found affordable accommodation."
       },
       {
-        "en": "The museums were closed all day.",
-        "example": "Try using The museums were closed all day. in a sentence."
+        "en": "flexible schedule",
+        "ar": "جدول مرن",
+        "example": "A flexible schedule leaves room for changes."
       }
     ],
     "quiz": [
       {
-        "q": "He had forgotten to book a hotel.",
+        "q": "In “التخطيط لرحلة مستقلة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Plan a three-day trip and explain how you will manage your budget.",
-          "Write a simple itinerary with transport, accommodation, and one flexible activity."
+          "I booked a small guesthouse near the old town because it was within my budget.",
+          "I compared train fares with bus tickets before choosing how to travel.",
+          "I left one afternoon free so I could explore without following a strict schedule."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التخطيط لرحلة مستقلة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التخطيط لرحلة مستقلة. Include the situation, your response, and the result.",
+    "repeat": "book in advance"
   },
   {
     "id": 7,
@@ -611,29 +617,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did Mariam do before calling the airline?",
-        "example": "Try using What did Mariam do before calling the airline? in a sentence."
+        "en": "reschedule",
+        "ar": "يعيد تحديد الموعد",
+        "example": "I need to reschedule my flight."
       },
       {
-        "en": "She checked the airline’s change policy.",
-        "example": "Try using She checked the airline’s change policy. in a sentence."
+        "en": "cancellation policy",
+        "ar": "سياسة الإلغاء",
+        "example": "Check the cancellation policy before paying."
       },
       {
-        "en": "She cancelled the booking immediately.",
-        "example": "Try using She cancelled the booking immediately. in a sentence."
+        "en": "booking reference",
+        "ar": "رقم الحجز",
+        "example": "Keep your booking reference safe."
       }
     ],
     "quiz": [
       {
-        "q": "She bought another ticket without checking.",
+        "q": "In “تغيير الحجز بسبب ظرف طارئ”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain a travel change to a customer-service agent.",
-          "Write an email asking an airline to change a booking and confirm any extra cost."
+          "The university moved my exam to the day before my flight.",
+          "I called customer service, explained the situation, and confirmed the new booking by email.",
+          "I checked the airline’s policy and found that changing the date would cost less than cancelling."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle تغيير الحجز بسبب ظرف طارئ. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about تغيير الحجز بسبب ظرف طارئ. Include the situation, your response, and the result.",
+    "repeat": "Would it be possible to change…?"
   },
   {
     "id": 8,
@@ -690,29 +702,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the guide advise the visitor to do?",
-        "example": "Try using What did the guide advise the visitor to do? in a sentence."
+        "en": "custom",
+        "ar": "عادة",
+        "example": "It is useful to learn about local customs."
       },
       {
-        "en": "Wait until the host invites them to sit.",
-        "example": "Try using Wait until the host invites them to sit. in a sentence."
+        "en": "host",
+        "ar": "مضيف",
+        "example": "The host welcomed us warmly."
       },
       {
-        "en": "Start eating before everyone arrives.",
-        "example": "Try using Start eating before everyone arrives. in a sentence."
+        "en": "respectful",
+        "ar": "محترم",
+        "example": "A respectful visitor asks before taking photos."
       }
     ],
     "quiz": [
       {
-        "q": "Bring an expensive gift.",
+        "q": "In “التعرف على عادات محلية”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Describe a custom visitors should know before entering a local home.",
-          "Write a short guide to two customs in your community."
+          "Following his advice helped me show respect and feel more comfortable.",
+          "He explained that guests usually remove their shoes and wait to be invited to sit.",
+          "Before visiting the family, I asked our local guide about common customs."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التعرف على عادات محلية. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التعرف على عادات محلية. Include the situation, your response, and the result.",
+    "repeat": "Is it customary to…?"
   },
   {
     "id": 9,
@@ -769,29 +787,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did the museum become the highlight of the trip?",
-        "example": "Try using Why did the museum become the highlight of the trip? in a sentence."
+        "en": "exhibition",
+        "ar": "معرض",
+        "example": "The exhibition displayed letters from the past."
       },
       {
-        "en": "The personal stories made the city’s history feel real.",
-        "example": "Try using The personal stories made the city’s history feel real. in a sentence."
+        "en": "local guide",
+        "ar": "مرشد محلي",
+        "example": "A local guide explained the history."
       },
       {
-        "en": "It was the cheapest place to visit.",
-        "example": "Try using It was the cheapest place to visit. in a sentence."
+        "en": "memorable",
+        "ar": "لا يُنسى",
+        "example": "It was a memorable afternoon."
       }
     ],
     "quiz": [
       {
-        "q": "It was the only building open.",
+        "q": "In “وصف تجربة سفر مميزة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Tell a friend about a place that surprised you during a trip.",
-          "Write a short travel review describing what made a visit memorable."
+          "However, a local guide told us about an exhibition of personal letters from the past.",
+          "I almost skipped the history museum because the weather was sunny.",
+          "The stories made the city’s history feel real, and the visit became the highlight of my trip."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle وصف تجربة سفر مميزة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about وصف تجربة سفر مميزة. Include the situation, your response, and the result.",
+    "repeat": "What stood out was…"
   },
   {
     "id": 10,
@@ -848,29 +872,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What helped the guest solve the problem?",
-        "example": "Try using What helped the guest solve the problem? in a sentence."
+        "en": "receptionist",
+        "ar": "موظف استقبال",
+        "example": "The receptionist checked our booking."
       },
       {
-        "en": "Showing the confirmation and calmly asking for another check.",
-        "example": "Try using Showing the confirmation and calmly asking for another check. in a sentence."
+        "en": "available",
+        "ar": "متاح",
+        "example": "A larger room was available."
       },
       {
-        "en": "Accepting the wrong room without asking.",
-        "example": "Try using Accepting the wrong room without asking. in a sentence."
+        "en": "alternative",
+        "ar": "بديل",
+        "example": "The hotel offered an alternative room."
       }
     ],
     "quiz": [
       {
-        "q": "Threatening the receptionist.",
+        "q": "In “حل مشكلة أثناء السفر”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain a hotel booking problem and request a reasonable solution.",
-          "Write a polite complaint to a hotel about a room that did not match your booking."
+          "When I arrived, the receptionist could not find the room type shown on my booking.",
+          "He checked the system and offered another room at no extra cost.",
+          "I showed him the confirmation and explained that I had paid for a larger room."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle حل مشكلة أثناء السفر. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about حل مشكلة أثناء السفر. Include the situation, your response, and the result.",
+    "repeat": "My booking confirmation says…"
   },
   {
     "id": 11,
@@ -927,29 +957,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What made Dina’s introduction effective?",
-        "example": "Try using What made Dina’s introduction effective? in a sentence."
+        "en": "responsibility",
+        "ar": "مسؤولية",
+        "example": "Customer support is one of my responsibilities."
       },
       {
-        "en": "She described responsibilities and gave relevant examples.",
-        "example": "Try using She described responsibilities and gave relevant examples. in a sentence."
+        "en": "relevant experience",
+        "ar": "خبرة ذات صلة",
+        "example": "Give examples of relevant experience."
       },
       {
-        "en": "She listed personal details unrelated to the job.",
-        "example": "Try using She listed personal details unrelated to the job. in a sentence."
+        "en": "strength",
+        "ar": "نقطة قوة",
+        "example": "Communication is one of her strengths."
       }
     ],
     "quiz": [
       {
-        "q": "She avoided describing her work.",
+        "q": "In “تقديم نفسك مهنيًا”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Introduce yourself for a job interview in about one minute.",
-          "Write a professional profile with your experience, strengths, and career goal."
+          "The interviewer asked follow-up questions, and I was able to explain my strengths clearly.",
+          "I focused on examples of solving customer problems rather than listing every task I had done.",
+          "I prepared a short summary of my experience before the online interview."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle تقديم نفسك مهنيًا. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about تقديم نفسك مهنيًا. Include the situation, your response, and the result.",
+    "repeat": "My main responsibility is…"
   },
   {
     "id": 12,
@@ -1006,29 +1042,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What remains before delivery?",
-        "example": "Try using What remains before delivery? in a sentence."
+        "en": "progress update",
+        "ar": "تحديث التقدم",
+        "example": "I sent a progress update to the team."
       },
       {
-        "en": "Two sections need changes based on the client’s feedback.",
-        "example": "Try using Two sections need changes based on the client’s feedback. in a sentence."
+        "en": "revision",
+        "ar": "مراجعة أو تعديل",
+        "example": "The client requested a revision."
       },
       {
-        "en": "The whole website must be started again.",
-        "example": "Try using The whole website must be started again. in a sentence."
+        "en": "delivery date",
+        "ar": "موعد التسليم",
+        "example": "The delivery date is Friday."
       }
     ],
     "quiz": [
       {
-        "q": "The team has not received the client’s comments.",
+        "q": "In “تحديث الفريق عن تقدم العمل”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Give a brief progress update about a task you are working on.",
-          "Write a weekly project update with completed work, remaining tasks, and one risk."
+          "Two pages still need changes because the client requested a different layout.",
+          "I completed the first version of the website and shared it with the team on Monday.",
+          "I suggested moving the review meeting to Thursday so we can check the revised version together."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle تحديث الفريق عن تقدم العمل. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about تحديث الفريق عن تقدم العمل. Include the situation, your response, and the result.",
+    "repeat": "So far, we have…"
   },
   {
     "id": 13,
@@ -1085,29 +1127,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What change did Fadi suggest?",
-        "example": "Try using What change did Fadi suggest? in a sentence."
+        "en": "agenda",
+        "ar": "جدول الأعمال",
+        "example": "The agenda was shared before the meeting."
       },
       {
-        "en": "Sharing routine updates before the meeting.",
-        "example": "Try using Sharing routine updates before the meeting. in a sentence."
+        "en": "proposal",
+        "ar": "مقترح",
+        "example": "He presented a proposal to the team."
       },
       {
-        "en": "Holding meetings every day.",
-        "example": "Try using Holding meetings every day. in a sentence."
+        "en": "decision",
+        "ar": "قرار",
+        "example": "We need a decision by Thursday."
       }
     ],
     "quiz": [
       {
-        "q": "Removing all team discussions.",
+        "q": "In “المشاركة في اجتماع”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Suggest one improvement during a team meeting.",
-          "Write a short meeting note with a proposal and the next action."
+          "Our weekly meetings often lasted more than an hour because every detail was discussed.",
+          "The team agreed to try the new format for a month and review the results.",
+          "I suggested sharing routine updates in a document and using meeting time for decisions."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle المشاركة في اجتماع. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about المشاركة في اجتماع. Include the situation, your response, and the result.",
+    "repeat": "May I suggest…?"
   },
   {
     "id": 14,
@@ -1164,29 +1212,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did the employee ask questions first?",
-        "example": "Try using Why did the employee ask questions first? in a sentence."
+        "en": "requirement",
+        "ar": "متطلب",
+        "example": "The brief did not explain every requirement."
       },
       {
-        "en": "To understand the audience and requirements before starting.",
-        "example": "Try using To understand the audience and requirements before starting. in a sentence."
+        "en": "scope",
+        "ar": "نطاق العمل",
+        "example": "Please confirm the scope of the task."
       },
       {
-        "en": "To delay the task.",
-        "example": "Try using To delay the task. in a sentence."
+        "en": "draft",
+        "ar": "مسودة",
+        "example": "I will send a draft for review."
       }
     ],
     "quiz": [
       {
-        "q": "Because the manager had cancelled the project.",
+        "q": "In “طلب توضيح مهمة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Ask a manager three questions to clarify an unclear task.",
-          "Write a message requesting clarification about a new assignment."
+          "The answers helped me plan the work and avoid preparing the wrong type of report.",
+          "Rather than making assumptions, I asked my manager about the audience, length, and deadline.",
+          "The project brief asked me to prepare a report, but it did not explain who would read it."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle طلب توضيح مهمة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about طلب توضيح مهمة. Include the situation, your response, and the result.",
+    "repeat": "Could you clarify what you mean by…?"
   },
   {
     "id": 15,
@@ -1243,29 +1297,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What made Huda’s feedback constructive?",
-        "example": "Try using What made Huda’s feedback constructive? in a sentence."
+        "en": "specific",
+        "ar": "محدد",
+        "example": "Try to make your feedback specific."
       },
       {
-        "en": "She recognised a strength and suggested a specific improvement.",
-        "example": "Try using She recognised a strength and suggested a specific improvement. in a sentence."
+        "en": "improvement",
+        "ar": "تحسين",
+        "example": "She suggested one useful improvement."
       },
       {
-        "en": "She criticised the whole presentation.",
-        "example": "Try using She criticised the whole presentation. in a sentence."
+        "en": "constructive",
+        "ar": "بنّاء",
+        "example": "Constructive feedback should be respectful."
       }
     ],
     "quiz": [
       {
-        "q": "She rewrote the slides without asking.",
+        "q": "In “تقديم ملاحظات بناءة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Give a colleague one positive comment and one useful suggestion.",
-          "Write feedback on a short presentation using respectful language."
+          "The content was strong, but some slides contained too much text.",
+          "My colleague asked me to review his presentation before the client meeting.",
+          "I praised the clear examples and suggested splitting the crowded slides into smaller sections."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle تقديم ملاحظات بناءة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about تقديم ملاحظات بناءة. Include the situation, your response, and the result.",
+    "repeat": "One thing that works well is…"
   },
   {
     "id": 16,
@@ -1322,29 +1382,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "How did the learner measure progress?",
-        "example": "Try using How did the learner measure progress? in a sentence."
+        "en": "measurable",
+        "ar": "قابل للقياس",
+        "example": "Choose a measurable learning goal."
       },
       {
-        "en": "By comparing weekly speaking recordings.",
-        "example": "Try using By comparing weekly speaking recordings. in a sentence."
+        "en": "routine",
+        "ar": "روتين",
+        "example": "A short daily routine can be effective."
       },
       {
-        "en": "By counting the number of grammar books bought.",
-        "example": "Try using By counting the number of grammar books bought. in a sentence."
+        "en": "target",
+        "ar": "هدف",
+        "example": "My target is to speak more confidently."
       }
     ],
     "quiz": [
       {
-        "q": "By studying only before the final test.",
+        "q": "In “اختيار هدف تعليمي”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Set a language-learning goal and explain how you will measure it.",
-          "Write a three-month learning plan with a weekly routine and a way to track progress."
+          "I used to study whenever I had free time, so my progress was difficult to measure.",
+          "After a month, I could compare my recordings and notice where I had improved.",
+          "I decided to practise speaking for fifteen minutes each day and record one short response every week."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle اختيار هدف تعليمي. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about اختيار هدف تعليمي. Include the situation, your response, and the result.",
+    "repeat": "set a realistic goal"
   },
   {
     "id": 17,
@@ -1401,29 +1467,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What caused the learner’s mistake?",
-        "example": "Try using What caused the learner’s mistake? in a sentence."
+        "en": "overlook",
+        "ar": "يغفل",
+        "example": "I overlooked an important word."
       },
       {
-        "en": "They missed an important word in the instruction.",
-        "example": "Try using They missed an important word in the instruction. in a sentence."
+        "en": "instruction",
+        "ar": "تعليمات",
+        "example": "Read the instruction carefully."
       },
       {
-        "en": "The course did not include any questions.",
-        "example": "Try using The course did not include any questions. in a sentence."
+        "en": "review",
+        "ar": "يراجع",
+        "example": "Review your mistakes after the test."
       }
     ],
     "quiz": [
       {
-        "q": "They had already completed the course.",
+        "q": "In “التعلم من الأخطاء”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Describe a mistake that taught you a useful lesson.",
-          "Write about one mistake, its cause, and what you will do differently."
+          "I realised that checking the key words in a question could prevent the same mistake.",
+          "Instead of moving on, I read the explanation and tried a similar question again.",
+          "I chose the wrong answer during an online course because I had misunderstood the instruction."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التعلم من الأخطاء. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التعلم من الأخطاء. Include the situation, your response, and the result.",
+    "repeat": "I overlooked…"
   },
   {
     "id": 18,
@@ -1480,29 +1552,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did Rana keep her plan flexible?",
-        "example": "Try using Why did Rana keep her plan flexible? in a sentence."
+        "en": "priority",
+        "ar": "أولوية",
+        "example": "Choose your main priority for the week."
       },
       {
-        "en": "Her work shifts changed and unexpected events could happen.",
-        "example": "Try using Her work shifts changed and unexpected events could happen. in a sentence."
+        "en": "schedule",
+        "ar": "جدول",
+        "example": "My schedule changes every week."
       },
       {
-        "en": "She did not have any study goals.",
-        "example": "Try using She did not have any study goals. in a sentence."
+        "en": "flexible",
+        "ar": "مرن",
+        "example": "A flexible plan is easier to maintain."
       }
     ],
     "quiz": [
       {
-        "q": "She wanted to study only at weekends.",
+        "q": "In “تنظيم وقت الدراسة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain how you organise a busy week.",
-          "Write a weekly timetable that includes study, work, and rest."
+          "I started choosing three priority tasks each Sunday and placing short study sessions around my shifts.",
+          "My work shifts changed every week, which made it difficult to follow a fixed study plan.",
+          "The plan was flexible enough to survive busy days without making me feel that I had failed."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle تنظيم وقت الدراسة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about تنظيم وقت الدراسة. Include the situation, your response, and the result.",
+    "repeat": "prioritise tasks"
   },
   {
     "id": 19,
@@ -1559,29 +1637,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did the student write down the confusing point?",
-        "example": "Try using Why did the student write down the confusing point? in a sentence."
+        "en": "explain",
+        "ar": "يشرح",
+        "example": "Could you explain the difference?"
       },
       {
-        "en": "To ask a specific question after the lecture.",
-        "example": "Try using To ask a specific question after the lecture. in a sentence."
+        "en": "example",
+        "ar": "مثال",
+        "example": "An example made the idea clearer."
       },
       {
-        "en": "To avoid listening to the lecture.",
-        "example": "Try using To avoid listening to the lecture. in a sentence."
+        "en": "in practice",
+        "ar": "عمليًا",
+        "example": "The method is useful in practice."
       }
     ],
     "quiz": [
       {
-        "q": "To copy the tutor’s notes.",
+        "q": "In “طلب المساعدة الأكاديمية”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Ask a teacher to explain a difficult idea and request an example.",
-          "Write a polite email asking for help with one topic from a course."
+          "I understood most of the lecture, but I was confused about the difference between two research methods.",
+          "The tutor used a simple example, which made the difference much easier to remember.",
+          "I wrote down the exact point I did not understand and visited the tutor after class."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle طلب المساعدة الأكاديمية. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about طلب المساعدة الأكاديمية. Include the situation, your response, and the result.",
+    "repeat": "I’m not quite sure what… means."
   },
   {
     "id": 20,
@@ -1638,29 +1722,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the learner choose to improve next?",
-        "example": "Try using What did the learner choose to improve next? in a sentence."
+        "en": "achievement",
+        "ar": "إنجاز",
+        "example": "Finishing the course was an achievement."
       },
       {
-        "en": "Listening speed through slightly more challenging material.",
-        "example": "Try using Listening speed through slightly more challenging material. in a sentence."
+        "en": "progress",
+        "ar": "تقدم",
+        "example": "I can see progress in my listening."
       },
       {
-        "en": "Pronunciation by stopping all listening practice.",
-        "example": "Try using Pronunciation by stopping all listening practice. in a sentence."
+        "en": "next step",
+        "ar": "الخطوة التالية",
+        "example": "My next step is to practise speaking."
       }
     ],
     "quiz": [
       {
-        "q": "Vocabulary by memorising unrelated word lists.",
+        "q": "In “تقييم التقدم”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Describe your progress in a skill and identify one next step.",
-          "Write a short progress review with one achievement and one area to improve."
+          "I still need to improve my listening speed, so I chose material that is slightly more challenging.",
+          "After six weeks of daily listening, I could follow the main ideas and recognise more expressions.",
+          "At the beginning, I struggled to understand short podcasts without subtitles."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle تقييم التقدم. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about تقييم التقدم. Include the situation, your response, and the result.",
+    "repeat": "make progress"
   },
   {
     "id": 21,
@@ -1717,29 +1807,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What change did Salma make?",
-        "example": "Try using What change did Salma make? in a sentence."
+        "en": "energetic",
+        "ar": "مفعم بالنشاط",
+        "example": "I feel more energetic after walking."
       },
       {
-        "en": "She started taking a walk after lunch.",
-        "example": "Try using She started taking a walk after lunch. in a sentence."
+        "en": "break",
+        "ar": "استراحة",
+        "example": "Take a short break after lunch."
       },
       {
-        "en": "She stopped taking breaks at work.",
-        "example": "Try using She stopped taking breaks at work. in a sentence."
+        "en": "concentrate",
+        "ar": "يركز",
+        "example": "It is easier to concentrate in a quiet room."
       }
     ],
     "quiz": [
       {
-        "q": "She began checking her phone more often.",
+        "q": "In “شرح تغير في العادات الصحية”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Describe one healthy habit and how it affects your day.",
-          "Write about a small lifestyle change you would like to maintain."
+          "I began taking a twenty-minute walk after lunch instead of checking my phone during the break.",
+          "I often felt tired after spending most of the day at my desk.",
+          "After a few weeks, I felt more energetic and found it easier to concentrate in the afternoon."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle شرح تغير في العادات الصحية. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about شرح تغير في العادات الصحية. Include the situation, your response, and the result.",
+    "repeat": "build a habit"
   },
   {
     "id": 22,
@@ -1796,29 +1892,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What helped Tarek manage the pressure?",
-        "example": "Try using What helped Tarek manage the pressure? in a sentence."
+        "en": "overwhelmed",
+        "ar": "مثقل بالضغوط",
+        "example": "She felt overwhelmed by the deadlines."
       },
       {
-        "en": "He organised urgent tasks and discussed a possible deadline change.",
-        "example": "Try using He organised urgent tasks and discussed a possible deadline change. in a sentence."
+        "en": "workload",
+        "ar": "عبء العمل",
+        "example": "My workload increased this month."
       },
       {
-        "en": "He ignored every deadline.",
-        "example": "Try using He ignored every deadline. in a sentence."
+        "en": "urgent",
+        "ar": "عاجل",
+        "example": "We should deal with urgent tasks first."
       }
     ],
     "quiz": [
       {
-        "q": "He accepted extra work without discussion.",
+        "q": "In “التعامل مع ضغط الحياة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain a practical way to manage a busy or stressful week.",
-          "Write a message asking for help when your workload becomes difficult to manage."
+          "Several deadlines arrived in the same week, and I began to feel overwhelmed.",
+          "Having a clear plan did not remove every problem, but it made the situation easier to manage.",
+          "I spoke to my manager, listed the urgent tasks, and asked whether one deadline could be moved."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التعامل مع ضغط الحياة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التعامل مع ضغط الحياة. Include the situation, your response, and the result.",
+    "repeat": "feel overwhelmed"
   },
   {
     "id": 23,
@@ -1875,29 +1977,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What was Ola’s decision?",
-        "example": "Try using What was Ola’s decision? in a sentence."
+        "en": "commute",
+        "ar": "التنقل اليومي",
+        "example": "My commute takes forty minutes."
       },
       {
-        "en": "Use the bus most days and the car when necessary.",
-        "example": "Try using Use the bus most days and the car when necessary. in a sentence."
+        "en": "convenient",
+        "ar": "ملائم",
+        "example": "The bus is convenient for my route."
       },
       {
-        "en": "Sell the car and stop travelling.",
-        "example": "Try using Sell the car and stop travelling. in a sentence."
+        "en": "compromise",
+        "ar": "حل وسط",
+        "example": "We found a reasonable compromise."
       }
     ],
     "quiz": [
       {
-        "q": "Drive every day to save money.",
+        "q": "In “مناقشة خيارات نمط الحياة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Compare two ways of travelling to work and explain your choice.",
-          "Write a paragraph comparing two lifestyle options using advantages and disadvantages."
+          "I decided to use the bus on most days and keep the car for days when I really need it.",
+          "However, public transport is cheaper and allows me to read instead of concentrating on traffic.",
+          "Driving gives me more control over my journey, especially when I finish late."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle مناقشة خيارات نمط الحياة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about مناقشة خيارات نمط الحياة. Include the situation, your response, and the result.",
+    "repeat": "the main advantage is…"
   },
   {
     "id": 24,
@@ -1954,29 +2062,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did the patient keep notes before the appointment?",
-        "example": "Try using Why did the patient keep notes before the appointment? in a sentence."
+        "en": "symptom",
+        "ar": "عَرَض",
+        "example": "Write down when each symptom appears."
       },
       {
-        "en": "To describe the timing and pattern of the symptoms accurately.",
-        "example": "Try using To describe the timing and pattern of the symptoms accurately. in a sentence."
+        "en": "appointment",
+        "ar": "موعد",
+        "example": "I have a medical appointment tomorrow."
       },
       {
-        "en": "To decide on a treatment without advice.",
-        "example": "Try using To decide on a treatment without advice. in a sentence."
+        "en": "frequency",
+        "ar": "معدل التكرار",
+        "example": "The doctor asked about the frequency of the pain."
       }
     ],
     "quiz": [
       {
-        "q": "To avoid answering the doctor’s questions.",
+        "q": "In “التواصل مع مختص صحي”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Practise describing when a symptom occurs and how often.",
-          "Write a short list of neutral questions to ask during a health appointment."
+          "Before the appointment, I noted when the headaches started and what I had eaten or done.",
+          "I had been getting headaches in the afternoon, but they did not happen every day.",
+          "The doctor asked several questions and explained what information would be useful to monitor."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التواصل مع مختص صحي. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التواصل مع مختص صحي. Include the situation, your response, and the result.",
+    "repeat": "I’ve been experiencing…"
   },
   {
     "id": 25,
@@ -2033,29 +2147,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did the suggestion work for the friend?",
-        "example": "Try using Why did the suggestion work for the friend? in a sentence."
+        "en": "encourage",
+        "ar": "يشجع",
+        "example": "Small steps can encourage a new habit."
       },
       {
-        "en": "It was a small and realistic first step.",
-        "example": "Try using It was a small and realistic first step. in a sentence."
+        "en": "gradually",
+        "ar": "تدريجيًا",
+        "example": "Increase the distance gradually."
       },
       {
-        "en": "It required joining an expensive gym immediately.",
-        "example": "Try using It required joining an expensive gym immediately. in a sentence."
+        "en": "realistic",
+        "ar": "واقعي",
+        "example": "Choose a realistic exercise plan."
       }
     ],
     "quiz": [
       {
-        "q": "It involved exercising for several hours each day.",
+        "q": "In “تشجيع صديق على التغيير”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Encourage someone to make a small positive change without pressuring them.",
-          "Write a supportive message suggesting one realistic first step."
+          "My friend wanted to become more active but felt uncomfortable joining a gym.",
+          "After two weeks, he felt ready to try a beginner’s class on his own.",
+          "I suggested starting with short walks together rather than making a demanding plan."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle تشجيع صديق على التغيير. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about تشجيع صديق على التغيير. Include the situation, your response, and the result.",
+    "repeat": "start small"
   },
   {
     "id": 26,
@@ -2112,29 +2232,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What information did the customer provide?",
-        "example": "Try using What information did the customer provide? in a sentence."
+        "en": "parcel",
+        "ar": "طرد",
+        "example": "The parcel arrived three days late."
       },
       {
-        "en": "The reference number and a clear description of the delay.",
-        "example": "Try using The reference number and a clear description of the delay. in a sentence."
+        "en": "tracking",
+        "ar": "تتبع",
+        "example": "The tracking page had not changed."
       },
       {
-        "en": "A password for the tracking website.",
-        "example": "Try using A password for the tracking website. in a sentence."
+        "en": "reference",
+        "ar": "رقم مرجعي",
+        "example": "The agent asked for the reference number."
       }
     ],
     "quiz": [
       {
-        "q": "An unrelated order number.",
+        "q": "In “تقديم شكوى لخدمة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain a delayed service and ask what will happen next.",
-          "Write a polite complaint about a delivery that has not arrived."
+          "The agent apologised, checked the parcel’s location, and arranged a new delivery date.",
+          "I contacted the delivery company with my reference number and explained the delay.",
+          "My parcel was due on Tuesday, but the tracking page had not changed for three days."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle تقديم شكوى لخدمة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about تقديم شكوى لخدمة. Include the situation, your response, and the result.",
+    "repeat": "I’m contacting you about…"
   },
   {
     "id": 27,
@@ -2191,29 +2317,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the customer ask the company to do?",
-        "example": "Try using What did the customer ask the company to do? in a sentence."
+        "en": "statement",
+        "ar": "كشف حساب",
+        "example": "Compare the statement with last month’s bill."
       },
       {
-        "en": "Explain the charge and review whether it was added by mistake.",
-        "example": "Try using Explain the charge and review whether it was added by mistake. in a sentence."
+        "en": "charge",
+        "ar": "رسوم",
+        "example": "There was an extra charge on the bill."
       },
       {
-        "en": "Cancel the internet service immediately.",
-        "example": "Try using Cancel the internet service immediately. in a sentence."
+        "en": "dispute",
+        "ar": "يعترض على",
+        "example": "I want to dispute this charge."
       }
     ],
     "quiz": [
       {
-        "q": "Pay the bill without checking it.",
+        "q": "In “مناقشة فاتورة غير صحيحة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Ask a service provider to explain an unexpected charge.",
-          "Write a message disputing a charge and requesting a corrected bill."
+          "I compared the bill with last month’s statement and noticed a charge for a service I had never requested.",
+          "My internet bill was higher than usual, although I had not changed my package.",
+          "I asked the company to explain the charge and review it before the payment date."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle مناقشة فاتورة غير صحيحة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about مناقشة فاتورة غير صحيحة. Include the situation, your response, and the result.",
+    "repeat": "Could you explain this charge?"
   },
   {
     "id": 28,
@@ -2270,29 +2402,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What helped the buyer negotiate a lower price?",
-        "example": "Try using What helped the buyer negotiate a lower price? in a sentence."
+        "en": "counter-offer",
+        "ar": "عرض مقابل",
+        "example": "The buyer made a polite counter-offer."
       },
       {
-        "en": "They made a reasonable offer and offered to collect the desk that day.",
-        "example": "Try using They made a reasonable offer and offered to collect the desk that day. in a sentence."
+        "en": "collect",
+        "ar": "يستلم",
+        "example": "I can collect the desk today."
       },
       {
-        "en": "They criticised the seller personally.",
-        "example": "Try using They criticised the seller personally. in a sentence."
+        "en": "negotiate",
+        "ar": "يفاوض",
+        "example": "They negotiated a lower price."
       }
     ],
     "quiz": [
       {
-        "q": "They refused to discuss any price.",
+        "q": "In “التفاوض على سعر”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Role-play negotiating a price for a second-hand item.",
-          "Write a short dialogue in which a buyer makes a polite counter-offer."
+          "The desk was in good condition, but the seller’s price was above my budget.",
+          "We agreed on a lower price because I could collect it the same afternoon.",
+          "I pointed out that I would need to arrange transport and asked whether the price was flexible."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التفاوض على سعر. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التفاوض على سعر. Include the situation, your response, and the result.",
+    "repeat": "Would you consider…?"
   },
   {
     "id": 29,
@@ -2349,29 +2487,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did the buyer choose the more expensive laptop?",
-        "example": "Try using Why did the buyer choose the more expensive laptop? in a sentence."
+        "en": "warranty",
+        "ar": "ضمان",
+        "example": "The laptop has a two-year warranty."
       },
       {
-        "en": "Its performance and longer warranty suited their needs.",
-        "example": "Try using Its performance and longer warranty suited their needs. in a sentence."
+        "en": "performance",
+        "ar": "أداء",
+        "example": "Performance matters for design software."
       },
       {
-        "en": "It had the most attractive colour.",
-        "example": "Try using It had the most attractive colour. in a sentence."
+        "en": "feature",
+        "ar": "ميزة",
+        "example": "Compare each feature before buying."
       }
     ],
     "quiz": [
       {
-        "q": "The shop assistant insisted on it.",
+        "q": "In “اتخاذ قرار شراء مدروس”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Compare two products and explain which offers better value.",
-          "Write a short product comparison using price, features, and warranty."
+          "I chose the second laptop because the longer warranty and better performance justified the extra cost.",
+          "I compared the specifications and checked whether the more expensive model could handle the software I needed.",
+          "One laptop was cheaper, but it had less memory and only a short warranty."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle اتخاذ قرار شراء مدروس. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about اتخاذ قرار شراء مدروس. Include the situation, your response, and the result.",
+    "repeat": "value for money"
   },
   {
     "id": 30,
@@ -2428,29 +2572,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the customer do before visiting the shop?",
-        "example": "Try using What did the customer do before visiting the shop? in a sentence."
+        "en": "refund",
+        "ar": "استرداد المال",
+        "example": "The shop offered a refund."
       },
       {
-        "en": "Tested the headphones with another device and checked the return policy.",
-        "example": "Try using Tested the headphones with another device and checked the return policy. in a sentence."
+        "en": "replacement",
+        "ar": "استبدال",
+        "example": "I asked for a replacement."
       },
       {
-        "en": "Threw away the receipt.",
-        "example": "Try using Threw away the receipt. in a sentence."
+        "en": "receipt",
+        "ar": "إيصال",
+        "example": "Keep the receipt after purchase."
       }
     ],
     "quiz": [
       {
-        "q": "Bought another pair without checking the problem.",
+        "q": "In “إرجاع منتج أو استبداله”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain why you want to return or replace a product.",
-          "Write a short message requesting a replacement for a faulty item."
+          "I tested them with another device and checked the return policy before visiting the shop.",
+          "The headphones connected to my phone, but the sound kept cutting out.",
+          "The shop assistant confirmed the fault and offered a replacement rather than a refund."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle إرجاع منتج أو استبداله. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about إرجاع منتج أو استبداله. Include the situation, your response, and the result.",
+    "repeat": "I’d like to request a replacement."
   },
   {
     "id": 31,
@@ -2507,29 +2657,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "How did the writer discover the announcement was old?",
-        "example": "Try using How did the writer discover the announcement was old? in a sentence."
+        "en": "claim",
+        "ar": "ادعاء",
+        "example": "Check a claim before sharing it."
       },
       {
-        "en": "By checking the official website and reliable news sources.",
-        "example": "Try using By checking the official website and reliable news sources. in a sentence."
+        "en": "reliable source",
+        "ar": "مصدر موثوق",
+        "example": "Use a reliable source for confirmation."
       },
       {
-        "en": "By asking how many people had shared it.",
-        "example": "Try using By asking how many people had shared it. in a sentence."
+        "en": "announcement",
+        "ar": "إعلان",
+        "example": "The announcement was out of date."
       }
     ],
     "quiz": [
       {
-        "q": "By trusting the message’s headline.",
+        "q": "In “التحقق من خبر متداول”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain how you would verify a surprising online claim.",
-          "Write a short reply telling a friend why a source should be checked."
+          "A message in our family group claimed that schools would close the next day.",
+          "The announcement turned out to be old, so I shared the official update instead.",
+          "Before forwarding it, I checked the education ministry’s website and two reliable news sources."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التحقق من خبر متداول. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التحقق من خبر متداول. Include the situation, your response, and the result.",
+    "repeat": "check the source"
   },
   {
     "id": 32,
@@ -2586,29 +2742,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did the user deny access?",
-        "example": "Try using Why did the user deny access? in a sentence."
+        "en": "permission",
+        "ar": "إذن",
+        "example": "The app requested permission to use my location."
       },
       {
-        "en": "The requested information was not needed for the app’s main function.",
-        "example": "Try using The requested information was not needed for the app’s main function. in a sentence."
+        "en": "access",
+        "ar": "وصول",
+        "example": "Deny access when it is unnecessary."
       },
       {
-        "en": "The app was too expensive.",
-        "example": "Try using The app was too expensive. in a sentence."
+        "en": "privacy",
+        "ar": "خصوصية",
+        "example": "Privacy settings protect personal information."
       }
     ],
     "quiz": [
       {
-        "q": "The user wanted to stop editing photos.",
+        "q": "In “مناقشة الخصوصية الرقمية”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain which permissions an app should have and why.",
-          "Write three practical tips for protecting personal information online."
+          "I denied those permissions and chose an app that collected less personal information.",
+          "I checked the permissions and realised that neither was necessary for editing pictures.",
+          "A new photo app asked for access to my contacts and location."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle مناقشة الخصوصية الرقمية. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about مناقشة الخصوصية الرقمية. Include the situation, your response, and the result.",
+    "repeat": "grant access"
   },
   {
     "id": 33,
@@ -2665,29 +2827,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What solved the microphone problem?",
-        "example": "Try using What solved the microphone problem? in a sentence."
+        "en": "microphone",
+        "ar": "ميكروفون",
+        "example": "The microphone stopped working."
       },
       {
-        "en": "Allowing the browser to use the microphone again.",
-        "example": "Try using Allowing the browser to use the microphone again. in a sentence."
+        "en": "input",
+        "ar": "إدخال",
+        "example": "Select the correct audio input."
       },
       {
-        "en": "Buying a new computer immediately.",
-        "example": "Try using Buying a new computer immediately. in a sentence."
+        "en": "settings",
+        "ar": "إعدادات",
+        "example": "Check the browser settings."
       }
     ],
     "quiz": [
       {
-        "q": "Turning off the meeting.",
+        "q": "In “حل مشكلة تقنية”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Describe a technical problem and the steps you would take to solve it.",
-          "Write clear instructions for fixing a common audio problem."
+          "I checked the cable, selected the correct input device, and restarted the application.",
+          "My microphone worked during the test, but it stopped responding when the meeting began.",
+          "The sound returned after I allowed the browser to use the microphone again."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle حل مشكلة تقنية. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about حل مشكلة تقنية. Include the situation, your response, and the result.",
+    "repeat": "troubleshoot a problem"
   },
   {
     "id": 34,
@@ -2744,29 +2912,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Who would benefit most from the app?",
-        "example": "Try using Who would benefit most from the app? in a sentence."
+        "en": "review",
+        "ar": "مراجعة",
+        "example": "The review explains the main strengths."
       },
       {
-        "en": "Students who need a basic planner.",
-        "example": "Try using Students who need a basic planner. in a sentence."
+        "en": "drawback",
+        "ar": "عيب",
+        "example": "The main drawback is limited storage."
       },
       {
-        "en": "Large teams managing complex projects.",
-        "example": "Try using Large teams managing complex projects. in a sentence."
+        "en": "recommend",
+        "ar": "يوصي",
+        "example": "I would recommend it to students."
       }
     ],
     "quiz": [
       {
-        "q": "People who need unlimited storage for free.",
+        "q": "In “مراجعة تطبيق أو خدمة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Review a digital service by describing its strengths and weaknesses.",
-          "Write a balanced review of an app you have used."
+          "The app has a simple design and makes it easy to organise tasks by project.",
+          "I would recommend it to students who need a basic planner, but not to teams managing large projects.",
+          "However, notifications arrive too frequently, and the free version has limited storage."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle مراجعة تطبيق أو خدمة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about مراجعة تطبيق أو خدمة. Include the situation, your response, and the result.",
+    "repeat": "easy to navigate"
   },
   {
     "id": 35,
@@ -2823,29 +2997,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "How did User B disagree respectfully?",
-        "example": "Try using How did User B disagree respectfully? in a sentence."
+        "en": "disagree",
+        "ar": "يختلف في الرأي",
+        "example": "You can disagree without being rude."
       },
       {
-        "en": "They shared personal experience and recognised another point of view.",
-        "example": "Try using They shared personal experience and recognised another point of view. in a sentence."
+        "en": "argument",
+        "ar": "حجة",
+        "example": "She explained her argument clearly."
       },
       {
-        "en": "They insulted the other user.",
-        "example": "Try using They insulted the other user. in a sentence."
+        "en": "respectful",
+        "ar": "محترم",
+        "example": "Keep online discussions respectful."
       }
     ],
     "quiz": [
       {
-        "q": "They repeated the same claim without reasons.",
+        "q": "In “التعامل مع اختلاف الآراء عبر الإنترنت”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Respond politely to an opinion you disagree with online.",
-          "Write a short balanced comment about the advantages and limits of online learning."
+          "I explained my experience and asked what had made online learning difficult for them.",
+          "I disagreed because I had learned practical skills online, but I recognised that some learners need face-to-face support.",
+          "A user posted that online courses were always less effective than classroom lessons."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التعامل مع اختلاف الآراء عبر الإنترنت. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التعامل مع اختلاف الآراء عبر الإنترنت. Include the situation, your response, and the result.",
+    "repeat": "I see your point, but…"
   },
   {
     "id": 36,
@@ -2902,29 +3082,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did the evening go smoothly?",
-        "example": "Try using Why did the evening go smoothly? in a sentence."
+        "en": "organise",
+        "ar": "ينظم",
+        "example": "We need to organise the guest list."
       },
       {
-        "en": "The group agreed on a budget and divided the tasks.",
-        "example": "Try using The group agreed on a budget and divided the tasks. in a sentence."
+        "en": "share responsibility",
+        "ar": "يتقاسم المسؤولية",
+        "example": "The group shared responsibility."
       },
       {
-        "en": "One person organised everything alone.",
-        "example": "Try using One person organised everything alone. in a sentence."
+        "en": "budget",
+        "ar": "ميزانية",
+        "example": "We agreed on a small budget."
       }
     ],
     "quiz": [
       {
-        "q": "They changed the plan at the last minute.",
+        "q": "In “تنظيم مناسبة مشتركة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Plan a small event and assign responsibilities to three people.",
-          "Write a message confirming an event plan, budget, and tasks."
+          "We agreed on a budget, chose a restaurant, and divided tasks such as invitations and transport.",
+          "We wanted to organise a farewell dinner without asking one person to do everything.",
+          "Because everyone knew their responsibility, the evening went smoothly."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle تنظيم مناسبة مشتركة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about تنظيم مناسبة مشتركة. Include the situation, your response, and the result.",
+    "repeat": "take responsibility for"
   },
   {
     "id": 37,
@@ -2981,29 +3167,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What made the apology effective?",
-        "example": "Try using What made the apology effective? in a sentence."
+        "en": "apologise",
+        "ar": "يعتذر",
+        "example": "I wanted to apologise for the delay."
       },
       {
-        "en": "It was direct and accepted responsibility without inventing an excuse.",
-        "example": "Try using It was direct and accepted responsibility without inventing an excuse. in a sentence."
+        "en": "honest",
+        "ar": "صادق",
+        "example": "An honest apology builds trust."
       },
       {
-        "en": "It blamed the friend for sending a message.",
-        "example": "Try using It blamed the friend for sending a message. in a sentence."
+        "en": "arrangement",
+        "ar": "ترتيب",
+        "example": "We made a new arrangement."
       }
     ],
     "quiz": [
       {
-        "q": "It ignored the missed invitation.",
+        "q": "In “الاعتذار عن موقف محرج”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Apologise for forgetting an arrangement and suggest a way forward.",
-          "Write a sincere apology message for a delayed reply."
+          "I promised to reply to my friend’s invitation, but a busy week made me forget.",
+          "My friend appreciated the honest apology, and we arranged another date.",
+          "When I noticed the message, I apologised directly instead of pretending I had not seen it."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle الاعتذار عن موقف محرج. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about الاعتذار عن موقف محرج. Include the situation, your response, and the result.",
+    "repeat": "I should have…"
   },
   {
     "id": 38,
@@ -3060,29 +3252,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the colleague say the help had done?",
-        "example": "Try using What did the colleague say the help had done? in a sentence."
+        "en": "appreciate",
+        "ar": "يقدّر",
+        "example": "I appreciate your help."
       },
       {
-        "en": "It saved time and reduced stress.",
-        "example": "Try using It saved time and reduced stress. in a sentence."
+        "en": "guidance",
+        "ar": "إرشاد",
+        "example": "Her guidance saved me time."
       },
       {
-        "en": "It made the system more expensive.",
-        "example": "Try using It made the system more expensive. in a sentence."
+        "en": "supportive",
+        "ar": "مساند",
+        "example": "The team was supportive."
       }
     ],
     "quiz": [
       {
-        "q": "It removed the need for training.",
+        "q": "In “التعبير عن الامتنان”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Thank someone for a specific action and explain its effect.",
-          "Write a short thank-you note to someone who supported you."
+          "Her message reminded me that small acts of support can make a real difference.",
+          "A few weeks later, she told me that the guidance had saved her time and reduced her stress.",
+          "My colleague was struggling with a new reporting system, so I showed her how I used it."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التعبير عن الامتنان. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التعبير عن الامتنان. Include the situation, your response, and the result.",
+    "repeat": "I really appreciate…"
   },
   {
     "id": 39,
@@ -3139,29 +3337,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the volunteer teach the children?",
-        "example": "Try using What did the volunteer teach the children? in a sentence."
+        "en": "workshop",
+        "ar": "ورشة عمل",
+        "example": "The workshop taught basic computer skills."
       },
       {
-        "en": "Typing skills and safe ways to search for information.",
-        "example": "Try using Typing skills and safe ways to search for information. in a sentence."
+        "en": "participant",
+        "ar": "مشارك",
+        "example": "Each participant had a laptop."
       },
       {
-        "en": "How to buy a new computer.",
-        "example": "Try using How to buy a new computer. in a sentence."
+        "en": "contribute",
+        "ar": "يساهم",
+        "example": "Everyone can contribute in a different way."
       }
     ],
     "quiz": [
       {
-        "q": "How to create social media accounts.",
+        "q": "In “التطوع في المجتمع”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Describe a volunteer activity that could help your community.",
-          "Write a short invitation encouraging people to volunteer."
+          "I helped children practise typing and showed them how to search for information safely.",
+          "Our community centre needed volunteers for a weekend digital-skills programme.",
+          "The children became more confident, and the organisers asked us to run another session."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التطوع في المجتمع. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التطوع في المجتمع. Include the situation, your response, and the result.",
+    "repeat": "give your time"
   },
   {
     "id": 40,
@@ -3218,29 +3422,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "How did the speaker respond?",
-        "example": "Try using How did the speaker respond? in a sentence."
+        "en": "boundary",
+        "ar": "حد",
+        "example": "It is important to communicate a boundary."
       },
       {
-        "en": "They stated a preference and offered a practical alternative.",
-        "example": "Try using They stated a preference and offered a practical alternative. in a sentence."
+        "en": "private",
+        "ar": "خاص",
+        "example": "Keep private information safe."
       },
       {
-        "en": "They criticised the group members.",
-        "example": "Try using They criticised the group members. in a sentence."
+        "en": "prefer",
+        "ar": "يفضل",
+        "example": "I prefer to use the work chat."
       }
     ],
     "quiz": [
       {
-        "q": "They left the workplace chat.",
+        "q": "In “مناقشة حدود شخصية”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Practise politely saying no while offering another option.",
-          "Write a short message explaining a personal boundary respectfully."
+          "My colleagues created a social group and asked everyone to share personal phone numbers.",
+          "I explained my preference and suggested using the company chat for work messages.",
+          "I wanted to stay friendly, but I preferred to keep my private number separate from work groups."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle مناقشة حدود شخصية. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about مناقشة حدود شخصية. Include the situation, your response, and the result.",
+    "repeat": "I’d prefer to…"
   },
   {
     "id": 41,
@@ -3297,29 +3507,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the organisers agree to do?",
-        "example": "Try using What did the organisers agree to do? in a sentence."
+        "en": "disposable",
+        "ar": "للاستخدام مرة واحدة",
+        "example": "Disposable cups create waste."
       },
       {
-        "en": "Test reusable cups and recycling bins at the next event.",
-        "example": "Try using Test reusable cups and recycling bins at the next event. in a sentence."
+        "en": "reusable",
+        "ar": "قابل لإعادة الاستخدام",
+        "example": "Reusable bottles reduce plastic."
       },
       {
-        "en": "Cancel all neighbourhood events.",
-        "example": "Try using Cancel all neighbourhood events. in a sentence."
+        "en": "waste",
+        "ar": "نفايات",
+        "example": "The event produced less waste this year."
       }
     ],
     "quiz": [
       {
-        "q": "Ask visitors to bring disposable cups.",
+        "q": "In “مناقشة تقليل النفايات”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Suggest two ways to reduce waste at a local event.",
-          "Write a short proposal for a cleaner community event."
+          "The organisers agreed to test the idea at the next event and compare the amount of waste.",
+          "I suggested providing reusable cups and placing clearly labelled recycling bins near the serving area.",
+          "Our neighbourhood events produced large bags of disposable cups after each weekend."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle مناقشة تقليل النفايات. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about مناقشة تقليل النفايات. Include the situation, your response, and the result.",
+    "repeat": "single-use"
   },
   {
     "id": 42,
@@ -3376,29 +3592,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the proposal request?",
-        "example": "Try using What did the proposal request? in a sentence."
+        "en": "passenger",
+        "ar": "راكب",
+        "example": "Passengers asked for a timetable."
       },
       {
-        "en": "A shelter and a clear timetable at the bus stop.",
-        "example": "Try using A shelter and a clear timetable at the bus stop. in a sentence."
+        "en": "shelter",
+        "ar": "مظلة انتظار",
+        "example": "The shelter protects people from rain."
       },
       {
-        "en": "A new road through the neighbourhood.",
-        "example": "Try using A new road through the neighbourhood. in a sentence."
+        "en": "council",
+        "ar": "مجلس محلي",
+        "example": "The council reviewed the proposal."
       }
     ],
     "quiz": [
       {
-        "q": "Free taxis for every passenger.",
+        "q": "In “اقتراح تحسين للمواصلات”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Describe a transport problem and suggest a realistic improvement.",
-          "Write a short proposal to your local council about a bus stop."
+          "I collected comments from regular passengers and sent a short proposal to the local council.",
+          "People often waited in the sun because the bus stop had no shelter or timetable.",
+          "The council replied that it would review the location during its next transport inspection."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle اقتراح تحسين للمواصلات. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about اقتراح تحسين للمواصلات. Include the situation, your response, and the result.",
+    "repeat": "public transport"
   },
   {
     "id": 43,
@@ -3455,29 +3677,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What happened after the family changed its habits?",
-        "example": "Try using What happened after the family changed its habits? in a sentence."
+        "en": "consumption",
+        "ar": "استهلاك",
+        "example": "Energy consumption increased in summer."
       },
       {
-        "en": "The bill became lower while the home stayed comfortable.",
-        "example": "Try using The bill became lower while the home stayed comfortable. in a sentence."
+        "en": "efficient",
+        "ar": "كفء",
+        "example": "Efficient bulbs use less electricity."
       },
       {
-        "en": "The family stopped using electricity completely.",
-        "example": "Try using The family stopped using electricity completely. in a sentence."
+        "en": "device",
+        "ar": "جهاز",
+        "example": "Switch off each unused device."
       }
     ],
     "quiz": [
       {
-        "q": "The bill increased because they used more devices.",
+        "q": "In “التحدث عن استهلاك الطاقة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain three ways a household can save energy.",
-          "Write a short set of energy-saving tips for your family."
+          "Our electricity bill increased during the summer, so we looked for simple changes.",
+          "The next bill was lower, and the house remained comfortable.",
+          "We adjusted the air conditioner, switched off unused lights, and washed clothes at cooler times."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التحدث عن استهلاك الطاقة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التحدث عن استهلاك الطاقة. Include the situation, your response, and the result.",
+    "repeat": "energy consumption"
   },
   {
     "id": 44,
@@ -3534,29 +3762,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What made the clean-up successful?",
-        "example": "Try using What made the clean-up successful? in a sentence."
+        "en": "neighbourhood",
+        "ar": "حي",
+        "example": "The neighbourhood organised a clean-up."
       },
       {
-        "en": "Neighbours joined in and local businesses offered support.",
-        "example": "Try using Neighbours joined in and local businesses offered support. in a sentence."
+        "en": "equipment",
+        "ar": "معدات",
+        "example": "Bring basic cleaning equipment."
       },
       {
-        "en": "The organisers worked without telling anyone.",
-        "example": "Try using The organisers worked without telling anyone. in a sentence."
+        "en": "donation",
+        "ar": "تبرع",
+        "example": "The shop made a donation."
       }
     ],
     "quiz": [
       {
-        "q": "The park was closed to the public.",
+        "q": "In “المشاركة في مبادرة محلية”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Invite people to join a local community activity.",
-          "Write an announcement with the purpose, date, and items participants should bring."
+          "More people joined than we expected, and the local shop donated drinking water.",
+          "I spoke to neighbours and arranged a Saturday clean-up with gloves and rubbish bags.",
+          "A small park near our building had become full of litter and broken branches."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle المشاركة في مبادرة محلية. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about المشاركة في مبادرة محلية. Include the situation, your response, and the result.",
+    "repeat": "take part in"
   },
   {
     "id": 45,
@@ -3613,29 +3847,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "Why did the group compare the options?",
-        "example": "Try using Why did the group compare the options? in a sentence."
+        "en": "congestion",
+        "ar": "ازدحام",
+        "example": "Traffic congestion is worse at school time."
       },
       {
-        "en": "To consider cost, safety, and likely results before deciding.",
-        "example": "Try using To consider cost, safety, and likely results before deciding. in a sentence."
+        "en": "supervised",
+        "ar": "تحت الإشراف",
+        "example": "A supervised walking group may be safer."
       },
       {
-        "en": "To choose the most expensive option.",
-        "example": "Try using To choose the most expensive option. in a sentence."
+        "en": "pilot",
+        "ar": "تجريبي",
+        "example": "The school started a pilot project."
       }
     ],
     "quiz": [
       {
-        "q": "To avoid involving parents.",
+        "q": "In “مقارنة حلول لمشكلة عامة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Compare two solutions to a local problem and recommend one.",
-          "Write a short comparison that includes benefits and possible disadvantages."
+          "Some parents suggested widening the road, while others proposed a walking bus for nearby students.",
+          "Traffic became very heavy outside the school because most parents arrived by car at the same time.",
+          "We compared cost, safety, and likely results before recommending a small pilot scheme."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle مقارنة حلول لمشكلة عامة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about مقارنة حلول لمشكلة عامة. Include the situation, your response, and the result.",
+    "repeat": "one possible solution"
   },
   {
     "id": 46,
@@ -3692,29 +3932,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "How did they deal with the road closure?",
-        "example": "Try using How did they deal with the road closure? in a sentence."
+        "en": "closure",
+        "ar": "إغلاق",
+        "example": "The road closure caused a delay."
       },
       {
-        "en": "They checked traffic information and chose another route.",
-        "example": "Try using They checked traffic information and chose another route. in a sentence."
+        "en": "route",
+        "ar": "مسار",
+        "example": "We found a different route."
       },
       {
-        "en": "They waited for the road to reopen without checking.",
-        "example": "Try using They waited for the road to reopen without checking. in a sentence."
+        "en": "unexpected",
+        "ar": "غير متوقع",
+        "example": "An unexpected problem changed our plans."
       }
     ],
     "quiz": [
       {
-        "q": "They cancelled the flight immediately.",
+        "q": "In “رواية موقف غير متوقع”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Tell a short story about an unexpected change and your response.",
-          "Write a story using first, then, however, and in the end."
+          "We were halfway to the airport when the driver received news of a road closure.",
+          "We arrived with enough time to check in, although the journey took longer than expected.",
+          "At first, we worried that we would miss the flight, but he checked a traffic app and found another route."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle رواية موقف غير متوقع. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about رواية موقف غير متوقع. Include the situation, your response, and the result.",
+    "repeat": "all of a sudden"
   },
   {
     "id": 47,
@@ -3771,29 +4017,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the speaker decide to do first?",
-        "example": "Try using What did the speaker decide to do first? in a sentence."
+        "en": "offer",
+        "ar": "عرض",
+        "example": "I received a job offer."
       },
       {
-        "en": "Ask whether remote work could be arranged before accepting.",
-        "example": "Try using Ask whether remote work could be arranged before accepting. in a sentence."
+        "en": "relocation",
+        "ar": "انتقال",
+        "example": "Relocation would affect my family."
       },
       {
-        "en": "Reject the offer without asking questions.",
-        "example": "Try using Reject the offer without asking questions. in a sentence."
+        "en": "hybrid",
+        "ar": "هجين",
+        "example": "A hybrid role includes office and remote work."
       }
     ],
     "quiz": [
       {
-        "q": "Move immediately without planning.",
+        "q": "In “وصف قرار صعب”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Describe a difficult decision and explain the factors you considered.",
-          "Write a paragraph comparing two choices and explaining your decision."
+          "After discussing it with my family, I decided to ask whether remote work was possible before accepting.",
+          "I considered the cost of moving, the career opportunities, and the support I had near home.",
+          "I received a job offer with a higher salary, but it was in another city."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle وصف قرار صعب. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about وصف قرار صعب. Include the situation, your response, and the result.",
+    "repeat": "weigh the options"
   },
   {
     "id": 48,
@@ -3850,29 +4102,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What did the speaker do after feeling disappointed?",
-        "example": "Try using What did the speaker do after feeling disappointed? in a sentence."
+        "en": "setback",
+        "ar": "انتكاسة",
+        "example": "A setback can provide useful feedback."
       },
       {
-        "en": "Read the feedback and identified areas to improve.",
-        "example": "Try using Read the feedback and identified areas to improve. in a sentence."
+        "en": "application",
+        "ar": "طلب",
+        "example": "I improved my application."
       },
       {
-        "en": "Stopped trying to develop the application.",
-        "example": "Try using Stopped trying to develop the application. in a sentence."
+        "en": "feedback",
+        "ar": "ملاحظات",
+        "example": "The feedback showed me what to improve."
       }
     ],
     "quiz": [
       {
-        "q": "Blamed the selection team without evidence.",
+        "q": "In “التعبير عن خيبة أمل”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Describe a disappointment and explain how you responded to it.",
-          "Write a reflective paragraph about a setback and what you learned."
+          "I felt disappointed at first, especially because I had spent weeks preparing my application.",
+          "I had prepared carefully for the training programme, but I was not selected.",
+          "After reading the feedback, I noticed two areas I could improve before applying again."
         ],
-        "answer": null
+        "answer": 0
       }
-    ]
+    ],
+    "speak": "Describe how you would handle التعبير عن خيبة أمل. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about التعبير عن خيبة أمل. Include the situation, your response, and the result.",
+    "repeat": "I was hoping to…"
   },
   {
     "id": 49,
@@ -3929,29 +4187,35 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What helped the speaker find clients?",
-        "example": "Try using What helped the speaker find clients? in a sentence."
+        "en": "milestone",
+        "ar": "إنجاز مرحلي",
+        "example": "The first client was an important milestone."
       },
       {
-        "en": "Improving the portfolio and explaining the services more clearly.",
-        "example": "Try using Improving the portfolio and explaining the services more clearly. in a sentence."
+        "en": "freelance",
+        "ar": "عمل حر",
+        "example": "She works as a freelance designer."
       },
       {
-        "en": "Reducing the quality of the work.",
-        "example": "Try using Reducing the quality of the work. in a sentence."
+        "en": "portfolio",
+        "ar": "معرض أعمال",
+        "example": "Update your portfolio regularly."
       }
     ],
     "quiz": [
       {
-        "q": "Waiting without making changes.",
+        "q": "In “مشاركة إنجاز شخصي”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Talk about a personal achievement and the effort behind it.",
-          "Write about a goal you achieved, the challenge, and what helped you succeed."
+          "My first attempts at freelance design did not attract many clients.",
+          "A local business eventually hired me for a small project, which gave me confidence to continue.",
+          "I improved my portfolio, asked former clients for feedback, and began describing my services more clearly."
         ],
-        "answer": null
+        "answer": 2
       }
-    ]
+    ],
+    "speak": "Describe how you would handle مشاركة إنجاز شخصي. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about مشاركة إنجاز شخصي. Include the situation, your response, and the result.",
+    "repeat": "reach a milestone"
   },
   {
     "id": 50,
@@ -4008,28 +4272,34 @@ window.REAL_LIFE_LESSONS=[
     ],
     "vocab": [
       {
-        "en": "What was the main lesson from the project?",
-        "example": "Try using What was the main lesson from the project? in a sentence."
+        "en": "role",
+        "ar": "دور",
+        "example": "Each person needs a clear role."
       },
       {
-        "en": "Agree on clear roles and regular updates from the beginning.",
-        "example": "Try using Agree on clear roles and regular updates from the beginning. in a sentence."
+        "en": "check-in",
+        "ar": "متابعة",
+        "example": "We arranged a weekly check-in."
       },
       {
-        "en": "Let everyone choose the same task.",
-        "example": "Try using Let everyone choose the same task. in a sentence."
+        "en": "reflect",
+        "ar": "يتأمل ويراجع",
+        "example": "Reflect on what worked well."
       }
     ],
     "quiz": [
       {
-        "q": "Wait until the deadline to discuss progress.",
+        "q": "In “استخلاص درس من تجربة”, which action helped move the situation forward?",
         "options": [
-          0,
-          "Explain a lesson you learned from a group experience.",
-          "Write a reflection describing what went wrong, what you learned, and what you would change."
+          "We finished the project, but I learned that clear roles and regular updates should be agreed on from day one.",
+          "As the deadline approached, two people completed the same task while another important section was unfinished.",
+          "Our group project started well, but we did not agree on responsibilities at the beginning."
         ],
-        "answer": null
+        "answer": 1
       }
-    ]
+    ],
+    "speak": "Describe how you would handle استخلاص درس من تجربة. Explain the steps you would take and why.",
+    "write": "Write a realistic message or short paragraph about استخلاص درس من تجربة. Include the situation, your response, and the result.",
+    "repeat": "looking back"
   }
 ];
